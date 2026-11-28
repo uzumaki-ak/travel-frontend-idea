@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { siteConfig } from "@/config/site";
 import { getDestination, listDestinationSlugs } from "@/content/destinations";
@@ -10,7 +11,7 @@ import { DestinationHero, type Crumb } from "@/features/destinations/destination
 import { DestinationTabs, tabCounts } from "@/features/destinations/destination-tabs";
 import { StickyTabs } from "@/features/destinations/sticky-tabs";
 import { HubBrowser } from "@/features/destinations/hub-browser";
-import { Attractions, FaqWithCallback, GuideCard, HubReviews, Nearby, SectionHead, WhyChoose } from "@/features/destinations/hub-sections";
+import { Attractions, FaqWithCallback, GuideCard, HubReviews, Nearby, RouteCard, SectionHead, WhyChoose } from "@/features/destinations/hub-sections";
 import { hubStats, RAIL_ITEM, RAIL_SIZES } from "@/features/destinations/hub-stats";
 import { TourCard } from "@/features/destinations/tour-card";
 import { TravelInfo } from "@/features/destinations/travel-info";
@@ -19,6 +20,7 @@ import { EnquirySection } from "@/features/enquiry/enquiry-section";
 import { SmoothAnchor } from "@/features/experiences/smooth-anchor";
 import { TagGroups } from "@/features/experiences/tag-groups";
 import { SiteShell } from "@/features/site-chrome/site-shell";
+import { taxiTagGroup } from "@/features/site-chrome/taxi-tags";
 import { JsonLd } from "@/ui/json-ld";
 import { Rail } from "@/ui/rail";
 
@@ -68,12 +70,23 @@ export default async function DestinationToursPage({ params }: PageProps<"/desti
   const stats = hubStats(destination);
   // Short outings (a day or less) are "experiences".
   const experiences = listings.filter((l) => l.days === 1);
+  // Multi-day tours, shortest first, drawn as their route.
+  const itineraries = listings.filter((l) => l.days > 1).sort((a, b) => a.days - b.days || a.rank - b.rank);
+  const overview = destinationPath(destination.slug);
+  const seeAll = (href: string, label: string) => (
+    <Link href={href} className="group inline-flex items-center gap-2 font-display font-semibold underline decoration-mandarin decoration-2 underline-offset-[6px]">
+      {label}
+      <span aria-hidden="true" className="transition-transform duration-500 ease-out-expo group-hover:translate-x-1">
+        →
+      </span>
+    </Link>
+  );
   // Highest rated first, ties broken by how many people rated them.
   const recommended = [...listings].sort((a, b) => b.rating.average - a.rating.average || b.rating.count - a.rating.count).slice(0, 6);
   const tagGroups = destination.tagGroups.map((g) => ({ title: g.title, links: g.links.map((l) => ({ label: l.label, href: resolveSitePath(l.href) })) }));
 
   return (
-    <SiteShell section="/tours/">
+    <SiteShell section="/tours/" enquiry={false}>
       <DestinationHero
         destination={destination}
         crumbs={crumbs}
@@ -81,9 +94,8 @@ export default async function DestinationToursPage({ params }: PageProps<"/desti
         toursHref="#tours"
         current="Tours"
         tabs={
-          // Same glass bar as the destination page; its sticky copy shows from desktop up
-          // (smaller screens have the list's own sticky filter bar).
-          <StickyTabs desktopOnly floating={<DestinationTabs slug={destination.slug} current="tours" counts={tabCounts(destination)} variant="float" />}>
+          // Same glass bar as the destination page; its sticky copy stays under the header.
+          <StickyTabs floating={<DestinationTabs slug={destination.slug} current="tours" counts={tabCounts(destination)} variant="float" />}>
             <DestinationTabs slug={destination.slug} current="tours" counts={tabCounts(destination)} variant="glass" />
           </StickyTabs>
         }
@@ -92,8 +104,7 @@ export default async function DestinationToursPage({ params }: PageProps<"/desti
 
       {popular.length ? (
         <section aria-labelledby="popular-title" className="flex flex-col gap-10 pt-20 pb-20 md:pt-24 md:pb-28">
-          <SectionHead id="popular-title" title={`Popular ${name} tours`} />
-          <Rail label={`Popular ${name} tours`}>
+          <Rail label={`Popular ${name} tours`} heading={{ id: "popular-title", title: `Popular ${name} tours` }}>
             {popular.map((l) => (
               <div key={l.id} className={RAIL_ITEM}>
                 <TourCard listing={l} sizes={RAIL_SIZES} />
@@ -113,20 +124,13 @@ export default async function DestinationToursPage({ params }: PageProps<"/desti
       </section>
 
       {experiences.length ? (
-        <section aria-labelledby="experiences-title" className="flex flex-col gap-10 pt-24 pb-20 md:pt-32 md:pb-28">
-          <SectionHead
-            id="experiences-title"
-            title={`Top ${name} experiences`}
-            action={
-              <SmoothAnchor href="#tours" className="group inline-flex items-center gap-2 font-display font-semibold underline decoration-mandarin decoration-2 underline-offset-[6px]">
-                See all {listings.length} tours
+        <section id="experiences" aria-labelledby="experiences-title" className="flex scroll-mt-28 md:scroll-mt-36 flex-col gap-10 pt-24 pb-20 md:pt-32 md:pb-28">
+          <Rail label={`Top ${name} experiences`} heading={{ id: "experiences-title", title: `Top ${name} experiences`, action: <SmoothAnchor href="#tours" className="group inline-flex items-center gap-2 font-display font-semibold underline decoration-mandarin decoration-2 underline-offset-[6px]">
+                See all
                 <span aria-hidden="true" className="transition-transform duration-500 ease-out-expo group-hover:translate-x-1">
                   →
                 </span>
-              </SmoothAnchor>
-            }
-          />
-          <Rail label={`Top ${name} experiences`}>
+              </SmoothAnchor> }}>
             {experiences.map((l) => (
               <div key={l.id} className={RAIL_ITEM}>
                 <TourCard listing={l} sizes={RAIL_SIZES} />
@@ -136,7 +140,7 @@ export default async function DestinationToursPage({ params }: PageProps<"/desti
         </section>
       ) : null}
 
-      <Attractions name={name} attractions={destination.attractions} />
+      <Attractions name={name} attractions={destination.attractions} action={seeAll(`${overview}#attractions`, "See all")} />
 
       <HubReviews name={name} rating={stats.rating} reviewCount={stats.reviews} reviews={destination.reviews} />
 
@@ -151,10 +155,21 @@ export default async function DestinationToursPage({ params }: PageProps<"/desti
         </section>
       ) : null}
 
+      {itineraries.length ? (
+        <section aria-labelledby="itineraries-title" className="flex flex-col gap-10 pt-20 md:pt-28">
+          <Rail label={`${name} travel itineraries`} heading={{ id: "itineraries-title", title: `${name} travel itineraries` }}>
+            {itineraries.map((l) => (
+              <div key={l.id} className="w-[72vw] max-w-[20rem] shrink-0 snap-start sm:w-[20rem]">
+                <RouteCard listing={l} />
+              </div>
+            ))}
+          </Rail>
+        </section>
+      ) : null}
+
       {destination.guides.length ? (
         <section aria-labelledby="guides-title" className="flex flex-col gap-10 py-20 md:py-28">
-          <SectionHead id="guides-title" title={`${name} travel guide`} />
-          <Rail label={`${name} travel guide`}>
+          <Rail label={`${name} travel guide`} heading={{ id: "guides-title", title: `${name} travel guide`, action: seeAll(`${overview}#handbook`, "See all") }}>
             {destination.guides.map((g) => (
               <div key={g.title} className={RAIL_ITEM}>
                 <GuideCard guide={g} />
@@ -165,8 +180,7 @@ export default async function DestinationToursPage({ params }: PageProps<"/desti
       ) : null}
 
       <section aria-labelledby="recommended-title" className="flex flex-col gap-10 pb-20 md:pb-28">
-        <SectionHead id="recommended-title" title={`Recommended ${name} tours`} />
-        <Rail label={`Recommended ${name} tours`}>
+        <Rail label={`Recommended ${name} tours`} heading={{ id: "recommended-title", title: `Recommended ${name} tours` }}>
           {recommended.map((l) => (
             <div key={l.id} className={RAIL_ITEM}>
               <TourCard listing={l} sizes={RAIL_SIZES} />
@@ -183,7 +197,7 @@ export default async function DestinationToursPage({ params }: PageProps<"/desti
 
       {tagGroups.length ? (
         <div className="wrap py-20 md:py-24">
-          <TagGroups groups={tagGroups} title={`More from ${name}`} />
+          <TagGroups groups={[...tagGroups, taxiTagGroup()]} title={`More from ${name}`} />
         </div>
       ) : null}
 

@@ -9,24 +9,24 @@ import { formatInr } from "./format";
 export function ExperienceCard({ card, sizes = "(min-width: 1024px) 28vw, 80vw" }: { card: Card; sizes?: string }) {
   return (
     <article className="group relative flex h-full flex-col gap-4">
-      <div className="relative aspect-[4/5] overflow-hidden rounded-tl-[2.25rem] rounded-br-[2.25rem] bg-cloud">
+      <div className="relative aspect-square overflow-hidden rounded-xl bg-cloud">
         <Image src={card.image.src} alt={card.image.alt} fill sizes={sizes} className="object-cover transition-transform duration-[1.2s] ease-out-expo group-hover:scale-[1.05]" />
         {card.badge ? <span className="absolute top-4 left-4 rounded-full bg-mandarin px-3 py-1 label text-ink">{card.badge}</span> : null}
-        <span className="absolute bottom-4 left-4 inline-flex items-center gap-1.5 rounded-full bg-fog/90 px-3 py-1 text-[0.8rem] backdrop-blur">
-          <ClockIcon />
-          {card.duration.label}
-        </span>
       </div>
       <div className="flex flex-1 flex-col gap-2">
         <span className="label text-moss">
           {card.location.name}, {card.location.region}
         </span>
-        <h3 className="font-display text-[1.15rem] leading-snug font-semibold tracking-[-0.01em]">
+        <h3 className="font-display text-[1rem] leading-snug sm:text-[1.1rem] font-semibold tracking-[-0.01em]">
           <Link href={experiencePath(card.slug)} className="after:absolute after:inset-0 focus-visible:outline-none group-has-focus-visible:underline">
             {card.title}
           </Link>
         </h3>
-        <div className="mt-auto flex items-end justify-between gap-3 pt-2">
+        <span className="inline-flex items-center gap-1.5 text-[0.85rem] text-moss">
+          <ClockIcon />
+          {card.duration.label}
+        </span>
+        <div className="mt-auto flex items-end justify-between gap-3 pt-1">
           {card.rating.count ? (
             <span className="flex items-center gap-1 text-[0.9rem]">
               <StarIcon className="text-mandarin" />

@@ -3,10 +3,13 @@
  * nothing animates on scroll (the client asked for none).
  */
 import Image from "next/image";
-import type { Destination } from "@/content/destinations/schema";
+import Link from "next/link";
+import type { Destination, DestinationListing } from "@/content/destinations/schema";
+import { experiencePath } from "@/content/experiences/slugs";
 import { resolveSitePath } from "@/content/routes";
-import { formatMonthYear, plural } from "@/features/experiences/format";
+import { formatInr, plural } from "@/features/experiences/format";
 import { NearbyPanels } from "./nearby-panels";
+import { ReviewList } from "./review-list";
 import { RatingStars } from "@/features/experiences/rating-stars";
 import { ArrowRightIcon, ArrowUpRightIcon, CarIcon, HeadsetIcon, ShieldCheckIcon, WalletIcon } from "@/ui/icons";
 
@@ -27,20 +30,17 @@ export function SectionHead({ id, title, action }: { id: string; title: string; 
 /* ---------------------------------------------------------------- Attractions */
 
 /** Numbered photo tiles. Phones: a sideways swipe row. Not links (no attraction pages yet). */
-export function Attractions({ name, attractions }: { name: string; attractions: Destination["attractions"] }) {
+export function Attractions({ name, attractions, action }: { name: string; attractions: Destination["attractions"]; action?: React.ReactNode }) {
   if (!attractions.length) return null;
   return (
-    <section aria-labelledby="attractions-title" className="flex flex-col gap-10 py-20 md:py-28">
-      <SectionHead id="attractions-title" title={`Top attractions in ${name}`} />
+    <section id="attractions" aria-labelledby="attractions-title" className="scroll-mt-28 md:scroll-mt-36 flex flex-col gap-10 py-20 md:py-28">
+      <SectionHead id="attractions-title" title={`Top attractions in ${name}`} action={action} />
       <div className="sm:wrap">
       <ol className="scrollbar-none relative flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-(--gutter-x) px-(--gutter-x) pb-1 sm:grid sm:grid-cols-2 sm:gap-x-6 sm:gap-y-10 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-4">
-        {attractions.map((a, i) => (
+        {attractions.map((a) => (
           <li key={a.name} className="flex w-[60%] shrink-0 snap-start flex-col gap-4 sm:w-auto">
             <div className="relative aspect-square overflow-hidden rounded-xl bg-cloud">
               <Image src={a.image.src} alt={a.image.alt} fill sizes="(min-width: 1024px) 24vw, (min-width: 640px) 45vw, 60vw" className="object-cover" />
-              <span aria-hidden="true" className="absolute bottom-4 left-4 rounded-full bg-fog/90 px-2.5 py-1 font-mono text-[0.75rem] font-semibold text-ink tabular-nums backdrop-blur">
-                {String(i + 1).padStart(2, "0")}
-              </span>
             </div>
             <div className="flex flex-col gap-1.5">
               <span className="font-display text-[1.05rem] leading-snug font-semibold tracking-[-0.01em]">{a.name}</span>
@@ -58,26 +58,11 @@ export function Attractions({ name, attractions }: { name: string; attractions: 
 /* -------------------------------------------------------------------- Reviews */
 
 /** Dark band: the hub's overall score and a wall of short reviews. */
-export function HubReviews({
-  name,
-  rating,
-  reviewCount,
-  reviews,
-  limit,
-  viewAllHref,
-}: {
-  name: string;
-  rating: number;
-  reviewCount: number;
-  reviews: Destination["reviews"];
-  /** Show only the newest few (the reviews page shows them all). */
-  limit?: number;
-  viewAllHref?: string;
-}) {
+export function HubReviews({ name, rating, reviewCount, reviews }: { name: string; rating: number; reviewCount: number; reviews: Destination["reviews"] }) {
   if (!reviews.length) return null;
-  const sorted = [...reviews].sort((a, b) => b.date.localeCompare(a.date)).slice(0, limit ?? reviews.length);
+  const sorted = [...reviews].sort((a, b) => b.date.localeCompare(a.date));
   return (
-    <section aria-labelledby="reviews-title" className="bg-river-deep py-20 text-fog md:py-28">
+    <section id="reviews" aria-labelledby="reviews-title" className="scroll-mt-28 bg-river-deep py-20 text-fog md:scroll-mt-36 md:py-28">
       <div className="wrap grid gap-12 lg:grid-cols-12 lg:gap-10">
         <div className="flex flex-col gap-6 lg:col-span-4">
           <h2 id="reviews-title" className="font-display text-title font-bold tracking-[-0.03em]">
@@ -86,43 +71,53 @@ export function HubReviews({
           <div className="flex items-end gap-4">
             <span className="font-display text-[clamp(3.5rem,7vw,5.5rem)] leading-[0.85] font-bold tracking-[-0.04em] tabular-nums">{rating.toFixed(1)}</span>
             <span className="flex flex-col gap-1.5 pb-1">
-              <RatingStars value={rating} className="text-[1.1rem] [&>span:first-child]:text-fog/20" />
+              <RatingStars value={rating} className="text-[1.1rem] [&>span:first-child]:text-fog/20 [&>span:last-child]:text-jade" />
               <span className="text-[0.9rem] text-fog/60">{plural(reviewCount, "review", "reviews")} across our {name} tours</span>
             </span>
           </div>
-          {viewAllHref ? (
-            <a
-              href={viewAllHref}
-              className="group inline-flex items-center gap-3 self-start rounded-full bg-fog py-2 pr-2 pl-5 font-display font-semibold text-ink transition-transform duration-300 ease-out-expo hover:-translate-y-0.5"
-            >
-              View all reviews
-              <span className="grid size-9 place-items-center rounded-full bg-mandarin text-ink transition-transform duration-500 ease-out-expo group-hover:translate-x-1">
-                <ArrowRightIcon />
-              </span>
-            </a>
-          ) : null}
         </div>
-
-        <ul className="scrollbar-none relative -mx-(--gutter-x) flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-(--gutter-x) px-(--gutter-x) pb-1 md:mx-0 md:grid md:grid-cols-2 md:overflow-visible md:px-0 md:pb-0 lg:col-span-8">
-          {sorted.map((r) => (
-            <li key={`${r.name}-${r.date}`} className={`flex w-[85%] shrink-0 snap-start flex-col gap-4 bg-white/[0.06] p-6 md:w-auto rounded-xl`}>
-              <span className="flex items-center justify-between gap-3">
-                <RatingStars value={r.rating} className="text-[0.95rem] [&>span:first-child]:text-fog/20" />
-                <span className="sr-only">{r.rating} out of 5</span>
-                <span className="font-mono text-[0.72rem] text-fog/50">{formatMonthYear(r.date)}</span>
-              </span>
-              <p className="flex-1 leading-relaxed text-fog/90">“{r.text}”</p>
-              <span className="flex flex-col gap-0.5 border-t border-white/10 pt-4">
-                <span className="font-medium">
-                  {r.name} <span className="font-normal text-fog/50">· {r.from}</span>
-                </span>
-                <span className="truncate text-[0.82rem] text-jade">{r.tour}</span>
-              </span>
-            </li>
-          ))}
-        </ul>
+        <ReviewList reviews={sorted} />
       </div>
     </section>
+  );
+}
+
+/* ---------------------------------------------------------------- Itineraries */
+
+/** A multi-day tour drawn as its route: stops on a line, one per place. */
+export function RouteCard({ listing }: { listing: DestinationListing }) {
+  const stops = listing.route;
+  return (
+    <article className="group relative flex h-full flex-col overflow-hidden rounded-xl bg-cloud">
+      <div className="relative aspect-[16/10] overflow-hidden">
+        <Image src={listing.images[0]!.src} alt={listing.images[0]!.alt} fill sizes="(min-width: 640px) 320px, 72vw" className="object-cover transition-transform duration-[1.2s] ease-out-expo group-hover:scale-[1.05]" />
+      </div>
+      <div className="flex flex-1 flex-col gap-3 p-5">
+        <h3 className="font-display text-[1.05rem] leading-snug font-semibold tracking-[-0.01em]">
+          <Link href={experiencePath(listing.experience)} className="after:absolute after:inset-0 focus-visible:outline-none group-has-focus-visible:underline">
+            {listing.title}
+          </Link>
+        </h3>
+        {/* The route on one line: start and end filled, stops in between hollow. */}
+        <ol aria-label="Route" className="flex items-center">
+          {stops.map((stop, i) => (
+            <li key={stop} className={`flex min-w-0 items-center ${i < stops.length - 1 ? "flex-1" : ""}`}>
+              <span title={stop} aria-hidden="true" className={`size-2.5 shrink-0 rounded-full border-2 ${i === 0 || i === stops.length - 1 ? "border-river bg-river" : "border-river bg-cloud"}`} />
+              <span className="sr-only">{stop}</span>
+              {i < stops.length - 1 ? <span aria-hidden="true" className="mx-1 h-px flex-1 bg-river/40" /> : null}
+            </li>
+          ))}
+        </ol>
+        <p className="line-clamp-1 text-[0.85rem] text-moss">{stops.join(" › ")}</p>
+        <div className="mt-auto flex items-end justify-between gap-3 border-t border-ink/10 pt-4">
+          <span className="text-[0.85rem] text-moss">{listing.durationLabel}</span>
+          <span className="flex flex-col items-end">
+            <span className="font-mono font-semibold tabular-nums">{formatInr(listing.price.from)}</span>
+            <span className="text-[0.7rem] text-moss">{listing.price.unit}</span>
+          </span>
+        </div>
+      </div>
+    </article>
   );
 }
 
@@ -176,15 +171,15 @@ export function FaqWithCallback({ title, faqs, callback }: { title: string; faqs
 
         {callback ? (
           <aside className="lg:col-span-4">
-            <div className="relative flex flex-col gap-6 overflow-hidden rounded-xl bg-mandarin p-7 text-ink lg:sticky lg:top-48">
-              <span className="grid size-12 place-items-center rounded-full bg-ink text-xl text-fog">
+            <div className="relative flex flex-col gap-6 overflow-hidden rounded-xl bg-river p-7 text-fog lg:sticky lg:top-48">
+              <span className="grid size-12 place-items-center rounded-full bg-jade text-xl text-river-deep">
                 <HeadsetIcon />
               </span>
               <p className="font-display text-[1.5rem] leading-[1.1] font-bold tracking-[-0.02em]">{callback.title}</p>
-              <p className="leading-relaxed text-ink/80">{callback.text}</p>
+              <p className="leading-relaxed text-fog/80">{callback.text}</p>
               <a
                 href="#enquiry"
-                className="group inline-flex items-center justify-between gap-3 self-start rounded-full bg-ink py-2 pr-2 pl-5 font-display font-semibold text-fog transition-transform duration-300 ease-out-expo hover:-translate-y-0.5"
+                className="group inline-flex items-center justify-between gap-3 self-start rounded-full bg-mandarin py-2 pr-2 pl-5 font-display font-semibold text-ink transition-transform duration-300 ease-out-expo hover:-translate-y-0.5"
               >
                 {callback.cta}
                 <span className="grid size-9 place-items-center rounded-full bg-fog text-ink transition-transform duration-500 ease-out-expo group-hover:translate-x-1">

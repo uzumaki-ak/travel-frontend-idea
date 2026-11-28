@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { siteConfig } from "@/config/site";
 import { home } from "@/content/home";
 import { getTour, listTourSlugs, type Tour } from "@/content/tours";
+import { EnquiryDialog } from "@/features/enquiry/enquiry-dialog";
 import { EnquirySection } from "@/features/enquiry/enquiry-section";
 import { SiteShell } from "@/features/site-chrome/site-shell";
 import { BookingCard } from "@/features/tours/booking-card";
@@ -45,7 +46,7 @@ export default async function TourPage({ params }: PageProps<"/tours/[slug]">) {
   const crumbs = [homeCrumb, toursCrumb].filter(Boolean).map((n) => ({ label: n.label, href: n.href }));
 
   return (
-    <SiteShell section="/tours/">
+    <SiteShell section="/tours/" enquiry={false}>
       <TourHero tour={tour} crumbs={crumbs} />
       <TourGallery tour={tour} />
 
@@ -80,14 +81,17 @@ export default async function TourPage({ params }: PageProps<"/tours/[slug]">) {
         </div>
       ) : null}
 
-      <EnquirySection
-        title={tour.enquiry.formTitle || undefined}
-        context={{
-          tourSlug: tour.slug,
-          ...(tour.enquiry.adultsMax && { adultsMax: tour.enquiry.adultsMax }),
-          ...(tour.enquiry.childrenMax && { childrenMax: tour.enquiry.childrenMax }),
-        }}
-      />
+      <EnquiryDialog title={tour.enquiry.formTitle || "Send Enquiry"}>
+        <EnquirySection
+          title={tour.enquiry.formTitle || undefined}
+          inDialog
+          context={{
+            tourSlug: tour.slug,
+            ...(tour.enquiry.adultsMax && { adultsMax: tour.enquiry.adultsMax }),
+            ...(tour.enquiry.childrenMax && { childrenMax: tour.enquiry.childrenMax }),
+          }}
+        />
+      </EnquiryDialog>
 
       <JsonLd data={structuredData(tour, crumbs)} />
     </SiteShell>

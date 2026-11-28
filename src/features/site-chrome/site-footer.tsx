@@ -25,15 +25,6 @@ export function SiteFooter() {
           ))}
         </FooterColumn>
 
-        <FooterColumn title={footer.taxiService.title}>
-          {footer.taxiService.links.map((link) => (
-            <li key={link.href}>
-              <a href={resolveSitePath(link.href)} className="hover:text-jade">
-                {link.label}
-              </a>
-            </li>
-          ))}
-        </FooterColumn>
 
         <FooterColumn title={footer.followUs.title} inline>
           {footer.followUs.links.map((link) => {
@@ -68,11 +59,11 @@ export function SiteFooter() {
   );
 }
 
-function FooterColumn({ title, inline = false, children }: { title: string; inline?: boolean; children: React.ReactNode }) {
+function FooterColumn({ title, inline = false, tags = false, children }: { title: string; inline?: boolean; tags?: boolean; children: React.ReactNode }) {
   return (
     <div className="flex flex-col gap-5">
       <h2 className="label text-cloud/60">{title}</h2>
-      <ul className={inline ? "flex gap-3" : "flex flex-col gap-3 text-[1.05rem]"}>{children}</ul>
+      <ul className={inline ? "flex gap-3" : tags ? "flex flex-wrap gap-2" : "flex flex-col gap-3 text-[1.05rem]"}>{children}</ul>
     </div>
   );
 }

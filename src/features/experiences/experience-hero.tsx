@@ -38,7 +38,7 @@ export function ExperienceHero({ experience, crumbs }: { experience: Experience;
 
           {badge || categories.length ? (
             <ul className="hero-fade flex flex-wrap gap-2 [--delay:180ms]">
-              {badge ? <li className="rounded-full bg-mandarin px-3 py-1 label text-ink">{badge}</li> : null}
+              {badge ? <li className="rounded-full bg-jade px-3 py-1 label text-river-deep">{badge}</li> : null}
               {categories.map((c) => (
                 <li key={c} className="rounded-full border border-ink/15 px-3 py-1 label text-moss">
                   {c}

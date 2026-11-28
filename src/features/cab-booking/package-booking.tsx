@@ -81,7 +81,7 @@ export function PackageBooking({ title, badge, start, options, settings, childre
 
       {/* Booking card: right column (desktop), bottom bar (phones). */}
       <aside className="lg:col-span-4">
-        <div className="hidden flex-col gap-5 rounded-2xl bg-river-deep p-6 text-fog lg:sticky lg:top-[calc(var(--header-h)+3rem)] lg:flex">
+        <div className="hidden flex-col gap-5 rounded-2xl bg-river-deep p-6 text-fog lg:sticky lg:top-[calc(var(--header-h)+1rem)] lg:flex">
           <span className="self-start rounded-full bg-jade px-3 py-0.5 font-mono text-[0.78rem] font-semibold text-river-deep">{badge}</span>
           {opt ? (
             <>

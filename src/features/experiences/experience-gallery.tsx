@@ -7,7 +7,7 @@
 import * as Dialog from "@radix-ui/react-dialog";
 import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { ArrowLeftIcon, ArrowRightIcon, CrossIcon, GridIcon } from "@/ui/icons";
+import { ArrowLeftIcon, ArrowRightIcon, CrossIcon } from "@/ui/icons";
 
 type Photo = { src: string; alt: string };
 
@@ -21,40 +21,36 @@ export function ExperienceGallery({ photos, title }: { photos: Photo[]; title: s
     setIndex(i);
     setOpen(true);
   };
-  const [a, b, c, d] = photos;
-  const hidden = photos.length - 4;
+  const [a, b, c, d, e] = photos;
 
   return (
     <section aria-label="Photos" className="pt-10 md:pt-14">
       {/* Phones: swipeable rail with a counter. */}
       <MobileRail photos={photos} onOpen={show} />
 
-      {/* Tablet up: one tall frame, a capsule, and a 2×2 grid. */}
+      {/* Tablet up (as Klook): one large photo on the left half, a 2×2 grid on the right,
+          thin gaps, rounded only on the outer corners, and a "Gallery" button. */}
       <div className="wrap hidden md:block">
-        <div className="grid h-[min(38vw,560px)] grid-cols-12 grid-rows-2 gap-3">
+        <div className="relative grid aspect-[16/5] grid-cols-4 grid-rows-2 gap-1 overflow-hidden rounded-xl">
           {a ? (
-            <button type="button" onClick={() => show(0)} className={`${TILE} col-span-6 row-span-2 rounded-tl-[3rem] rounded-br-[3rem]`} aria-label={`Open photo 1: ${a.alt}`}>
+            <button type="button" onClick={() => show(0)} className={`${TILE} col-span-2 row-span-2`} aria-label={`Open photo 1: ${a.alt}`}>
               <Image src={a.src} alt="" fill preload sizes="(min-width: 1600px) 800px, 50vw" className={IMG} />
             </button>
           ) : null}
-          {b ? (
-            <button type="button" onClick={() => show(1)} className={`${TILE} col-span-3 row-span-2 rounded-t-full rounded-b-[2rem]`} aria-label={`Open photo 2: ${b.alt}`}>
-              <Image src={b.src} alt="" fill sizes="25vw" className={IMG} />
-            </button>
-          ) : null}
-          {[c, d].map((p, i) =>
+          {[b, c, d, e].map((p, i) =>
             p ? (
-              <button key={p.src} type="button" onClick={() => show(i + 2)} className={`${TILE} col-span-3 ${i === 0 ? "rounded-tr-[2rem]" : "rounded-br-[2rem]"} rounded-[0.75rem]`} aria-label={`Open photo ${i + 3}: ${p.alt}`}>
+              <button key={p.src} type="button" onClick={() => show(i + 1)} className={TILE} aria-label={`Open photo ${i + 2}: ${p.alt}`}>
                 <Image src={p.src} alt="" fill sizes="25vw" className={IMG} />
-                {i === 1 && photos.length > 4 ? (
-                  <span className="absolute right-3 bottom-3 inline-flex items-center gap-2 rounded-full bg-fog/90 px-4 py-2 text-[0.85rem] font-medium text-ink backdrop-blur">
-                    <GridIcon />
-                    {hidden > 0 ? `+${hidden} photos` : `All ${photos.length} photos`}
-                  </span>
-                ) : null}
               </button>
             ) : null,
           )}
+          <button
+            type="button"
+            onClick={() => show(0)}
+            className="absolute right-4 bottom-4 cursor-pointer rounded-xl bg-fog px-5 py-2.5 font-display text-[1rem] font-semibold text-ink shadow-[0_6px_20px_-8px_rgb(8_44_41/0.5)] transition-transform duration-300 ease-out-expo hover:-translate-y-0.5"
+          >
+            Gallery
+          </button>
         </div>
       </div>
 
@@ -84,7 +80,7 @@ function MobileRail({ photos, onOpen }: { photos: Photo[]; onOpen: (i: number) =
             type="button"
             onClick={() => onOpen(i)}
             aria-label={`Open photo ${i + 1}: ${p.alt}`}
-            className={`relative aspect-[4/5] w-[86%] shrink-0 cursor-pointer snap-start overflow-hidden bg-cloud ${i === 0 ? "rounded-tl-[2.5rem] rounded-br-[2.5rem]" : "rounded-[1.25rem]"}`}
+            className="relative aspect-[4/3] w-[86%] shrink-0 cursor-pointer snap-start overflow-hidden rounded-xl bg-cloud"
           >
             <Image src={p.src} alt="" fill sizes="86vw" preload={i === 0} className="object-cover" />
           </button>

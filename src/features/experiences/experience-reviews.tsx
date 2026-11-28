@@ -20,7 +20,7 @@ export function ExperienceReviews({ rating, reviews }: { rating: Experience["rat
   if (!reviews.length && !rating.count) return null;
 
   return (
-    <section id="reviews" aria-labelledby="reviews-title" className="scroll-mt-32 md:scroll-mt-44 flex flex-col gap-10">
+    <section id="reviews" aria-labelledby="reviews-title" className="scroll-mt-32 md:scroll-mt-36 flex flex-col gap-10">
       <h2 id="reviews-title" data-motion="lines" className="font-display text-title font-bold tracking-[-0.03em]">
         What travellers say
       </h2>
@@ -93,12 +93,6 @@ export function ExperienceReviews({ rating, reviews }: { rating: Experience["rat
                 </div>
                 {r.packageName ? <span className="label text-moss">{r.packageName}</span> : null}
                 <p className="max-w-[68ch] leading-relaxed">{r.text}</p>
-                {r.reply ? (
-                  <div className="ml-4 flex flex-col gap-1 border-l-2 border-jade pl-4 text-[0.92rem]">
-                    <span className="label text-moss">Reply from Kajaawa</span>
-                    <p className="text-ink/80">{r.reply.text}</p>
-                  </div>
-                ) : null}
               </li>
             ))}
           </ul>

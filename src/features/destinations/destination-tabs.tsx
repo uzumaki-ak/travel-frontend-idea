@@ -31,7 +31,7 @@ export function DestinationTabs({
   /** The page this is (none on pages outside the five, e.g. reviews). */
   current?: DestinationTab;
   counts: Partial<Record<DestinationTab, number>>;
-  /** "float": the glass bar's sticky copy, on a solid backdrop. */
+  /** "float": the glass bar's sticky copy, on the frosted white strip under the header. */
   variant: "glass" | "float" | "line";
 }) {
   const section = (s: DestinationSection) => (liveDestinationSections.includes(s) ? destinationSectionPath(slug, s) : null);
@@ -47,7 +47,7 @@ export function DestinationTabs({
     return (
       <nav aria-label="Explore this destination" className="w-full max-w-full">
         <ul className={`scrollbar-none mx-auto flex w-max max-w-full gap-1 overflow-x-auto rounded-full border p-1.5 backdrop-blur-md ${
-            variant === "float" ? "border-fog/10 bg-river-deep/90 shadow-[0_12px_40px_-12px_rgb(8_44_41/0.6)]" : "border-fog/25 bg-river-deep/30"
+            variant === "float" ? "border-transparent p-1" : "border-fog/25 bg-river-deep/30"
           }`}>
           {tabs.map((t) => {
             const on = t.id === current;
@@ -57,11 +57,21 @@ export function DestinationTabs({
                   href={t.href}
                   on={on}
                   className={`inline-flex items-center gap-2 rounded-full px-4 py-2.5 font-display text-[0.92rem] font-semibold transition-colors md:px-6 md:py-3 md:text-[1rem] ${
-                    on ? "bg-fog text-ink" : t.href ? "text-fog hover:bg-fog/15" : "cursor-default text-fog"
+                    variant === "float"
+                      ? on
+                        ? "bg-ink text-fog"
+                        : t.href
+                          ? "text-ink/80 hover:bg-ink/8 hover:text-ink"
+                          : "cursor-default text-ink/80"
+                      : on
+                        ? "bg-fog text-ink"
+                        : t.href
+                          ? "text-fog hover:bg-fog/15"
+                          : "cursor-default text-fog"
                   }`}
                 >
                   {t.label}
-                  {counts[t.id] ? <span className={`font-mono text-[0.72rem] tabular-nums ${on ? "text-moss" : "text-fog/60"}`}>{counts[t.id]}</span> : null}
+                  {counts[t.id] ? <span className={`font-mono text-[0.72rem] tabular-nums ${on ? (variant === "float" ? "text-fog/60" : "text-moss") : variant === "float" ? "text-moss" : "text-fog/60"}`}>{counts[t.id]}</span> : null}
                 </TabLink>
               </li>
             );

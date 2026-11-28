@@ -44,7 +44,7 @@ export function PriceTicket({ from, packageCount }: { from: FromPrice; packageCo
           </span>
           <span className="text-[0.85rem] text-fog/60">{picked ? `Total · ${picked.travellers}` : from.unit}</span>
         </div>
-        {saving ? <span className="shrink-0 rounded-full bg-jade px-3 py-1 label text-river-deep">−{saving}%</span> : null}
+        {saving ? <span className="shrink-0 rounded-full bg-jade px-3 py-1 label text-river-deep">{saving}% off</span> : null}
       </div>
 
       <div aria-hidden="true" className="relative mx-6 border-t border-dashed border-white/20">

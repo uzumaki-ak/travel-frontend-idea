@@ -43,7 +43,7 @@ export default async function DestinationExperiencesPage({ params }: PageProps<"
   const photos = experiences.slice(0, 2).map((l) => l.images[0]!);
 
   return (
-    <SiteShell section="/tours/">
+    <SiteShell section="/tours/" enquiry={false}>
       <SectionHeader
         destination={destination}
         crumbs={crumbs}

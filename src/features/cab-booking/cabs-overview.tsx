@@ -50,18 +50,21 @@ export function CabsOverview() {
 
       {packages.length ? (
         <section aria-labelledby="pk-title" className="flex flex-col gap-8 pt-20 md:pt-28">
-          <div className="wrap flex flex-wrap items-end justify-between gap-4">
-            <h2 id="pk-title" className="font-display text-title font-bold tracking-[-0.03em]">
-              Sightseeing taxi packages
-            </h2>
-            <Link href={PACKAGES_PATH} className="group inline-flex items-center gap-2 font-display font-semibold underline decoration-mandarin decoration-2 underline-offset-[6px]">
+          <Rail
+            label="Sightseeing taxi packages"
+            heading={{
+              id: "pk-title",
+              title: "Sightseeing taxi packages",
+              action: (
+                <Link href={PACKAGES_PATH} className="group inline-flex items-center gap-2 font-display font-semibold underline decoration-mandarin decoration-2 underline-offset-[6px]">
               See all packages
               <span aria-hidden="true" className="transition-transform duration-500 ease-out-expo group-hover:translate-x-1">
                 →
               </span>
             </Link>
-          </div>
-          <Rail label="Sightseeing taxi packages">
+              ),
+            }}
+          >
             {packages.map((p) => (
               <div key={p.slug} className="w-[72vw] max-w-[18rem] shrink-0 snap-start sm:w-[17.5rem]">
                 <PackageCard pkg={p} from={packageFrom(p)} />

@@ -137,7 +137,7 @@ export function MustVisit({ destination }: { destination: Destination }) {
           </div>
         ))}
         {statement ? (
-          <p className="relative max-w-[24ch] text-center font-display text-[clamp(1.7rem,3.6vw,3.1rem)] leading-[1.18] font-semibold tracking-[-0.025em] text-ink">
+          <p className="relative max-w-[24ch] self-start font-display lg:self-center lg:text-center text-[clamp(1.7rem,3.6vw,3.1rem)] leading-[1.18] font-semibold tracking-[-0.025em] text-ink">
             <Statement text={statement} />
           </p>
         ) : null}
@@ -187,10 +187,7 @@ export function PlacesToVisit({
     node: (
       <>
         <div className="relative aspect-square overflow-hidden rounded-xl bg-cloud">
-          <Image src={a.image.src} alt={a.image.alt} fill sizes="(min-width: 640px) 216px, 44vw" className="object-cover transition-[scale] duration-[1.2s] ease-out-expo group-hover:scale-[1.04]" />
-          <span className="absolute bottom-3 left-3 max-w-[calc(100%-1.5rem)] truncate rounded-full bg-fog/90 px-3 py-1 text-[0.78rem] font-medium backdrop-blur md:bottom-4 md:left-4">
-            {a.place}
-          </span>
+          <Image src={a.image.src} alt={a.image.alt} fill sizes="(min-width: 640px) 420px, 80vw" className="object-cover transition-[scale] duration-[1.2s] ease-out-expo group-hover:scale-[1.04]" />
         </div>
         <span className="font-display text-[0.98rem] leading-snug font-semibold tracking-[-0.01em]">{a.name}</span>
         <span className="line-clamp-2 text-[0.85rem] leading-relaxed text-moss">{a.text}</span>
@@ -199,8 +196,9 @@ export function PlacesToVisit({
   }));
   return (
     <section id="attractions" aria-labelledby="places-title" className="flex scroll-mt-28 flex-col gap-8 pt-24 md:scroll-mt-36 md:pt-32">
-      <SectionHead id="places-title" title={title ?? `Places to visit in ${name}`} action={action} />
+      {grid ? <SectionHead id="places-title" title={title ?? `Top attractions in ${name}`} action={action} /> : null}
       <ThemedList
+        heading={grid ? undefined : { id: "places-title", title: title ?? `Top attractions in ${name}`, action }}
         label={`Places to visit in ${name}`}
         themes={themes}
         items={items}
@@ -243,7 +241,7 @@ export function ThingsToDo({
           {String(i + 1).padStart(2, "0")}
         </span>
         <div className="relative aspect-square w-24 shrink-0 overflow-hidden rounded-xl bg-cloud md:w-32">
-          <Image src={l.images[0]!.src} alt={l.images[0]!.alt} fill sizes="128px" className="object-cover transition-[scale] duration-700 ease-out-expo group-hover:scale-[1.06]" />
+          <Image src={l.images[0]!.src} alt={l.images[0]!.alt} fill sizes="640px" className="object-cover transition-[scale] duration-700 ease-out-expo group-hover:scale-[1.06]" />
         </div>
         <div className="flex min-w-0 flex-1 flex-col gap-1.5">
           <h3 className="font-display text-[1rem] leading-snug font-semibold tracking-[-0.01em] md:text-[1.1rem]">
@@ -269,7 +267,7 @@ export function ThingsToDo({
   }));
   return (
     <section id="things-to-do" aria-labelledby="todo-title" className="flex scroll-mt-28 flex-col gap-8 pt-24 md:scroll-mt-36 md:pt-32">
-      <SectionHead id="todo-title" title={title ?? `Things to do in ${name}`} action={action} />
+      <SectionHead id="todo-title" title={title ?? `Top things to do in ${name}`} action={action} />
       <ThemedList
         label={`Things to do in ${name}`}
         themes={themes}

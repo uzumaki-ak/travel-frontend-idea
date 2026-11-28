@@ -44,7 +44,7 @@ export function SectionNav({ links }: { links: SectionLink[] }) {
   }, [active]);
 
   return (
-    <nav aria-label="On this page" className="sticky top-[calc(var(--header-h)+env(safe-area-inset-top,0px))] z-30 mt-10 border-y border-ink/10 bg-fog/90 backdrop-blur-md md:top-[calc(var(--header-h)+2rem)]">
+    <nav aria-label="On this page" className="sticky top-[calc(var(--header-h)+env(safe-area-inset-top,0px))] z-30 mt-10 border-y border-ink/10 bg-fog/90 backdrop-blur-md md:top-(--header-h)">
       <ul ref={listRef} className="wrap scrollbar-none flex gap-1 overflow-x-auto">
         {links.map((l) => (
           <li key={l.id} className="shrink-0">

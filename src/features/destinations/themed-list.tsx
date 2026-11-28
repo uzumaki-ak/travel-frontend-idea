@@ -7,7 +7,7 @@
  * Either a swipe rail (`rail`) or a plain list styled by the caller.
  */
 import { useState } from "react";
-import { Rail } from "@/ui/rail";
+import { Rail, type RailHeading } from "@/ui/rail";
 
 export type ThemedItem = { key: string; themes: string[]; node: React.ReactNode };
 type Theme = { id: string; label: string };
@@ -22,13 +22,27 @@ type Props = {
   listClassName?: string;
   /** Wrapper around the list (e.g. the page gutter from a breakpoint up). */
   outerClassName?: string;
+  /** Rail only: section title drawn by the rail, with its arrows at the right. */
+  heading?: RailHeading;
 };
 
-export function ThemedList({ label, themes, items, rail = false, itemClassName = "", listClassName = "", outerClassName = "" }: Props) {
+export function ThemedList({ label, themes, items, rail = false, itemClassName = "", listClassName = "", outerClassName = "", heading }: Props) {
   const [theme, setTheme] = useState<string | null>(null);
   // Only themes that have something behind them.
   const options = themes.filter((t) => items.some((i) => i.themes.includes(t.id)));
   const shown = theme ? items.filter((i) => i.themes.includes(theme)) : items;
+
+  const chips =
+    options.length > 1 ? (
+        <div className="wrap">
+          <div role="group" aria-label={`${label}: themes`} className="scrollbar-none -mx-(--gutter-x) flex gap-2 overflow-x-auto px-(--gutter-x) md:mx-0 md:flex-wrap md:px-0">
+            <Chip on={!theme} onClick={() => setTheme(null)} label="All" count={items.length} />
+            {options.map((t) => (
+              <Chip key={t.id} on={theme === t.id} onClick={() => setTheme(theme === t.id ? null : t.id)} label={t.label} count={items.filter((i) => i.themes.includes(t.id)).length} />
+            ))}
+          </div>
+        </div>
+    ) : null;
 
   const cells = shown.map((i) => (
     <div key={i.key} className={itemClassName}>
@@ -38,19 +52,10 @@ export function ThemedList({ label, themes, items, rail = false, itemClassName =
 
   return (
     <div className="flex flex-col gap-7">
-      {options.length > 1 ? (
-        <div className="wrap">
-          <div role="group" aria-label={`${label}: themes`} className="scrollbar-none -mx-(--gutter-x) flex gap-2 overflow-x-auto px-(--gutter-x) md:mx-0 md:flex-wrap md:px-0">
-            <Chip on={!theme} onClick={() => setTheme(null)} label="All" count={items.length} />
-            {options.map((t) => (
-              <Chip key={t.id} on={theme === t.id} onClick={() => setTheme(theme === t.id ? null : t.id)} label={t.label} count={items.filter((i) => i.themes.includes(t.id)).length} />
-            ))}
-          </div>
-        </div>
-      ) : null}
+      {heading && rail ? null : chips}
       {rail ? (
         // Keyed by theme so the rail starts from its first card after a change.
-        <Rail key={theme ?? "all"} label={label}>
+        <Rail key={theme ?? "all"} label={label} heading={heading ? { ...heading, below: chips } : undefined}>
           {cells}
         </Rail>
       ) : (

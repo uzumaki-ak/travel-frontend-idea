@@ -20,6 +20,7 @@ import { EnquiryDialog } from "@/features/enquiry/enquiry-dialog";
 import { EnquirySection } from "@/features/enquiry/enquiry-section";
 import { TagGroups } from "@/features/experiences/tag-groups";
 import { SiteShell } from "@/features/site-chrome/site-shell";
+import { taxiTagGroup } from "@/features/site-chrome/taxi-tags";
 import { JsonLd } from "@/ui/json-ld";
 import { Rail } from "@/ui/rail";
 
@@ -87,7 +88,7 @@ export default async function DestinationPage({ params }: PageProps<"/destinatio
   );
 
   return (
-    <SiteShell section="/tours/">
+    <SiteShell section="/tours/" enquiry={false}>
       <GuideHero destination={destination} crumbs={crumbs} />
 
       <MustVisit destination={destination} />
@@ -96,8 +97,7 @@ export default async function DestinationPage({ params }: PageProps<"/destinatio
 
       {popular.length ? (
         <section aria-labelledby="popular-title" className="flex flex-col gap-8 pt-24 md:pt-32">
-          <SectionHead id="popular-title" title={`${name}'s most popular tours`} action={seeAll(toursHref, `See all ${listings.length} tours`)} />
-          <Rail label={`${name}'s most popular tours`}>
+          <Rail label={`Top ${name} tours`} heading={{ id: "popular-title", title: `Top ${name} tours`, action: seeAll(toursHref, "See all") }}>
             {popular.map((l) => (
               <div key={l.id} className={RAIL_ITEM}>
                 <TourCard listing={l} sizes={RAIL_SIZES} />
@@ -107,9 +107,9 @@ export default async function DestinationPage({ params }: PageProps<"/destinatio
         </section>
       ) : null}
 
-      <PlacesToVisit name={name} attractions={attractions} themes={destination.attractionThemes} />
+      <PlacesToVisit name={name} attractions={attractions} themes={[]} action={seeAll(`${toursHref}#attractions`, "See all")} />
 
-      <ThingsToDo name={name} experiences={experiences} themes={destination.experienceThemes} />
+      <ThingsToDo name={name} experiences={experiences} themes={[]} action={seeAll(`${toursHref}#experiences`, "See all")} />
 
       {/* One pale band: facts, then the practical information. */}
       <GoodToKnow name={name} facts={destination.facts} />
@@ -128,9 +128,9 @@ export default async function DestinationPage({ params }: PageProps<"/destinatio
 
       {cabs.length ? (
         <section id="cabs" aria-labelledby="cabs-title" className="flex scroll-mt-28 flex-col gap-8 py-24 md:scroll-mt-36 md:py-32">
-          <SectionHead id="cabs-title" title={`Cabs in ${name}`} action={seeAll("/cars/", "All cab routes")} />
           <ThemedList
             rail
+            heading={{ id: "cabs-title", title: `Cabs in ${name}`, action: seeAll("/cars/", "All cab routes") }}
             label={`Cabs in ${name}`}
             themes={destination.cabThemes}
             itemClassName={RAIL_ITEM}
@@ -139,7 +139,7 @@ export default async function DestinationPage({ params }: PageProps<"/destinatio
         </section>
       ) : null}
 
-      <HubReviews name={name} rating={stats.rating} reviewCount={stats.reviews} reviews={destination.reviews} limit={4} viewAllHref={destinationSectionPath(destination.slug, "reviews")} />
+      <HubReviews name={name} rating={stats.rating} reviewCount={stats.reviews} reviews={destination.reviews} />
 
       <FaqWithCallback title={`Questions about ${name}`} faqs={destination.faqs} callback={destination.callback} />
 
@@ -149,7 +149,7 @@ export default async function DestinationPage({ params }: PageProps<"/destinatio
 
       {tagGroups.length ? (
         <div className="wrap py-20 md:py-24">
-          <TagGroups groups={tagGroups} title={`Explore ${name}`} />
+          <TagGroups groups={[...tagGroups, taxiTagGroup()]} title={`Explore ${name}`} />
         </div>
       ) : null}
 

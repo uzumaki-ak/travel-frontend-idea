@@ -1,3 +1,5 @@
+import { EnquiryDialog } from "@/features/enquiry/enquiry-dialog";
+import { EnquirySection } from "@/features/enquiry/enquiry-section";
 import { MotionDirector } from "@/motion/motion-director";
 import { ContactDock } from "./contact-dock";
 import { SiteFooter } from "./site-footer";
@@ -8,7 +10,21 @@ import { SiteHeader } from "./site-header";
  * `section` is the nav path this page belongs to ("/" for home, "/tours/" for tour pages).
  * `dockAction` replaces the phone dock's "Send Enquiry" button.
  */
-export function SiteShell({ children, section = "/", dockAction }: { children: React.ReactNode; section?: string; dockAction?: React.ReactNode }) {
+export function SiteShell({
+  children,
+  section = "/",
+  dockAction,
+  enquiry = true,
+}: {
+  children: React.ReactNode;
+  section?: string;
+  dockAction?: React.ReactNode;
+  /**
+   * Every `#enquiry` link opens the enquiry form as a popup (never scrolls to a form).
+   * Pages with their own popup (prefilled from the page) pass false.
+   */
+  enquiry?: boolean;
+}) {
   return (
     <>
       <a
@@ -21,6 +37,11 @@ export function SiteShell({ children, section = "/", dockAction }: { children: R
       <main id="content">{children}</main>
       <SiteFooter />
       <ContactDock primary={dockAction} />
+      {enquiry ? (
+        <EnquiryDialog title="Send Enquiry">
+          <EnquirySection inDialog />
+        </EnquiryDialog>
+      ) : null}
       <MotionDirector />
     </>
   );

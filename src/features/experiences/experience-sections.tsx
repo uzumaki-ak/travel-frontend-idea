@@ -53,7 +53,7 @@ export function KeyFacts({ facts }: { facts: Experience["facts"] }) {
 
 export function Overview({ experience }: { experience: Experience }) {
   return (
-    <section id="overview" aria-labelledby="overview-title" className="scroll-mt-32 md:scroll-mt-44 flex flex-col gap-8">
+    <section id="overview" aria-labelledby="overview-title" className="scroll-mt-32 md:scroll-mt-36 flex flex-col gap-8">
       <SectionTitle id="overview-title">
         About this experience
       </SectionTitle>
@@ -87,7 +87,7 @@ export function Overview({ experience }: { experience: Experience }) {
 export function Inclusions({ includes, excludes }: { includes: string[]; excludes: string[] }) {
   if (!includes.length && !excludes.length) return null;
   return (
-    <section id="included" aria-labelledby="includes-title" className="scroll-mt-32 md:scroll-mt-44 flex flex-col gap-8">
+    <section id="included" aria-labelledby="includes-title" className="scroll-mt-32 md:scroll-mt-36 flex flex-col gap-8">
       <SectionTitle id="includes-title">
         What’s included
       </SectionTitle>
@@ -122,7 +122,7 @@ export function GoodToKnow({ experience }: { experience: Experience }) {
   const { importantInfo, notSuitableFor, meetingPoint } = experience;
   if (!importantInfo.length && !notSuitableFor.length && !meetingPoint) return null;
   return (
-    <section id="know" aria-labelledby="know-title" className="scroll-mt-32 md:scroll-mt-44 flex flex-col gap-8">
+    <section id="know" aria-labelledby="know-title" className="scroll-mt-32 md:scroll-mt-36 flex flex-col gap-8">
       <SectionTitle id="know-title">
         Good to know
       </SectionTitle>
@@ -168,7 +168,7 @@ export function GoodToKnow({ experience }: { experience: Experience }) {
 export function ExperienceFaq({ faqs }: { faqs: Experience["faqs"] }) {
   if (!faqs.length) return null;
   return (
-    <section id="faq" aria-labelledby="faq-title" className="scroll-mt-32 md:scroll-mt-44 flex flex-col gap-8">
+    <section id="faq" aria-labelledby="faq-title" className="scroll-mt-32 md:scroll-mt-36 flex flex-col gap-8">
       <SectionTitle id="faq-title">
         Frequently asked
       </SectionTitle>

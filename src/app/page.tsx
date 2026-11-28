@@ -1,6 +1,5 @@
 import { siteConfig } from "@/config/site";
 import { home } from "@/content/home";
-import { EnquirySection } from "@/features/enquiry/enquiry-section";
 import { CabServicesSection } from "@/features/home/cab-services-section";
 import { DestinationsSection } from "@/features/home/destinations-section";
 import { HeroSection } from "@/features/home/hero-section";
@@ -43,7 +42,6 @@ export default function HomePage() {
       <DayToursSection />
       <DestinationsSection />
       <CabServicesSection />
-      <EnquirySection />
       <JsonLd data={structuredData} />
     </SiteShell>
   );

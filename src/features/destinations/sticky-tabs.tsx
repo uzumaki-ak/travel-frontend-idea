@@ -39,7 +39,7 @@ export function StickyTabs({ children, floating, desktopOnly = false }: { childr
       <div
         aria-hidden={!show}
         inert={!show}
-        className={`fixed inset-x-0 top-[calc(var(--header-h)+0.5rem+env(safe-area-inset-top,0px))] z-40 justify-center px-3 ${desktopOnly ? "hidden lg:flex" : "flex"} transition-[opacity,translate] duration-500 ease-out-expo md:top-[calc(var(--header-h)+2.5rem)] ${
+        className={`fixed inset-x-0 top-[calc(var(--header-h)+env(safe-area-inset-top,0px))] z-40 justify-center border-b border-ink/10 bg-fog/75 px-3 py-1.5 backdrop-blur-xl backdrop-saturate-150 md:top-(--header-h) ${desktopOnly ? "hidden lg:flex" : "flex"} transition-[opacity,translate] duration-500 ease-out-expo ${
           show ? "translate-y-0 opacity-100" : "pointer-events-none -translate-y-3 opacity-0"
         }`}
       >

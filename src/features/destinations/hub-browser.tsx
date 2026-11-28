@@ -99,14 +99,14 @@ export function HubBrowser({ name, categories, listings, interlude }: Props) {
   const remaining = results.length - shown.length;
 
   return (
-    <div ref={top} className="scroll-mt-40 md:scroll-mt-52">
+    <div ref={top} className="scroll-mt-40 md:scroll-mt-44">
       {/* Phones and tablets: sticky bar with "Filters" + quick chips. */}
-      <div className="sticky top-[calc(var(--header-h)+env(safe-area-inset-top,0px))] z-30 border-y border-ink/10 bg-cloud/90 backdrop-blur-md md:top-[calc(var(--header-h)+2rem)] lg:hidden">
-        <div className="wrap flex items-center gap-3 py-3">
+      <div className="sticky top-[calc(var(--header-h)+4rem+env(safe-area-inset-top,0px))] z-30 border-y border-ink/10 bg-cloud/90 backdrop-blur-md md:top-[calc(var(--header-h)+4.5rem)] lg:hidden">
+        <div className="wrap flex items-center gap-2 py-2 sm:gap-3 sm:py-3">
           <button
             type="button"
             onClick={() => setSheetOpen(true)}
-            className="inline-flex shrink-0 cursor-pointer items-center gap-2 rounded-full border border-ink bg-ink py-2 pr-4 pl-3.5 font-display text-[0.92rem] font-semibold text-fog transition-transform duration-300 ease-out-expo hover:-translate-y-0.5"
+            className="inline-flex shrink-0 cursor-pointer items-center gap-1.5 rounded-full border border-ink bg-ink py-1.5 pr-3 pl-2.5 font-display text-[0.8rem] font-semibold text-fog sm:gap-2 sm:py-2 sm:pr-4 sm:pl-3.5 sm:text-[0.92rem] transition-transform duration-300 ease-out-expo hover:-translate-y-0.5"
           >
             <svg aria-hidden="true" viewBox="0 0 16 16" className="size-4 fill-none stroke-current" strokeWidth="1.6" strokeLinecap="round">
               <path d="M2 4h7M12 4h2M2 12h2M7 12h7" />
@@ -124,7 +124,7 @@ export function HubBrowser({ name, categories, listings, interlude }: Props) {
                   type="button"
                   aria-pressed={c.on}
                   onClick={() => toggleTheme(c.id)}
-                  className="group inline-flex cursor-pointer items-center gap-2 rounded-full border border-ink/15 bg-fog py-2 pr-4 pl-3 font-display text-[0.92rem] font-medium transition-colors hover:border-ink aria-pressed:border-ink aria-pressed:bg-ink aria-pressed:text-fog"
+                  className="group inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-ink/15 bg-fog py-1.5 pr-3 pl-2 font-display text-[0.8rem] font-medium sm:gap-2 sm:py-2 sm:pr-4 sm:pl-3 sm:text-[0.92rem] transition-colors hover:border-ink aria-pressed:border-ink aria-pressed:bg-ink aria-pressed:text-fog"
                 >
                   <span
                     aria-hidden="true"
@@ -148,7 +148,7 @@ export function HubBrowser({ name, categories, listings, interlude }: Props) {
 
       <div className="wrap pt-8 pb-4 lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:items-start lg:gap-10 xl:grid-cols-[16.5rem_minmax(0,1fr)] xl:gap-12">
         {/* Desktop: filter sidebar. */}
-        <aside aria-label="Filter tours" className="sticky top-[calc(var(--header-h)+3rem)] hidden max-h-[calc(100dvh-var(--header-h)-4rem)] flex-col overflow-hidden rounded-xl border border-ink/10 bg-fog lg:flex">
+        <aside aria-label="Filter tours" className="sticky top-[calc(var(--header-h)+1rem)] hidden max-h-[calc(100dvh-var(--header-h)-2rem)] flex-col overflow-hidden rounded-xl border border-ink/10 bg-fog lg:flex">
           <div className="flex items-center justify-between gap-3 border-b border-ink/10 px-5 py-4">
             <span className="flex items-center gap-2 font-display text-[1.1rem] font-bold tracking-[-0.01em]">
               Filters
@@ -197,12 +197,9 @@ export function HubBrowser({ name, categories, listings, interlude }: Props) {
           <button
             type="button"
             onClick={() => withTransition(() => setLimit((n) => n + PAGE))}
-            className="group mx-auto inline-flex cursor-pointer items-center gap-3 rounded-full border border-ink/20 py-2 pr-2 pl-6 font-display font-semibold transition-colors hover:border-ink hover:bg-ink hover:text-fog"
+            className="mx-auto inline-flex cursor-pointer items-center rounded-full border border-ink/20 px-7 py-3 font-display font-semibold transition-colors hover:border-ink hover:bg-ink hover:text-fog"
           >
             Show {Math.min(PAGE, remaining)} more
-            <span className="grid size-9 place-items-center rounded-full bg-ink text-fog transition-transform duration-500 ease-out-expo group-hover:translate-x-1 group-hover:bg-fog group-hover:text-ink">
-              <ArrowRightIcon />
-            </span>
           </button>
         ) : null}
         </div>

@@ -1,47 +1,43 @@
+import Image from "next/image";
 import { resolveSitePath } from "@/content/routes";
 import { home } from "@/content/home";
-import { DestinationPreview } from "./destination-preview";
+import { ArrowUpRightIcon } from "@/ui/icons";
+import { Rail } from "@/ui/rail";
+import { RippleTile } from "@/features/tours/tour-card";
 
 /**
- * Six link lists from the homepage (tourism guides, packages, camping,
- * honeymoon, Arunachal, things to do) as one editorial index. Links flow
- * like a sentence; on desktop each one shows its own photo on hover.
+ * The homepage's link lists (tourism guides, packages, camping, honeymoon,
+ * Arunachal, things to do), each as a row of photo cards. Titles and links are
+ * the live site's, word for word.
  */
 export function DestinationsSection() {
   const groups = home.destinationGroups;
-  const previews = groups.flatMap((g) => g.items).filter((item) => item.image !== null);
 
   return (
-    <section aria-label="Destinations" className="relative py-24 md:py-36" data-preview-zone="">
-      <div className="wrap flex flex-col gap-16 md:gap-24">
-        {groups.map((group) => (
-          <div key={group.title} className="grid gap-6 md:grid-cols-12 md:gap-10">
-            <h2 data-motion="rise" className="label text-moss md:col-span-3 md:pt-3">
-              {group.title}
-            </h2>
-            <ul className="flex flex-wrap items-baseline gap-x-3 gap-y-1 md:col-span-9">
-              {group.items.map((item, i) => (
-                <li key={item.href} data-motion="rise" className="flex items-baseline gap-3">
-                  <a
-                    href={resolveSitePath(item.href)}
-                    data-preview={item.image ?? undefined}
-                    className="font-display text-[clamp(1.45rem,3.3vw,2.75rem)] leading-[1.15] font-semibold tracking-[-0.025em] decoration-mandarin decoration-2 underline-offset-[0.18em] transition-colors hover:text-river hover:underline"
-                  >
-                    {item.title}
-                  </a>
-                  {i < group.items.length - 1 ? (
-                    <span aria-hidden="true" className="font-display text-[clamp(1.45rem,3.3vw,2.75rem)] text-ink/20">
-                      /
-                    </span>
-                  ) : null}
-                </li>
-              ))}
-            </ul>
-          </div>
-        ))}
-      </div>
-
-      <DestinationPreview images={[...new Set(previews.map((p) => p.image as string))]} />
+    <section aria-label="Destinations" className="flex flex-col gap-20 py-24 md:gap-28 md:py-32">
+      {groups.map((group, g) => (
+        <Rail key={group.title} label={group.title} heading={{ id: `dest-group-${g}`, title: group.title }}>
+          {group.items.map((item) => (
+            <a
+              key={item.href}
+              href={resolveSitePath(item.href)}
+              draggable={false}
+              className="group relative block aspect-square w-[56vw] max-w-[15rem] shrink-0 snap-start overflow-clip rounded-xl bg-river sm:w-[15rem]"
+            >
+              {item.image ? (
+                <Image src={item.image} alt="" fill sizes="(min-width: 640px) 240px, 56vw" draggable={false} className="object-cover transition-transform duration-[1.2s] ease-out-expo group-hover:scale-[1.05]" />
+              ) : (
+                <RippleTile />
+              )}
+              <span aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-river-deep/85 via-river-deep/15 to-transparent" />
+              <span className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-4 text-fog">
+                <span className="font-display text-[1.05rem] leading-snug font-semibold tracking-[-0.01em]">{item.title}</span>
+                <ArrowUpRightIcon className="shrink-0 transition-transform duration-500 ease-out-expo group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </span>
+            </a>
+          ))}
+        </Rail>
+      ))}
     </section>
   );
 }

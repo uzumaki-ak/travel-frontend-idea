@@ -21,6 +21,7 @@ import { SectionNav, type SectionLink } from "@/features/experiences/section-nav
 import { StickyTicket } from "@/features/experiences/sticky-ticket";
 import { TagGroups } from "@/features/experiences/tag-groups";
 import { SiteShell } from "@/features/site-chrome/site-shell";
+import { taxiTagGroup } from "@/features/site-chrome/taxi-tags";
 import { JsonLd } from "@/ui/json-ld";
 import { Rail } from "@/ui/rail";
 
@@ -64,7 +65,7 @@ export default async function ExperiencePage({ params }: PageProps<"/experiences
   const tagGroups = experience.tagGroups.map((g) => ({ title: g.title, links: g.links.map((l) => ({ label: l.label, href: resolveSitePath(l.href) })) }));
 
   return (
-    <SiteShell section="/tours/" dockAction={<BookingDockButton />}>
+    <SiteShell section="/tours/" dockAction={<BookingDockButton />} enquiry={false}>
       <ExperienceHero experience={experience} crumbs={crumbs} />
       <ExperienceGallery photos={experience.gallery} title={experience.title} />
       <KeyFacts facts={experience.facts} />
@@ -100,15 +101,10 @@ export default async function ExperiencePage({ params }: PageProps<"/experiences
 
       {related.length ? (
         <section aria-labelledby="related-title" className="flex flex-col gap-10 bg-cloud py-20 md:py-28">
-          <div className="wrap">
-            <h2 id="related-title" data-motion="lines" className="font-display text-title font-bold tracking-[-0.03em]">
-              You might also like
-            </h2>
-          </div>
-          <Rail label="Related experiences">
+          <Rail label="Related experiences" heading={{ id: "related-title", title: "You might also like" }}>
             {related.map((card) => (
-              <div key={card.slug} className="w-[78vw] max-w-[22rem] shrink-0 snap-start sm:w-[21rem]">
-                <ExperienceCard card={card} sizes="(min-width: 640px) 336px, 78vw" />
+              <div key={card.slug} className="w-[58vw] max-w-[16rem] shrink-0 snap-start sm:w-[16rem]">
+                <ExperienceCard card={card} sizes="(min-width: 640px) 256px, 58vw" />
               </div>
             ))}
           </Rail>
@@ -117,7 +113,7 @@ export default async function ExperiencePage({ params }: PageProps<"/experiences
 
       {tagGroups.length ? (
         <div className="wrap py-20 md:py-24">
-          <TagGroups groups={tagGroups} />
+          <TagGroups groups={[...tagGroups, taxiTagGroup()]} />
         </div>
       ) : null}
 
@@ -141,6 +137,7 @@ function sectionLinks(e: Experience): SectionLink[] {
     { id: "overview", label: "Overview" },
     { id: "packages", label: "Packages" },
     { id: "itinerary", label: "Itinerary" },
+    e.packages.some((p) => p.hotels.length > 0) && { id: "stays", label: "Stays" },
     (e.includes.length > 0 || e.excludes.length > 0) && { id: "included", label: "What’s included" },
     (e.importantInfo.length > 0 || e.notSuitableFor.length > 0 || Boolean(e.meetingPoint)) && { id: "know", label: "Good to know" },
     (e.reviews.length > 0 || e.rating.count > 0) && { id: "reviews", label: "Reviews" },

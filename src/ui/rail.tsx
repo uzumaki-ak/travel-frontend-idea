@@ -2,7 +2,7 @@
 
 /**
  * Horizontal rail built on native scrolling + scroll-snap (fast, touch-native,
- * keyboard-scrollable). Adds: arrow buttons, a progress line, and click-drag
+ * keyboard-scrollable). Adds: arrow buttons (top right, tablet up) and click-drag
  * for mouse users. Clicks that end a drag are swallowed so cards don't open.
  */
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
@@ -10,10 +10,15 @@ import { ArrowLeftIcon, ArrowRightIcon } from "@/ui/icons";
 
 const DRAG_THRESHOLD_PX = 6;
 
-export function Rail({ label, children }: { label: string; children: ReactNode }) {
+export type RailHeading = { id: string; title: string; action?: ReactNode; /** Shown under the title row (e.g. filter chips). */ below?: ReactNode };
+
+/**
+ * `heading`: the section title is drawn by the rail, with the arrows at its right
+ * (tablet up), instead of a progress line and arrows under the cards.
+ */
+export function Rail({ label, children, heading }: { label: string; children: ReactNode; heading?: RailHeading }) {
   const scroller = useRef<HTMLDivElement>(null);
   const [edges, setEdges] = useState({ atStart: true, atEnd: false });
-  const [progress, setProgress] = useState(0);
   const drag = useRef({ active: false, moved: false, startX: 0, startScroll: 0 });
 
   const measure = useCallback(() => {
@@ -21,7 +26,6 @@ export function Rail({ label, children }: { label: string; children: ReactNode }
     if (!el) return;
     const max = el.scrollWidth - el.clientWidth;
     setEdges({ atStart: el.scrollLeft <= 2, atEnd: el.scrollLeft >= max - 2 });
-    setProgress(max > 0 ? el.scrollLeft / max : 1);
   }, []);
 
   useEffect(() => {
@@ -76,8 +80,34 @@ export function Rail({ label, children }: { label: string; children: ReactNode }
     }
   };
 
+  const arrows = (
+    <div className="flex gap-2">
+      <RailButton label="Previous" disabled={edges.atStart} onClick={() => page(-1)}>
+        <ArrowLeftIcon />
+      </RailButton>
+      <RailButton label="Next" disabled={edges.atEnd} onClick={() => page(1)}>
+        <ArrowRightIcon />
+      </RailButton>
+    </div>
+  );
+
   return (
-    <div className="flex flex-col gap-8">
+    <div className={`flex flex-col ${heading ? "gap-8 md:gap-10" : "md:gap-5"}`}>
+      {heading ? (
+        <div className="wrap flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+          <h2 id={heading.id} className="font-display text-title font-bold tracking-[-0.03em]">
+            {heading.title}
+          </h2>
+          <div className="flex items-center gap-6">
+            {heading.action}
+            <div className="hidden md:block">{arrows}</div>
+          </div>
+        </div>
+      ) : (
+        /* No heading: the arrows sit above the row, on the right (desktop). */
+        <div className="wrap hidden justify-end md:flex">{arrows}</div>
+      )}
+      {heading?.below}
       <div
         ref={scroller}
         role="region"
@@ -89,6 +119,7 @@ export function Rail({ label, children }: { label: string; children: ReactNode }
         onPointerUp={endDrag}
         onPointerCancel={endDrag}
         onClickCapture={onClickCapture}
+        onDragStart={(e) => e.preventDefault()}
         // `relative` makes this the containing block, so absolutely positioned children
         // (e.g. sr-only text) are clipped by the rail instead of widening the whole page.
         className="scrollbar-none relative flex snap-x snap-mandatory gap-5 overflow-x-auto overscroll-x-contain scroll-px-(--gutter-x) px-[max(var(--gutter-x),env(safe-area-inset-left,0px))] pb-2 select-none data-dragging:snap-none data-dragging:cursor-grabbing md:cursor-grab md:gap-7"
@@ -98,22 +129,6 @@ export function Rail({ label, children }: { label: string; children: ReactNode }
         <div aria-hidden="true" className="w-px shrink-0" />
       </div>
 
-      <div className="wrap flex items-center gap-6">
-        <div className="relative h-px flex-1 bg-ink/15">
-          <div
-            className="absolute inset-y-0 left-0 w-full origin-left bg-ink transition-transform duration-300 ease-out"
-            style={{ transform: `scaleX(${Math.max(progress, 0.04)})` }}
-          />
-        </div>
-        <div className="flex gap-2">
-          <RailButton label="Previous" disabled={edges.atStart} onClick={() => page(-1)}>
-            <ArrowLeftIcon />
-          </RailButton>
-          <RailButton label="Next" disabled={edges.atEnd} onClick={() => page(1)}>
-            <ArrowRightIcon />
-          </RailButton>
-        </div>
-      </div>
     </div>
   );
 }

@@ -37,9 +37,9 @@ export function CabPageView({ page }: { page: CabPage }) {
     <SiteShell section="/cars/">
       <section aria-labelledby={title ? "cab-title" : undefined} className="wrap pt-[calc(var(--header-h)+1.5rem)] md:pt-[calc(var(--header-h)+2.5rem)]">
         {/* Inset "window" (like the homepage panorama) so the header always sits on the light page. */}
-        <div className={`relative isolate overflow-clip rounded-tl-[2.5rem] rounded-br-[2.5rem] bg-river-deep px-5 py-10 sm:px-8 md:px-12 md:py-14`}>
+        <div className={`relative isolate rounded-tl-[2.5rem] rounded-br-[2.5rem] bg-river-deep px-5 py-10 sm:px-8 md:px-12 md:py-14`}>
         {page.heroImage ? (
-          <div aria-hidden="true" className="absolute inset-0 -z-10">
+          <div aria-hidden="true" className="absolute inset-0 -z-10 overflow-clip rounded-tl-[2.5rem] rounded-br-[2.5rem]">
             <div data-speed="0.12" className="absolute -inset-y-[10%] inset-x-0">
               <Image src={page.heroImage} alt="" fill preload sizes="100vw" className="object-cover" />
             </div>
@@ -77,7 +77,7 @@ export function CabPageView({ page }: { page: CabPage }) {
           </div>
 
           {/* The booking box (Outstation, Sightseeing, Airport, Hourly), opened on this page's route. */}
-          <div id="enquiry" className="hero-pop scroll-mt-28 text-ink lg:col-span-12 [--delay:250ms]">
+          <div id="book" className="hero-pop scroll-mt-28 text-ink lg:col-span-12 [--delay:250ms]">
             <Suspense fallback={<div className="h-48 rounded-2xl bg-fog/90" />}>
               <BookingBox config={boxConfig()} initial={booking.initial} sticky />
             </Suspense>

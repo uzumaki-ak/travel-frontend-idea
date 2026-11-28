@@ -61,10 +61,10 @@ export function TourCard({ listing, gallery = false, summary = false, rowOnPhone
             const i = Math.round(el.scrollLeft / Math.max(1, el.clientWidth));
             if (i !== index) setIndex(i);
           }}
-          className={`scrollbar-none absolute inset-0 z-[6] flex overscroll-x-contain ${photos.length > 1 ? "snap-x snap-mandatory overflow-x-auto" : "overflow-hidden"}`}
+          className={`scrollbar-none absolute inset-0 z-[6] flex ${photos.length > 1 ? "snap-x snap-mandatory overflow-x-auto overscroll-x-contain" : "overflow-clip"}`}
         >
           {photos.map((p) => (
-            <Link key={p.src} href={href} tabIndex={-1} aria-hidden="true" className="relative block h-full w-full shrink-0 snap-center snap-always overflow-hidden">
+            <Link key={p.src} href={href} tabIndex={-1} aria-hidden="true" draggable={false} className="relative block h-full w-full shrink-0 snap-center snap-always overflow-hidden">
               <Image
                 src={p.src}
                 alt=""
@@ -79,11 +79,7 @@ export function TourCard({ listing, gallery = false, summary = false, rowOnPhone
         <span aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 z-[7] h-1/3 bg-gradient-to-t from-river-deep/45 to-transparent" />
 
         {listing.badge ? <span className={`pointer-events-none absolute z-10 rounded-full bg-mandarin label text-ink ${row ? "top-2.5 left-2.5 px-2 py-0.5 sm:top-4 sm:left-4 sm:px-3 sm:py-1" : "top-4 left-4 px-3 py-1"}`}>{listing.badge}</span> : null}
-        {saving ? <span className={`pointer-events-none absolute top-4 right-4 z-10 rounded-full bg-jade px-2.5 py-1 label text-river-deep ${row ? "hidden sm:block" : ""}`}>−{saving}%</span> : null}
-        <span className={`pointer-events-none absolute bottom-4 left-4 z-10 items-center gap-1.5 rounded-full bg-fog/90 px-3 py-1 text-[0.8rem] backdrop-blur ${row ? "hidden sm:inline-flex" : "inline-flex"}`}>
-          <ClockIcon />
-          {listing.durationLabel}
-        </span>
+        {saving ? <span className={`pointer-events-none absolute top-4 right-4 z-10 rounded-full bg-jade px-2.5 py-1 label text-river-deep ${row ? "hidden sm:block" : ""}`}>{saving}% off</span> : null}
 
         {photos.length > 1 ? (
           <>
@@ -129,13 +125,11 @@ export function TourCard({ listing, gallery = false, summary = false, rowOnPhone
             {listing.route.length > 2 ? <span className="shrink-0 text-mandarin">+{listing.route.length - 2}</span> : null}
           </span>
         ) : null}
-        {row ? (
-          <span className="inline-flex items-center gap-1.5 text-[0.82rem] text-moss sm:hidden">
-            <ClockIcon />
-            {listing.durationLabel}
-          </span>
-        ) : null}
         {summary ? <p className={`line-clamp-2 text-[0.92rem] leading-relaxed text-moss ${row ? "hidden sm:block" : ""}`}>{listing.summary}</p> : null}
+        <span className="inline-flex items-center gap-1.5 text-[0.82rem] text-moss">
+          <ClockIcon />
+          {listing.durationLabel}
+        </span>
         <div className={`mt-auto flex items-end justify-between gap-3 ${row ? "pt-1 sm:pt-2" : "pt-2"}`}>
           {listing.rating.count ? (
             <span className="flex items-center gap-1 text-[0.9rem]">

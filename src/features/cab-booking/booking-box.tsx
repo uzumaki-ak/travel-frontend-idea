@@ -236,18 +236,18 @@ export function BookingBox({
             <div
               aria-hidden={!away}
               inert={!away}
-              className={`fixed inset-x-0 top-[calc(var(--header-h)+0.5rem+env(safe-area-inset-top,0px))] z-40 flex justify-center px-3 transition-[opacity,translate] duration-500 ease-out-expo md:top-[calc(var(--header-h)+2.5rem)] ${
+              className={`fixed inset-x-0 top-[calc(var(--header-h)+env(safe-area-inset-top,0px))] z-40 justify-center border-b border-ink/10 bg-fog/75 px-3 py-1.5 backdrop-blur-xl backdrop-saturate-150 md:top-(--header-h) flex transition-[opacity,translate] duration-500 ease-out-expo ${
                 away ? "translate-y-0 opacity-100" : "pointer-events-none -translate-y-3 opacity-0"
               }`}
             >
-              <nav aria-label="Book a cab" className="scrollbar-none flex max-w-full gap-1 overflow-x-auto rounded-full border border-fog/10 bg-river-deep/90 p-1.5 shadow-[0_12px_40px_-12px_rgb(8_44_41/0.6)] backdrop-blur-md">
-                {TABS.map(({ id, label, Icon }) => (
+              <nav aria-label="Book a cab" className="scrollbar-none flex max-w-full gap-1 overflow-x-auto p-1">
+                {TABS.map(({ id, label }) => (
                   <button
                     key={id}
                     type="button"
                     onClick={() => jumpTo(id)}
                     className={`inline-flex shrink-0 cursor-pointer items-center gap-2 rounded-full px-3 py-2 font-display text-[0.82rem] font-semibold whitespace-nowrap transition-colors sm:px-4 sm:py-2.5 sm:text-[0.92rem] md:px-6 md:py-3 md:text-[1rem] ${
-                      tab === id ? "bg-fog text-ink" : "text-fog hover:bg-fog/15"
+                      tab === id ? "bg-ink text-fog" : "text-ink/80 hover:bg-ink/8 hover:text-ink"
                     }`}
                   >
                     {id === "sightseeing" ? <><span className="sm:hidden">Sightseeing</span><span className="hidden sm:inline">{label}</span></> : label}

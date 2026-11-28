@@ -84,7 +84,7 @@ export function ReadMore({ children, lines = 6, className = "" }: { children: Re
           aria-expanded={open}
           aria-controls={id}
           onClick={toggle}
-          className="cursor-pointer font-display text-[0.95rem] font-semibold underline decoration-mandarin decoration-2 underline-offset-[6px] transition-colors hover:text-mandarin"
+          className="cursor-pointer font-display text-[0.95rem] font-semibold underline decoration-jade decoration-2 underline-offset-[6px] transition-colors hover:text-mandarin"
         >
           {open ? "Read less" : "Read more"}
         </button>

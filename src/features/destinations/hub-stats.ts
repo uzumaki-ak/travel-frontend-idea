@@ -20,4 +20,4 @@ export function hubStats({ listings }: Destination): HubStats {
 
 /** Rail card width (phones: most of the screen, so the next card peeks in). */
 export const RAIL_ITEM = "w-[60vw] max-w-[16rem] shrink-0 snap-start sm:w-[15.5rem]";
-export const RAIL_SIZES = "(min-width: 640px) 248px, 60vw";
+export const RAIL_SIZES = "(min-width: 640px) 480px, 90vw";

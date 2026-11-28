@@ -75,7 +75,7 @@ export function PackagePicker({ experienceTitle, packages }: PackagePickerProps)
   };
 
   return (
-    <section id="packages" aria-labelledby="packages-title" className="scroll-mt-32 md:scroll-mt-44 bg-cloud py-20 md:py-28">
+    <section id="packages" aria-labelledby="packages-title" className="scroll-mt-32 md:scroll-mt-36 bg-cloud py-20 md:py-28">
       <div className="wrap flex flex-col gap-12">
         <h2 id="packages-title" data-motion="lines" className="font-display text-title font-bold tracking-[-0.03em]">
           Choose your package
@@ -101,6 +101,7 @@ export function PackagePicker({ experienceTitle, packages }: PackagePickerProps)
               </div>
             </Step>
 
+            {selection.mode === "group" && !pkg.askGroupSize ? null : (
             <Step n="02" title={selection.mode === "group" ? "Group size" : "Tickets"}>
               {selection.mode === "group" ? (
                 <GroupStepper pkg={pkg} travellers={selection.travellers} onChange={(n) => changeTravellers({ mode: "group", travellers: n })} />
@@ -120,12 +121,21 @@ export function PackagePicker({ experienceTitle, packages }: PackagePickerProps)
                 </div>
               )}
             </Step>
+            )}
           </div>
 
           {/* Details of the selected package. Re-keyed so it animates on change. */}
-          <div id="itinerary" className="scroll-mt-32 md:scroll-mt-44 min-w-0 lg:col-span-7">
+          <div id="itinerary" className="scroll-mt-32 md:scroll-mt-36 min-w-0 lg:col-span-7">
             <PackageDetails key={pkg.id} pkg={pkg} />
           </div>
+
+          {/* Stays of the selected package: its own section (a tab in the sticky section bar). */}
+          {pkg.hotels.length ? (
+            <div id="stays" className="flex scroll-mt-32 min-w-0 flex-col gap-6 md:scroll-mt-36 lg:col-span-7">
+              <h3 className="font-display text-[1.6rem] font-bold tracking-[-0.02em]">Stays</h3>
+              <HotelList key={pkg.id} hotels={pkg.hotels} />
+            </div>
+          ) : null}
         </div>
       </div>
     </section>
@@ -268,7 +278,7 @@ function HotelList({ hotels }: { hotels: PackageHotel[] }) {
   const [index, setIndex] = useState(0);
   return (
     <>
-      <ul className="scrollbar-none -mx-6 flex snap-x snap-mandatory gap-3 overflow-x-auto scroll-px-6 px-6 pb-1 sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:px-0 sm:pb-0">
+      <ul className="scrollbar-none -mx-(--gutter-x) flex snap-x snap-mandatory gap-3 overflow-x-auto scroll-px-(--gutter-x) px-(--gutter-x) pb-1 sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:px-0 sm:pb-0">
         {hotels.map((h) => {
           const photos = hotelPhotos(h);
           const cover = photos[0];
@@ -333,11 +343,10 @@ function hotelPhotos(h: PackageHotel) {
 function PackageDetails({ pkg }: { pkg: ExperiencePackage }) {
   const tabs = [
     { id: "itinerary", label: "Itinerary" },
-    ...(pkg.hotels.length ? [{ id: "stays", label: "Stays" }] : []),
     { id: "glance", label: "At a glance" },
   ];
   return (
-    <div className="flex flex-col gap-6 rounded-tl-[2.25rem] rounded-br-[2.25rem] bg-fog p-6 motion-safe:animate-[fade-in_0.5s_var(--ease-out-expo)] md:p-8">
+    <div className="flex flex-col gap-6 rounded-xl bg-fog p-6 motion-safe:animate-[fade-in_0.5s_var(--ease-out-expo)] md:p-8">
       <h3 className="font-display text-[1.4rem] leading-tight font-semibold tracking-[-0.01em]">{pkg.name}</h3>
       <Tabs.Root defaultValue="itinerary" className="flex flex-col gap-7">
         <Tabs.List aria-label="Package details" className="flex gap-6 border-b border-ink/12">
@@ -355,12 +364,6 @@ function PackageDetails({ pkg }: { pkg: ExperiencePackage }) {
         <Tabs.Content value="itinerary" className="focus-visible:outline-offset-8">
           <ItineraryTimeline days={pkg.itinerary} />
         </Tabs.Content>
-
-        {pkg.hotels.length ? (
-          <Tabs.Content value="stays" className="focus-visible:outline-offset-8">
-            <HotelList hotels={pkg.hotels} />
-          </Tabs.Content>
-        ) : null}
 
         <Tabs.Content value="glance" className="focus-visible:outline-offset-8">
           <ul className="grid gap-3 sm:grid-cols-2">

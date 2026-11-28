@@ -43,7 +43,7 @@ export function HeroSection() {
           </p>
 
           <div
-            className="hero-fade flex flex-wrap items-center gap-3"
+            className="hero-fade hidden flex-wrap items-center gap-3 md:flex"
             style={{ "--delay": "780ms" } as React.CSSProperties}
           >
             <a
@@ -73,8 +73,21 @@ export function HeroSection() {
         </div>
       </div>
 
-      {/* Panorama: opens from a slit on load (CSS), then widens to full bleed on scroll (GSAP). */}
-      <figure className="relative mt-14 md:mt-20">
+      {/* Phones: a banner that opens the enquiry popup, in place of the panorama. */}
+      <div className="wrap mt-12 md:hidden">
+        <a href="#enquiry" className="group flex items-center justify-between gap-4 rounded-xl bg-river p-5 text-fog">
+          <span className="flex flex-col gap-1">
+            <span className="font-display text-[1.2rem] leading-tight font-bold tracking-[-0.02em]">Couldn&apos;t find what you&apos;re looking for?</span>
+            <span className="text-[0.88rem] text-fog/75">Tell us your plan and we&apos;ll call you back.</span>
+          </span>
+          <span className="grid size-11 shrink-0 place-items-center rounded-full bg-mandarin text-ink transition-transform duration-500 ease-out-expo group-hover:translate-x-1">
+            <ArrowRightIcon />
+          </span>
+        </a>
+      </div>
+
+      {/* Panorama (tablet up): opens from a slit on load (CSS), then widens to full bleed on scroll (GSAP). */}
+      <figure className="relative mt-14 hidden md:mt-20 md:block">
         <div
           data-motion="panorama"
           className="relative overflow-clip [clip-path:inset(0_var(--gutter-x)_0_var(--gutter-x)_round_28px)]"
@@ -88,9 +101,9 @@ export function HeroSection() {
               sizes="100vw"
               className="object-cover will-change-transform"
             />
-            <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-2/5 overflow-clip">
-              <div className="mist absolute -inset-x-1/4 bottom-[-30%] h-full bg-[radial-gradient(50%_60%_at_30%_70%,rgb(240_243_240/0.55),transparent_70%),radial-gradient(40%_55%_at_75%_80%,rgb(240_243_240/0.45),transparent_70%)]" />
-            </div>
+            {/* Bottom edge: a soft blur that fades into the page, no hard line. */}
+            <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 backdrop-blur-md [mask-image:linear-gradient(to_bottom,transparent,black_75%)]" />
+            <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-b from-transparent to-fog/70" />
           </div>
         </div>
         <figcaption className="wrap mt-4 flex items-center justify-between label text-moss">

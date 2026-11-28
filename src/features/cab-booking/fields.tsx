@@ -85,7 +85,7 @@ export function CityField({ label, value, onChange, options, placeholder = "Type
         className={`${VALUE} w-full bg-transparent placeholder:font-sans placeholder:text-[0.95rem] placeholder:font-normal placeholder:text-moss/60 focus:outline-none`}
       />
       {show ? (
-        <ul id={`${id}-list`} role="listbox" className="absolute inset-x-0 top-full z-40 mt-1.5 overflow-hidden rounded-xl border border-ink/10 bg-fog py-1.5 shadow-[0_20px_50px_-20px_rgb(8_44_41/0.45)]">
+        <ul id={`${id}-list`} role="listbox" className="absolute inset-x-0 top-full z-40 mt-1.5 overflow-hidden rounded-xl bg-ink p-1.5 text-fog shadow-[0_24px_60px_-20px_rgb(8_44_41/0.6)]">
           {list.map((o, i) => (
             <li
               key={o}
@@ -94,7 +94,7 @@ export function CityField({ label, value, onChange, options, placeholder = "Type
               aria-selected={i === active}
               onMouseDown={(e) => e.preventDefault()}
               onClick={() => pick(o)}
-              className="flex cursor-pointer items-center gap-2.5 px-4 py-2.5 text-[0.95rem] aria-selected:bg-cloud hover:bg-cloud"
+              className="flex cursor-pointer items-center gap-2.5 rounded-lg px-3 py-2.5 text-[0.95rem] aria-selected:bg-white/10 hover:bg-white/10"
             >
               <PinGlyph />
               {o}
@@ -373,7 +373,7 @@ export const useNow = () => useSyncExternalStore(subscribeMinute, minuteNow, () 
 /** Small pin used in suggestion lists. */
 function PinGlyph() {
   return (
-    <svg viewBox="0 0 24 24" aria-hidden="true" className="size-4 shrink-0 fill-moss">
+    <svg viewBox="0 0 24 24" aria-hidden="true" className="size-4 shrink-0 fill-jade">
       <path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" />
     </svg>
   );

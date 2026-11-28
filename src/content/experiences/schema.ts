@@ -68,6 +68,8 @@ const pkg = z.object({
    * "per-unit": the visitor sets a count per option and the total is the sum (adult/child seats).
    */
   pricingMode: z.enum(["group", "per-unit"]).default("group"),
+  /** Ask for the group size (step 02). Off: the cheapest bracket is used and no count is asked. */
+  askGroupSize: z.boolean().default(true),
   priceOptions: z.array(priceOption).min(1),
   itinerary: z.array(day).min(1),
   hotels: z.array(hotel).default([]),
