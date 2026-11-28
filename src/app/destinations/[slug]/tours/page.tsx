@@ -140,7 +140,7 @@ export default async function DestinationToursPage({ params }: PageProps<"/desti
         </section>
       ) : null}
 
-      <Attractions name={name} attractions={destination.attractions} action={seeAll(`${overview}#attractions`, "See all")} />
+      <Attractions name={name} attractions={destination.attractions} action={seeAll(destinationSectionPath(destination.slug, "attractions"), "See all")} />
 
       <HubReviews name={name} rating={stats.rating} reviewCount={stats.reviews} reviews={destination.reviews} />
 

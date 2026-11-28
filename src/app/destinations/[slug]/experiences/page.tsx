@@ -1,16 +1,27 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { siteConfig } from "@/config/site";
 import { getDestination, listDestinationSlugs } from "@/content/destinations";
+import type { Destination } from "@/content/destinations/schema";
 import { destinationPath, destinationSectionPath } from "@/content/destinations/slugs";
-import type { Crumb } from "@/features/destinations/destination-hero";
-import { ThingsToDo } from "@/features/destinations/guide-sections";
-import { WhyChoose } from "@/features/destinations/hub-sections";
-import { SectionHeader } from "@/features/destinations/section-header";
+import { experiencePath } from "@/content/experiences/slugs";
+import { resolveSitePath } from "@/content/routes";
+import { DestinationHero } from "@/features/destinations/destination-hero";
+import { DestinationTabs, tabCounts } from "@/features/destinations/destination-tabs";
+import { Attractions, FaqWithCallback, GuideCard, HubReviews, Nearby, RouteCard, WhyChoose } from "@/features/destinations/hub-sections";
+import { hubStats, RAIL_ITEM, RAIL_SIZES } from "@/features/destinations/hub-stats";
+import { StickyTabs } from "@/features/destinations/sticky-tabs";
+import { ThingsBrowser } from "@/features/destinations/things-browser";
+import { TourCard } from "@/features/destinations/tour-card";
+import { TravelInfo } from "@/features/destinations/travel-info";
 import { EnquiryDialog } from "@/features/enquiry/enquiry-dialog";
 import { EnquirySection } from "@/features/enquiry/enquiry-section";
-import { formatInr } from "@/features/experiences/format";
+import { TagGroups } from "@/features/experiences/tag-groups";
 import { SiteShell } from "@/features/site-chrome/site-shell";
+import { taxiTagGroup } from "@/features/site-chrome/taxi-tags";
+import { JsonLd } from "@/ui/json-ld";
+import { Rail } from "@/ui/rail";
 
 export async function generateStaticParams() {
   return listDestinationSlugs().map((slug) => ({ slug }));
@@ -21,51 +32,200 @@ export async function generateMetadata({ params }: PageProps<"/destinations/[slu
   if (!destination) return {};
   const path = destinationSectionPath(destination.slug, "experiences");
   const title = `Things to Do in ${destination.name}`;
+  const description = destination.thingsToDo?.intro[0] ?? destination.seo.description;
   return {
     title,
-    description: destination.seo.description,
+    description,
     alternates: { canonical: path },
     // Sample content until the admin dashboard publishes real experiences.
     robots: { index: false, follow: true },
-    openGraph: { type: "website", url: path, siteName: siteConfig.name, title, description: destination.seo.description, locale: "en_US" },
+    openGraph: { type: "website", url: path, siteName: siteConfig.name, title, description, locale: "en_US" },
   };
 }
 
-/** A destination's day experiences (things to do), with their own themes. */
-export default async function DestinationExperiencesPage({ params }: PageProps<"/destinations/[slug]/experiences">) {
+/**
+ * Things to Do in <destination>: cover, intro, top experiences, every thing to do
+ * with sticky multi-select theme filters, then tours, attractions, reviews,
+ * itineraries, travel information, guides, FAQ, nearby places and tags.
+ */
+export default async function DestinationThingsToDoPage({ params }: PageProps<"/destinations/[slug]/experiences">) {
   const destination = await getDestination((await params).slug);
   if (!destination) notFound();
 
-  const { name } = destination;
-  const experiences = destination.listings.filter((l) => l.days === 1);
-  const crumbs: Crumb[] = [{ label: "Home", href: "/" }, { label: "India" }, { label: name, href: destinationPath(destination.slug) }];
-  const cheapest = experiences.length ? Math.min(...experiences.map((l) => l.price.from)) : 0;
-  const photos = experiences.slice(0, 2).map((l) => l.images[0]!);
+  const { name, slug, listings } = destination;
+  const page = destination.thingsToDo;
+  const overview = destinationPath(slug);
+  const toursHref = destinationSectionPath(slug, "tours");
+  const stats = hubStats(destination);
+  // Day outings are "things to do"; listings arrive in rank order (the admin's ranking).
+  const things = listings.filter((l) => l.days === 1);
+  const top = [...things].sort((a, b) => b.rating.average - a.rating.average || b.rating.count - a.rating.count).slice(0, 6);
+  const recommended = [...things].reverse();
+  const popularTours = listings.filter((l) => l.popular);
+  const itineraries = listings.filter((l) => l.days > 1).sort((a, b) => a.days - b.days || a.rank - b.rank);
+  const tagGroups = destination.tagGroups.map((g) => ({ title: g.title, links: g.links.map((l) => ({ label: l.label, href: resolveSitePath(l.href) })) }));
+
+  const seeAll = (href: string, label: string) => (
+    <Link href={href} className="group inline-flex items-center gap-2 font-display font-semibold underline decoration-mandarin decoration-2 underline-offset-[6px]">
+      {label}
+      <span aria-hidden="true" className="transition-transform duration-500 ease-out-expo group-hover:translate-x-1">
+        →
+      </span>
+    </Link>
+  );
 
   return (
     <SiteShell section="/tours/" enquiry={false}>
-      <SectionHeader
+      {/* Breadcrumb, title, full-width cover, the destination's tabs. */}
+      <DestinationHero
         destination={destination}
-        crumbs={crumbs}
-        current="experiences"
-        title={`Things to do in ${name}`}
-        photos={photos.length ? photos : undefined}
-        facts={[
-          { value: String(experiences.length), label: "experiences" },
-          { value: String(destination.experienceThemes.length), label: "themes" },
-          ...(cheapest ? [{ value: formatInr(cheapest), label: "from, per person" }] : []),
+        crumbs={[
+          { label: "Home", href: "/" },
+          { label: name, href: overview },
         ]}
+        stats={stats}
+        toursHref="#all"
+        cta="Browse all things to do"
+        current="Things to do"
+        title={`Things to do in ${name}`}
+        intro={page?.intro}
+        tabs={
+          <StickyTabs floating={<DestinationTabs slug={slug} current="experiences" counts={tabCounts(destination)} variant="float" />}>
+            <DestinationTabs slug={slug} current="experiences" counts={tabCounts(destination)} variant="glass" />
+          </StickyTabs>
+        }
       />
 
-      <div className="pb-24 md:pb-32 [&>section]:pt-6 md:[&>section]:pt-8">
-        <ThingsToDo name={name} experiences={experiences} themes={destination.experienceThemes} title={`All ${experiences.length} experiences`} />
-      </div>
+
+      {top.length ? (
+        <section className="pt-20 md:pt-24">
+          <Rail label={`Top ${name} experiences`} heading={{ id: "top-exp-title", title: `Top ${name} experiences` }}>
+            {top.map((l) => (
+              <div key={l.id} className={RAIL_ITEM}>
+                <TourCard listing={l} sizes={RAIL_SIZES} />
+              </div>
+            ))}
+          </Rail>
+        </section>
+      ) : null}
+
+      {/* Every thing to do, with sticky theme filters. */}
+      <section id="all" aria-labelledby="all-title" className="scroll-mt-28 bg-cloud pt-20 pb-24 md:scroll-mt-36 md:pt-28 md:pb-28">
+        <div className="wrap pb-6">
+          <h2 id="all-title" className="font-display text-title font-bold tracking-[-0.03em]">
+            Top things to do in {name}
+          </h2>
+        </div>
+        <ThingsBrowser name={name} experiences={things} themes={destination.experienceThemes} />
+      </section>
+
+      {popularTours.length ? (
+        <section className="pt-20 md:pt-28">
+          <Rail label={`Popular ${name} tours`} heading={{ id: "pop-title", title: `Popular ${name} tours`, action: seeAll(toursHref, `See all ${name} tours (${listings.length})`) }}>
+            {popularTours.map((l) => (
+              <div key={l.id} className={RAIL_ITEM}>
+                <TourCard listing={l} sizes={RAIL_SIZES} />
+              </div>
+            ))}
+          </Rail>
+        </section>
+      ) : null}
+
+      <Attractions name={name} attractions={destination.attractions} action={seeAll(destinationSectionPath(slug, "attractions"), "See all")} />
+
+      <HubReviews name={name} rating={stats.rating} reviewCount={stats.reviews} reviews={destination.reviews} />
+
+      {itineraries.length ? (
+        <section className="pt-20 md:pt-28">
+          <Rail label={`Best ${name} travel itineraries`} heading={{ id: "itin-title", title: `Best ${name} travel itineraries` }}>
+            {itineraries.map((l) => (
+              <div key={l.id} className="w-[72vw] max-w-[20rem] shrink-0 snap-start sm:w-[20rem]">
+                <RouteCard listing={l} />
+              </div>
+            ))}
+          </Rail>
+        </section>
+      ) : null}
+
+      {destination.info ? (
+        <section aria-labelledby="info-title" className="mt-20 bg-cloud py-20 md:mt-28 md:py-28">
+          <div className="wrap flex flex-col gap-10">
+            <h2 id="info-title" className="font-display text-title font-bold tracking-[-0.03em]">
+              Important information about {name}
+            </h2>
+            <TravelInfo name={name} info={destination.info} />
+          </div>
+        </section>
+      ) : null}
+
+      {destination.guides.length ? (
+        <section className="pt-20 md:pt-28">
+          <Rail label={`${name} travel guide`} heading={{ id: "guides-title", title: `${name} travel guide`, action: seeAll(`${overview}#handbook`, "See all") }}>
+            {destination.guides.map((g) => (
+              <div key={g.title} className={RAIL_ITEM}>
+                <GuideCard guide={g} />
+              </div>
+            ))}
+          </Rail>
+        </section>
+      ) : null}
+
+      {recommended.length ? (
+        <section className="pt-20 md:pt-28">
+          <Rail label={`Recommended things to do in ${name}`} heading={{ id: "rec-title", title: `Recommended things to do in ${name}` }}>
+            {recommended.map((l) => (
+              <div key={l.id} className={RAIL_ITEM}>
+                <TourCard listing={l} sizes={RAIL_SIZES} />
+              </div>
+            ))}
+          </Rail>
+        </section>
+      ) : null}
+
+      <FaqWithCallback title={`Frequently asked questions about things to do in ${name}`} faqs={page?.faqs.length ? page.faqs : destination.faqs} callback={page?.callback ?? destination.callback} />
+
+      <Nearby nearby={destination.nearby} title="Explore nearby things to do" />
 
       <WhyChoose why={destination.why} />
+
+      {tagGroups.length ? (
+        <div className="wrap py-20 md:py-24">
+          <TagGroups groups={[...tagGroups, taxiTagGroup()]} title={`More from ${name}`} />
+        </div>
+      ) : null}
 
       <EnquiryDialog title="Talk to a local expert">
         <EnquirySection title="Talk to a local expert" inDialog />
       </EnquiryDialog>
+
+      <JsonLd data={structuredData(destination, things)} />
     </SiteShell>
   );
+}
+
+/** Breadcrumb, FAQ and the list of things to do. */
+function structuredData(destination: Destination, things: Destination["listings"]) {
+  const url = `${siteConfig.url}${destinationSectionPath(destination.slug, "experiences")}`;
+  const faqs = destination.thingsToDo?.faqs.length ? destination.thingsToDo.faqs : destination.faqs;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { name: "Home", item: `${siteConfig.url}/` },
+          { name: destination.name, item: `${siteConfig.url}${destinationPath(destination.slug)}` },
+          { name: "Things to do", item: url },
+        ].map((c, i) => ({ "@type": "ListItem", position: i + 1, ...c })),
+      },
+      ...(faqs.length
+        ? [{ "@type": "FAQPage", url, mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.question, acceptedAnswer: { "@type": "Answer", text: f.answer } })) }]
+        : []),
+      {
+        "@type": "ItemList",
+        url,
+        itemListElement: things.map((l, i) => ({ "@type": "ListItem", position: i + 1, name: l.title, url: `${siteConfig.url}${experiencePath(l.experience)}` })),
+      },
+    ],
+  };
 }

@@ -33,6 +33,9 @@ export function DestinationHero({
   toursHref,
   current,
   tabs,
+  title,
+  cta = "Browse all tours",
+  intro,
 }: {
   destination: Destination;
   crumbs: Crumb[];
@@ -43,6 +46,12 @@ export function DestinationHero({
   current?: string;
   /** The destination's tabs (glass bar), shown at the foot of the stage. */
   tabs?: React.ReactNode;
+  /** Page title (the h1) when it is not just the destination's name, e.g. "Things to do in Meghalaya". */
+  title?: string;
+  /** Label of the main button (it goes to `toursHref`). */
+  cta?: string;
+  /** Intro paragraphs under the numbers (defaults to the destination's own). */
+  intro?: string[];
 }) {
   const { name, hero } = destination;
   const days = stats.minDays === stats.maxDays ? `${stats.maxDays} days` : `${stats.minDays}–${stats.maxDays} days`;
@@ -76,7 +85,7 @@ export function DestinationHero({
               className="-ml-[0.04em] font-display text-[clamp(3.75rem,15.5vw,15rem)] leading-[0.82] font-bold tracking-[-0.05em] [font-variation-settings:'opsz'_96]"
             >
               <span className="hero-line">
-                <span>{name}</span>
+                <span className={title ? "text-[clamp(2.6rem,8vw,7.5rem)] leading-[0.9] tracking-[-0.045em]" : undefined}>{title ?? name}</span>
               </span>
             </h1>
 
@@ -87,14 +96,14 @@ export function DestinationHero({
             <div className="hero-fade flex flex-wrap items-center gap-3 [--delay:680ms]">
               {toursHref.startsWith("#") ? (
                 <SmoothAnchor href={toursHref as `#${string}`} className="group inline-flex items-center gap-3 rounded-full bg-mandarin py-2 pr-2 pl-6 font-display font-semibold text-ink transition-transform duration-300 ease-out-expo hover:-translate-y-0.5">
-                Browse all tours
+                {cta}
                 <span className="grid size-10 place-items-center rounded-full bg-ink text-fog transition-transform duration-500 ease-out-expo group-hover:translate-x-1">
                   <ArrowRightIcon />
                 </span>
               </SmoothAnchor>
               ) : (
                 <Link href={toursHref} className="group inline-flex items-center gap-3 rounded-full bg-mandarin py-2 pr-2 pl-6 font-display font-semibold text-ink transition-transform duration-300 ease-out-expo hover:-translate-y-0.5">
-                Browse all tours
+                {cta}
                 <span className="grid size-10 place-items-center rounded-full bg-ink text-fog transition-transform duration-500 ease-out-expo group-hover:translate-x-1">
                   <ArrowRightIcon />
                 </span>
@@ -131,7 +140,7 @@ export function DestinationHero({
 
         <div className="lg:col-span-7">
           <ReadMore lines={5} className="flex max-w-[68ch] flex-col gap-4 text-[1.05rem] leading-relaxed text-ink/85">
-            {hero.intro.map((p) => (
+            {(intro ?? hero.intro).map((p) => (
               <p key={p}>{p}</p>
             ))}
           </ReadMore>

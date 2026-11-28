@@ -50,6 +50,8 @@ const attraction = z.object({
   place: z.string(),
   text: z.string().min(1),
   image,
+  /** More photos for the card's gallery (the cover `image` comes first). */
+  images: z.array(image).default([]),
   /** Route stops that reach it; "show tours that visit it" matches these against each tour's route. */
   stops: z.array(z.string()).min(1),
   /** Tour themes it belongs to (ids from the hub's `categories`; the tour page filter uses these). */
@@ -125,6 +127,24 @@ export const destinationSchema = z
     guides: z.array(z.object({ title: z.string().min(1), tag: z.string(), minutes: z.number().int().positive(), image, excerpt: z.string().optional() })).default([]),
     /** The big "must-visit" line; words in [brackets] are set in an outlined pill. */
     statement: z.string().optional(),
+    /** The destination's Things to Do page: its own intro, cover, FAQs and callback text. */
+    thingsToDo: z
+      .object({
+        cover: image.optional(),
+        intro: z.array(z.string()).min(1),
+        faqs: z.array(z.object({ question: z.string().min(1), answer: z.string().min(1) })).default([]),
+        callback: z.object({ title: z.string(), text: z.string(), cta: z.string() }).optional(),
+      })
+      .optional(),
+    /** The destination's Attractions page: its own intro, cover, FAQs and callback text. */
+    attractionsPage: z
+      .object({
+        cover: image.optional(),
+        intro: z.array(z.string()).min(1),
+        faqs: z.array(z.object({ question: z.string().min(1), answer: z.string().min(1) })).default([]),
+        callback: z.object({ title: z.string(), text: z.string(), cta: z.string() }).optional(),
+      })
+      .optional(),
     /** At-a-glance facts beside the destination title ("Best time", "Nearest airport", …). */
     quickFacts: z.array(z.object({ label: z.string().min(1), value: z.string().min(1) })).default([]),
     /** "Good to know": tips and facts, each led by a big figure or phrase. */

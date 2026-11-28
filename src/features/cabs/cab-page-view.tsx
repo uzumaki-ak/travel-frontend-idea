@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Suspense } from "react";
 import { siteConfig } from "@/config/site";
-import { cabPageBooking, boxConfig, cabSettings, routeCard } from "@/content/cab-booking";
+import { cabPageBooking, boxConfig, routeCard } from "@/content/cab-booking";
 import { type CabBlock, type CabPage } from "@/content/cabs";
 import { home } from "@/content/home";
 import { resolveSitePath } from "@/content/routes";
@@ -11,7 +11,8 @@ import { JsonLd } from "@/ui/json-ld";
 import { CabBlocks } from "./cab-blocks";
 import { BookingBox } from "@/features/cab-booking/booking-box";
 import { CabsOverview } from "@/features/cab-booking/cabs-overview";
-import { RouteCabs } from "@/features/cab-booking/route-cabs";
+import { OtherServices } from "@/features/cab-booking/other-services";
+import { RouteCabOptions, RouteSummary } from "@/features/cab-booking/route-sections";
 
 const FEATURE_ICONS: Record<string, typeof CheckIcon> = {
   "Clean & Maintained Cars": CarIcon,
@@ -31,7 +32,6 @@ export function CabPageView({ page }: { page: CabPage }) {
   const crumbs = [homeNav, ...(page.slug && cabsNav ? [cabsNav] : [])].filter(Boolean);
 
   const booking = cabPageBooking(page.slug);
-  const s = cabSettings();
 
   return (
     <SiteShell section="/cars/">
@@ -105,16 +105,12 @@ export function CabPageView({ page }: { page: CabPage }) {
       ) : null}
 
       {booking.route ? (
-        <section aria-labelledby="fares-title" className="wrap flex flex-col gap-6 pt-16 md:pt-24">
-          <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-3">
-            <h2 id="fares-title" className="font-display text-title font-bold tracking-[-0.03em]">
-              {booking.route.from} to {booking.route.to} cab fares
-            </h2>
-            <p className="rounded-full bg-jade/40 px-4 py-1.5 text-[0.9rem] font-medium text-river-deep">
-              {booking.route.distanceKm} km · {booking.route.duration}
-            </p>
-          </div>
-          <RouteCabs from={booking.route.from} to={booking.route.to} quotes={routeCard(booking.route)} freeCancelHours={s.freeCancelHours} />
+        <section aria-labelledby="fares-title" className="wrap flex flex-col gap-8 pt-14 md:pt-20">
+          <RouteSummary distanceKm={booking.route.distanceKm} duration={booking.route.duration} from={Math.min(...booking.route.fares.map((f) => f.oneWay))} />
+          <h2 id="fares-title" className="font-display text-title font-bold tracking-[-0.03em]">
+            {booking.route.from} to {booking.route.to} taxi fare & cab options
+          </h2>
+          <RouteCabOptions from={booking.route.from} to={booking.route.to} quotes={routeCard(booking.route)} />
         </section>
       ) : page.slug ? null : (
         <CabsOverview />
@@ -123,6 +119,12 @@ export function CabPageView({ page }: { page: CabPage }) {
       <article className="wrap py-16 md:py-24">
         <CabBlocks blocks={body} />
       </article>
+
+      {booking.route ? (
+        <div className="pb-16 md:pb-24">
+          <OtherServices city={booking.route.from} exclude={booking.route.id} />
+        </div>
+      ) : null}
 
       <JsonLd data={structuredData(page, crumbs, title)} />
     </SiteShell>

@@ -40,6 +40,78 @@
     }
   },
   "statement": "Waterfalls that drop out of the clouds, [bridges grown from living roots] and a river so clear [the boats seem to float].",
+  "thingsToDo": {
+    "cover": {
+      "src": "/media/home/Shnongpdeng-Kayaking-1-kaga.jpg",
+      "alt": "Kayaking on the clear Umngot river at Shnongpdeng"
+    },
+    "intro": [
+      "Meghalaya is best explored a day at a time. A boat on the glass-clear Umngot at Dawki, a sunrise over the cloud-filled valleys at Laitlum, a walk across a bridge grown from living roots, or an evening of live music in Shillong: most of the state's best moments fit into a single day out.",
+      "Every experience below is run by our own local team, with a private car and a driver who knows the hill roads. Pick a few to build your trip around, or tell us what you like and we will put the days together for you.",
+      "Prices are per person or per group as shown, and every day trip can start from your hotel in Shillong."
+    ],
+    "faqs": [
+      {
+        "question": "What are the best things to do in Meghalaya?",
+        "answer": "The boat ride on the Umngot at Dawki, the Double Decker root bridge trek at Nongriat, sunrise at Laitlum Canyons, the waterfalls around Cherrapunji and an evening in Shillong's Police Bazar are the favourites."
+      },
+      {
+        "question": "How many things can I do in one day?",
+        "answer": "Two or three. Roads in the hills are slow, so we plan each day around one area, for example Dawki and Mawlynnong together, or the falls around Cherrapunji."
+      },
+      {
+        "question": "Are these experiences suitable for children?",
+        "answer": "Most are. The root bridge trek has around 3,500 steps each way, so it suits older children and adults who are comfortable with stairs."
+      },
+      {
+        "question": "Do the prices include the car?",
+        "answer": "Yes. Every experience includes a private car with a driver, fuel, tolls and parking. Entry tickets and boat rides are paid locally."
+      },
+      {
+        "question": "Can I book an experience for the same day?",
+        "answer": "Book at least a day ahead if you can. For a same-day plan, call us and we will check which drivers are free."
+      }
+    ],
+    "callback": {
+      "title": "Couldn't find what you're looking for? Don't worry!",
+      "text": "Our travel experts will help you put together the best day out in Meghalaya.",
+      "cta": "Get a callback"
+    }
+  },
+  "attractionsPage": {
+    "cover": {
+      "src": "/media/home/Seven-Sisters-Falls-5-kaga.jpg",
+      "alt": "Seven Sisters Falls near Cherrapunji"
+    },
+    "intro": [
+      "Meghalaya packs more sights into a small state than almost anywhere in India. Waterfalls drop off the edge of the plateau around Cherrapunji, rivers run so clear at Dawki that boats seem to float, and Khasi villages are joined by bridges grown from living roots.",
+      "This list covers the places our drivers take travellers to most, with a short note on each and the experiences that visit it. Pick the ones you want to see and we will plan the days around them.",
+      "Most of these places are a day trip from Shillong, so you can see several of them without changing hotels."
+    ],
+    "faqs": [
+      {
+        "question": "Which are the most famous places to visit in Meghalaya?",
+        "answer": "Nohkalikai and Seven Sisters Falls near Cherrapunji, the Double Decker root bridge at Nongriat, the Umngot river at Dawki, Laitlum Canyons and Umiam Lake are the best known."
+      },
+      {
+        "question": "How many days do I need to see the main attractions?",
+        "answer": "Four to five days covers Shillong, Cherrapunji and Dawki comfortably. Add a day for the root bridge trek."
+      },
+      {
+        "question": "When are the waterfalls at their best?",
+        "answer": "From June to September the falls are at full power. October and November still have good flow with clearer skies."
+      },
+      {
+        "question": "Are there entry fees at these places?",
+        "answer": "Most charge a small entry or parking fee, paid at the spot. Boat rides at Dawki are paid separately."
+      }
+    ],
+    "callback": {
+      "title": "Couldn't find what you're looking for? Don't worry!",
+      "text": "Our travel experts will help you plan a trip around the places you want to see.",
+      "cta": "Get a callback"
+    }
+  },
   "quickFacts": [
     {
       "label": "Best time",
@@ -722,6 +794,12 @@
       ],
       "themes": [
         "waterfalls"
+      ],
+      "images": [
+        {
+          "src": "/media/home/Dainthlen-Falls-1-kaga.jpg",
+          "alt": "Nohkalikai Falls"
+        }
       ]
     },
     {
@@ -741,6 +819,16 @@
       ],
       "themes": [
         "root-bridges"
+      ],
+      "images": [
+        {
+          "src": "/media/tours/Double-Decker-3-kaga.jpg",
+          "alt": "Double Decker Root Bridge"
+        },
+        {
+          "src": "/media/tours/Double-Decker-Trekking-Path-1-kaga.jpg",
+          "alt": "Double Decker Root Bridge"
+        }
       ]
     },
     {
@@ -761,6 +849,16 @@
       ],
       "themes": [
         "rivers-lakes"
+      ],
+      "images": [
+        {
+          "src": "/media/home/dawki-river-4-kaga.jpg",
+          "alt": "Umngot River"
+        },
+        {
+          "src": "/media/home/Shnongpdeng-1-kaga.jpg",
+          "alt": "Umngot River"
+        }
       ]
     },
     {
@@ -779,6 +877,16 @@
       ],
       "themes": [
         "viewpoints"
+      ],
+      "images": [
+        {
+          "src": "/media/tours/Laitlum-Canyons-2-kaga.jpg",
+          "alt": "Laitlum Canyons"
+        },
+        {
+          "src": "/media/tours/Laitlum-Canyons-3-kaga.jpg",
+          "alt": "Laitlum Canyons"
+        }
       ]
     },
     {
@@ -798,6 +906,12 @@
       "themes": [
         "rivers-lakes",
         "viewpoints"
+      ],
+      "images": [
+        {
+          "src": "/media/home/Umiam-lake-1-kaga.jpg",
+          "alt": "Umiam Lake"
+        }
       ]
     },
     {
@@ -816,6 +930,12 @@
       ],
       "themes": [
         "waterfalls"
+      ],
+      "images": [
+        {
+          "src": "/media/tours/Krang-Suri-Falls-1-kaga.jpg",
+          "alt": "Krang Suri Falls"
+        }
       ]
     },
     {
@@ -834,7 +954,8 @@
       ],
       "themes": [
         "sacred"
-      ]
+      ],
+      "images": []
     },
     {
       "name": "Seven Sisters Falls",
@@ -853,6 +974,12 @@
       "themes": [
         "waterfalls",
         "viewpoints"
+      ],
+      "images": [
+        {
+          "src": "/media/home/Seven-Sisters-Falls-4-kaga.jpg",
+          "alt": "Seven Sisters Falls"
+        }
       ]
     }
   ],

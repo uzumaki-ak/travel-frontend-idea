@@ -73,8 +73,8 @@ export default async function DestinationPage({ params }: PageProps<"/destinatio
 
   const ways: Way[] = [
     { label: `${name} tours`, count: listings.length, unit: "packages, a day to a week", href: toursHref, image: destination.hero.images[0]! },
-    ...(experiences.length ? [{ label: "Things to do", count: experiences.length, unit: "day experiences", href: "#things-to-do", image: experiences[0]!.images[0]! }] : []),
-    ...(attractions.length ? [{ label: "Attractions", count: attractions.length, unit: "places to see", href: "#attractions", image: attractions[0]!.image }] : []),
+    ...(experiences.length ? [{ label: "Things to do", count: experiences.length, unit: "day experiences", href: destinationSectionPath(destination.slug, "experiences"), image: experiences[0]!.images[0]! }] : []),
+    ...(attractions.length ? [{ label: "Attractions", count: attractions.length, unit: "places to see", href: destinationSectionPath(destination.slug, "attractions"), image: attractions[0]!.image }] : []),
     ...(cabs.length ? [{ label: "Cabs", count: cabs.length, unit: "routes with drivers", href: "/cars/", image: cabs[0]!.image }] : []),
   ];
 
@@ -107,9 +107,9 @@ export default async function DestinationPage({ params }: PageProps<"/destinatio
         </section>
       ) : null}
 
-      <PlacesToVisit name={name} attractions={attractions} themes={[]} action={seeAll(`${toursHref}#attractions`, "See all")} />
+      <PlacesToVisit name={name} attractions={attractions} themes={[]} action={seeAll(destinationSectionPath(destination.slug, "attractions"), "See all")} />
 
-      <ThingsToDo name={name} experiences={experiences} themes={[]} action={seeAll(`${toursHref}#experiences`, "See all")} />
+      <ThingsToDo name={name} experiences={experiences} themes={[]} action={seeAll(destinationSectionPath(destination.slug, "experiences"), "See all")} />
 
       {/* One pale band: facts, then the practical information. */}
       <GoodToKnow name={name} facts={destination.facts} />

@@ -15,7 +15,7 @@ export type DestinationSection = (typeof destinationSections)[number];
  * own detailed pages later; until then their tabs show but do not link, and their
  * URLs return 404.
  */
-export const liveDestinationSections: readonly DestinationSection[] = ["tours"];
+export const liveDestinationSections: readonly DestinationSection[] = ["tours", "experiences", "attractions"];
 export const destinationSectionPath = (slug: string, section: DestinationSection) => `/destinations/${slug}/${section}/`;
 
 /** The hub for a region name ("Meghalaya" → "/destinations/meghalaya/"), or null if none is published. */
