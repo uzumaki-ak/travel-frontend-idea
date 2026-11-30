@@ -1,0 +1,91 @@
+{
+  "url": "/blog/",
+  "key": "blog",
+  "template": "default",
+  "seo": {
+    "title": "Check out our Travel Blogs and Guides - Kajaawa",
+    "description": "Check out our Travel Blogs and Guides for detailed information on planning your trip to Shillong, Meghalaya.",
+    "canonical": "/blog/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  },
+  "hero": {
+    "src": "/media/tours/Krang-Suri-Falls-3.jpg",
+    "alt": ""
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Blog"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "We will bring informative and helpful travel blogs for people travelling to Shillong, Meghalaya. Our travel guides will includes blogs like places to visit in Shillong, Guwahati to Shillong travel guide, Shillong Tourism, Meghalaya Tourism, Cherrapunjee Tourism, Dawki travel guide, Places to stay in Shillong etc."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "These guides will help you to know about different places of Shillong, Meghalaya and also best places to stay, so that you can plan your travel to Meghalaya in a proper way by curating best travel itineraries as our travel guides not only informs you about the places but also guides you on different things like how to reach, best time to visit, entry fees, places to stay, best restaurants."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Wait for awesome travel blog content to be published in Kajaawa with helpful images. In the mean time check our tour packages and cab services:"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Exotic Meghalaya Rural Tour",
+          "href": "/tours/camping-in-sohbar/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Cherrapunji Tour Packages",
+          "href": "/cherrapunji-tour-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Meghalaya Tour Packages",
+          "href": "/meghalaya-tour-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Dawki Tour Packages",
+          "href": "/dawki-tour-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong to Dawki Cabs",
+          "href": "/cars/shillong-to-dawki-cabs/"
+        }
+      ]
+    }
+  ]
+}

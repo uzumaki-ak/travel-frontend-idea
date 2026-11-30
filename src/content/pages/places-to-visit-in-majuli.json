@@ -1,0 +1,854 @@
+{
+  "url": "/places-to-visit-in-majuli/",
+  "key": "places-to-visit-in-majuli",
+  "template": "default",
+  "seo": {
+    "title": "Places to visit in Majuli, 2025 | Kajaawa",
+    "description": "Majuli is a picturesque river island on the mighty River Brahmaputra that is pollution free and lushly green.",
+    "canonical": "/places-to-visit-in-majuli/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  },
+  "hero": {
+    "src": "/media/home/guwahati-assasm-unsplash-2-kaga.jpg",
+    "alt": ""
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Majuli Tourist Places"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Majuli is a picturesque river island on the mighty River Brahmaputra that is pollution free and lushly green. Majuli is a strong contender to be included in the Unesco as a world heritage sites list. Travellers can explore the best of Majuli with our "
+        },
+        {
+          "text": "Majuli tour packages.",
+          "href": "/majuli-tour-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Majuli is an area where culture has been essential in bringing together the many ethnic groups in the area since the fourteenth century via the transmission of Neo-philosophical Vaishnavism and ancient practices. The biggest river island in the world has shrunk less than 1/2 its initial size as a result of ongoing erosion and flooding. According to a study, this island will be completely buried by 2030 owing to massive silt discharge. Majuli Island is best visited from October to December. Since the 16th century, the island has been considered the “cultural center of Assam” due to its flourishing cultural environment. The three-day Raas Leela festival takes place in the middle of November. One can appropriately arrange a trip and participate in the pomp and show. Everyone here will greet you with a warm smile. While you’re there, spend the day doing things around the village. Participate in the fabrication of handmade objects such as pottery or tribal masks to take home as gifts."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Best Selling Tour Packages"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Amazing Majuli Tour",
+          "href": "/tours/amazing-majuli-tour/",
+          "images": [
+            "/media/pages/majuli-2-kaga.jpeg"
+          ],
+          "duration": "4 Days/3 Nights",
+          "price": "₹13,450",
+          "lines": []
+        },
+        {
+          "title": "Amazing Meghalaya Assam and Arunachal Pradesh Tour",
+          "href": "/tours/amazing-meghalaya-assam-and-arunachal-pradesh-tour/",
+          "images": [
+            "/media/home/arunachal-pradesh-unsplash-2-kaga.jpg"
+          ],
+          "duration": "13 Days/12 Nights",
+          "price": "₹33,000",
+          "lines": []
+        },
+        {
+          "title": "Kaziranga Weekend Tour Package",
+          "href": "/tours/kaziranga-weekend-tour-package/",
+          "images": [
+            "/media/pages/Wildlife-4-kaga.jpg"
+          ],
+          "duration": "2 Days/1 Night",
+          "price": "",
+          "lines": [
+            "Call Us"
+          ]
+        },
+        {
+          "title": "10 Days Mesmerizing Assam Tour",
+          "href": "/tours/10-days-mesmerizing-assam-tour/",
+          "images": [
+            "/media/home/assam-unsplash-2-kaga.jpg"
+          ],
+          "duration": "10 Days/9 Nights",
+          "price": "₹7,499",
+          "lines": []
+        },
+        {
+          "title": "Majestic 10 Days Meghalaya Tour",
+          "href": "/tours/majestic-10-days-meghalaya-tour/",
+          "images": [
+            "/media/home/wei-sawdong-falls-2-kaga.jpg"
+          ],
+          "duration": "10 Days/9 Nights",
+          "price": "₹37,000",
+          "lines": []
+        },
+        {
+          "title": "Amazing Meghalaya Tour",
+          "href": "/tours/amazing-meghalaya-tour/",
+          "images": [
+            "/media/home/dawki-river-5-kaga.jpg"
+          ],
+          "duration": "9 Days/8 Nights",
+          "price": "₹33,100",
+          "lines": []
+        },
+        {
+          "title": "9 Days Meghalaya Assam Arunachal Tour Package",
+          "href": "/tours/9-days-meghalaya-assam-arunachal-tour-package/",
+          "images": [
+            "/media/home/Seven-Sisters-Falls-3-kaga.jpg"
+          ],
+          "duration": "9 Days/8 Nights",
+          "price": "₹29,100",
+          "lines": []
+        },
+        {
+          "title": "8 Days Tour of Meghalaya and Arunachal Pradesh",
+          "href": "/tours/8-days-tour-of-meghalaya-and-arunachal-pradesh/",
+          "images": [
+            "/media/home/Seven-Sisters-Falls-4-kaga.jpg"
+          ],
+          "duration": "8 Days/7 Nights",
+          "price": "₹25,700",
+          "lines": []
+        },
+        {
+          "title": "Meghalaya Assam Tour",
+          "href": "/tours/meghalaya-assam-tour/",
+          "images": [
+            "/media/home/assam-unsplash-1-kaga.jpg"
+          ],
+          "duration": "6 Days/5 Nights",
+          "price": "₹21,400",
+          "lines": []
+        },
+        {
+          "title": "Guwahati Shillong Cherrapunji Tour Package",
+          "href": "/tours/guwahati-shillong-cherrapunji-tour-package/",
+          "images": [
+            "/media/home/umiam-lake-26-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,420",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Places to Visit In Majuli"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Kamalabari Satra"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The Brahmaputra River and its tributaries were mostly responsible for its formation. This island has traditionally been the epicenter of Assamese Neo-Vaishnavite culture. Bedulapadma Ata’s Kamalabari is one such well-known Satra in Majuli. Many young men in this area have made it their life’s work to adore Lord Krishna. It will surely be an incredible opportunity for you to chat with them and learn more about their lives. The Kamalabari Satra in Majuli is a convenient location. One may take a ferry from the port of Nimatighat, which is near Jorhat, to reach here."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Dakhinapat Satra"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The Dakhinpat Satra has a tremendous amount of popularity on Majuli Island in Assam state. Founded in 1584 by Vamshigopal, a devotee of Sri Vanamali Dev, this Satra was first established. This area provides a clear peek into the dominant art and culture of Majuli. When a large event is scheduled here during the Rasleela festival, this satra is fascinating to observe. This festival, which draws a significant crowd of believers, is one of the reasons of Assam’s national holidays. This data is not just a place of prayer but also has historical value for the neighborhood. From the Kamlabari Satra to the Dakhinpat Satra, travellers need to traveller a few minutes by car. In addition, boats also leave from the Nimati Ghat transport tourists to this Satra."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Garmur"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "This regal and antique satra has a very sombre aura. Two Garmurs formerly existed, but they finally united into one. In this Vaishnavite temple in Majuli, several antique items and artifacts are stored, which enables visitors to learn more about the spiritual traditions of the inhabitants. The Garmur Satra hosts a variety of cultural events, including the Rasleela festival. In violation of the rules of the other satras, both men and women participate in this enormous event. The Satra is the location of several rare heirlooms, for reference utensils made up of silver and gold, elephant saddle, Umber sculptures, and several antiquated literary manuscripts. Majuli has good access to both rivers and highways. The Garmur Satra is accessible to tourists by boat, as well as by bus or taxi. The months of October through February are ideal for visiting this place. In the satra, devotees gather in a public oratory to invoke all-goodness."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Auniati Satra"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "This well-known satra has twelve branches spread out over the state, with North Guwahati serving as the primary branch. It is said that this satra is where the Assamese Satriaya and Vaishnavite civilizations first emerged. The God Govinda, commonly known as Lord Krishna, is the focus of worship in this Satra. This God’s original home was Jagannath Puri, where it was constructed. During your stay, you could participate in the religious performances done here to honor Lord Krishna. The morning and evening hours are dedicated to the main prayers for this Satra. The Paalnaam and Apsara dance styles, which originated in the Auniati Satra, are particularly well-known. In addition to many dance styles, you may see several theatre presentations based on our epic tales here. This satra also has a sizable collection of antique cookware, handicrafts, and jewellery that represent Assamese heritage from the past. Majuli and Jorhat are separated by about 41.5 kilometers, and ferries often run to convey visitors there."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Best Day Tours"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Jeep Safari at Kaziranga National Park",
+          "href": "/tours/jeep-safari-at-kaziranga-national-park/",
+          "images": [
+            "/media/home/Kaziranga-national-park-5-kaga.jpg"
+          ],
+          "duration": "1-2 hours",
+          "price": "₹1,000",
+          "lines": []
+        },
+        {
+          "title": "Elephant Safari Booking at Kaziranga National Park",
+          "href": "/tours/elephant-safari-at-kaziranga-national-park/",
+          "images": [
+            "/media/home/Kaziranga-National-Park-1-kaga.jpg"
+          ],
+          "duration": "1-2 hours",
+          "price": "₹1,500",
+          "lines": []
+        },
+        {
+          "title": "Paragliding in Nongjrong",
+          "href": "/tours/paragliding-in-nongjrong/",
+          "images": [
+            "/media/home/Paragliding-Unsplash-1-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": [
+            "30 Mins"
+          ]
+        },
+        {
+          "title": "Safari Booking at Kaziranga National Park",
+          "href": "/tours/elephant-and-jeep-safari-at-kaziranga-national-park/",
+          "images": [
+            "/media/home/Kaziranga-national-park-4-kaga.jpg"
+          ],
+          "duration": "1-2 hours",
+          "price": "₹1,000",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "5. Tengapania"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The Tengapania area of Majuli’s Brahmaputra River beachfront is a lovely location.This location boasts a golden temple structure with Ahom-inspired architecture. It’s captivating to examine the beautiful pillars and statues at this temple. Along with viewing the several satras in Majuli, tourists may relax and have fun at this charming picnic spot. You may easily reach this place from the Simaluguri junction, which is the nearest train station to Tengapania. To unwind, people come here. The majestic Brahmaputra River runs alongside it."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "6. Chetia Gaon"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Chetia Gaon is a hamlet in India’s Assam state’s Golaghat district’s Golaghat subdivision. According to 2011 census data, the gram panchayat for the hamlet of Chetia Gaon is known as Uttar Dakhin Hengra. A naturalist’s paradise, with all of the flora and animals that may be found along the river. The settlement has an area of 194.45 hectares. Chetia Gaon has a population of 720 people, 363 of whom are males and 357 of them are women. There are around 146 houses in Chetia Gaon. Hiking in the nearby forests and along the river’s bank is a popular activity for tourists visiting Chetia Gaon. Close by are popular tourist spots such as Gogamukh Bordoloni, Dhapaliagaon, and Dhakuakhana. Visitors can taste some of the local food, which is one of the area’s attractions."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "7. Samaguri Satra"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Majuli Island’s Samaguri Satra was founded in 1663 on the fourteenth day of the magnificent Phalguna month, which was a lunar fortnight. The Satra was given the name Samaguri Satra because it was situated next to a Sam tree that King Chakradwaj Singha planted with assistance from Chakrapani Ata. For these Satras, there is a Purush Samhati. In order to foster a stronger bond between followers and the epic narratives, the Bhaonas told their followers a variety of stories from the Hindu Epics as well as about the life of Lord Krishna. The great Saint reformer had understood that the people would relate to the Epics more if they were delivered to them in the style of a theatre with many artists acting out the tales. Tourists from all around the world visit the Samaguri Satra on Majuli Island to learn more about this unique mask-making skill that dates back thousands of years. All are free to participate in and practice their religion in Assamese satras, regardless of caste, creed, or social ties. Srimanta Shankardeva established satras, which swiftly became well-liked as locations where people could learn about religion, culture, and way of life. All socio-economic classes saw a radical shift in Vaishnavism as well."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Best Honeymoon Tour Packages"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Adorable Meghalaya Honeymoon Tour",
+          "href": "/tours/adorable-meghalaya-honeymoon-tour/",
+          "images": [
+            "/media/home/Shnongpdeng-Kayaking-1-kaga.jpg"
+          ],
+          "duration": "4 Days/3 Nights",
+          "price": "₹13,800",
+          "lines": []
+        },
+        {
+          "title": "Mesmerizing Assam and Meghalaya Tour",
+          "href": "/tours/mesmerizing-assam-and-meghalaya-tour/",
+          "images": [
+            "/media/home/dawki-river-6-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Mesmerising 7 Days Assam Meghalaya Tour",
+          "href": "/tours/mesmerising-7-days-assam-meghalaya-tour/",
+          "images": [
+            "/media/home/scenic-mountains-meghalaya-1-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,380",
+          "lines": []
+        },
+        {
+          "title": "Romantic Meghalaya Tour",
+          "href": "/tours/romantic-meghalaya-tour/",
+          "images": [
+            "/media/home/Umngot-River-1-kaga.jpg"
+          ],
+          "duration": "6 Days/5 Nights",
+          "price": "₹19,650",
+          "lines": []
+        },
+        {
+          "title": "Romantic Shillong Cherrapunji Tour",
+          "href": "/tours/romantic-shillong-cherrapunji-tour/",
+          "images": [
+            "/media/home/wei-sawdong-falls-3-kaga.jpg"
+          ],
+          "duration": "6 Days/5 Nights",
+          "price": "₹21,430",
+          "lines": []
+        },
+        {
+          "title": "Romantic Shillong Honeymoon Tour",
+          "href": "/tours/romantic-shillong-honeymoon-tour/",
+          "images": [
+            "/media/home/Seven-Sisters-Falls-4-kaga.jpg"
+          ],
+          "duration": "5 Days/4 Nights",
+          "price": "₹17,650",
+          "lines": []
+        },
+        {
+          "title": "Meghalaya Adventure Honeymoon Tour",
+          "href": "/tours/meghalaya-adventure-honeymoon-tour/",
+          "images": [
+            "/media/home/Double-Decker-5-kaga.jpg"
+          ],
+          "duration": "5 Days/4 Nights",
+          "price": "₹17,500",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "8. Bengenaati Satra"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Another important area in the region is the Sri Sri Bengenaati Satra, located close to Majuli Island’s edge close to the Brahmaputra River. The Sri Sri Bengenaati Satra is thought to have been established on Majuli Island, around 1653. Thus, the name alludes to the Satra, which was built on an elevation piece of ground where brinjal was grown. The Bengenaati Satra, which is located on Majuli Island close to the Brahmaputra River’s banks, is susceptible to the fury of the mighty River; the Satra’s site has been shifted multiple times owing to floods and erosion; the area is consistently in danger due Brahmaputra’s ongoing bank erosion. At the Sri Sri Bengenaati Satra in Majuli Island, the Holi celebration, also known as Falgu Utsav, is lavishly held over three days. In order to assure the Bengenaati Satra’s prosperity, Rudra Singha, the king of Ahom, provided it with land, money, and servants."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Weather in Majuli"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Like the rest of Assam, Majuli Island has a subtropical monsoon climate. Summers are usually quite hot and humid.The region averages about 215 cm of rain per year. The island's largest events all take place in the balmy and picturesque winter months.Actually, the optimal time to visit Majuli is from October till March. Let's find out more about Majuli's climate and weather. Like the rest of Assam, Majuli Island has a subtropical monsoon climate. Summers are usually quite hot and humid.The region averages about 215 cm of rain per year. The island's largest events all take place in the balmy and picturesque winter months.Actually, the optimal time to visit Majuli is from October till March. Let's find out more about Majuli's climate and weather. "
+        },
+        {
+          "text": "Summer:",
+          "bold": true
+        },
+        {
+          "text": " From March through July, Majuli has a hot and muggy summer. The temperature may potentially reach a peak of 34oC during these hours. Around this time of year, tourists choose to avoid the area.It is difficult to move around Majuli without perspiring or feeling queasy as the temperature rises. "
+        },
+        {
+          "text": "Monsoon:",
+          "bold": true
+        },
+        {
+          "text": " The monsoon season in Majuli starts in July and lasts till August, after which the later- rainy season starts.During this moment, the magnificent green shroud approaches the island. The monsoon season's average temperature is roughly 20 degrees Celsius, and the climate is consistently cold. "
+        },
+        {
+          "text": "Winter:",
+          "bold": true
+        },
+        {
+          "text": " The winter season, on the other hand, starts around November and lasts through February.Throughout the season, the temperature ranges from 7 to 18 degrees Celsius. The Majulians participate in a variety of cultural events throughout this time. The many fairs and festivals in the area are being held at this time. Majuli in Winter (October-February) is considered the best time of year to visit Majuli. Read More"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Travel Guides"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Things to do in Shillong",
+          "href": "/things-to-do-in-shillong/",
+          "images": [
+            "/media/home/Umiam-Lake-7-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Guwahati To Shillong- A Complete Travel Guide",
+          "href": "/guwahati-to-shillong/",
+          "images": [
+            "/media/home/krang-suri-falls-10-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Shillong Tourism",
+          "href": "/shillong-tourism/",
+          "images": [
+            "/media/tours/Police-Bazar-2-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Places to Visit in Shillong",
+          "href": "/places-to-visit-in-shillong/",
+          "images": [
+            "/media/tours/Shillong-Sunset-View-1-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently Asked Questions About Places to Visit in Majuli"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "1. Which are the best places to visit in Majuli?",
+          "answer": [
+            {
+              "text": "Majuli has a lot to offer its visitors with many enticing places. Some popular places to visit in Majuli include ➤Kamalabari Satra ➤Auniati Satra ➤Dakhinpat Satra ➤Garmur Satra ➤Salmora Village (pottery) Visitors can explore our "
+            },
+            {
+              "text": "Majuli tour packages",
+              "href": "/majuli-tour-packages/"
+            },
+            {
+              "text": " for the best Majuli tour."
+            }
+          ]
+        },
+        {
+          "question": "2. Why is Majuli famous?",
+          "answer": [
+            {
+              "text": "Majuli, an island in the Brahmaputra River that is green, picturesque, and pollution-free, is located 347 kilometres from Guwahati and 20 kilometres from Jorhat. Beautiful landscapes and crystal-clear lakes may be found there. One of the rare metropolitan districts that are primarily reliant on waterways. This place provides a peaceful peek at rural life. Majuli brings you to a distinct part of India, one unlike any other. It refreshes you with its peaceful, rural lifestyle, bucolic charm, and warm welcome away from the hustle and bustle of city life. Majuli is one of the greatest places to experience the richness and authenticity of cultures, as well as various festivals."
+            }
+          ]
+        },
+        {
+          "question": "3. What is the best time to visit Majuli?",
+          "answer": [
+            {
+              "text": "Generally, October to March is considered to be the ideal time to visit Majuli as the weather is pleasant and the river is calm. Monsoon months can cause flooding and are less suitable for travel."
+            }
+          ]
+        },
+        {
+          "question": "4. How do one reach Majuli?",
+          "answer": [
+            {
+              "text": "Travellers can reach Majuli by taking a ferry from Neemati Ghat (near Jorhat). Jorhat is well connected by road, rail, and air to major cities in Assam."
+            }
+          ]
+        },
+        {
+          "question": "5. Can one rent a bike or bicycle in Majuli?",
+          "answer": [
+            {
+              "text": "Absolutely, bicycles and motorbikes are available for rent, making it quite easy to explore the island at your own ease and pace."
+            }
+          ]
+        },
+        {
+          "question": "6. What are the best places to eat in Majuli?",
+          "answer": [
+            {
+              "text": "You will find small local eateries and homestays serving authentic Assamese food. Try traditional dishes like rice, dal, fish curry and bamboo shoot preparations. A popular option include Pulu Restaurant & Lodge."
+            }
+          ]
+        },
+        {
+          "question": "7. What are the road conditions like in Majuli?",
+          "answer": [
+            {
+              "text": "Roads in Majuli are mostly narrow and can be uneven in some areas. While main routes connecting major satras are manageable, interior village roads may be unpaved. It is advisable to travel by local vehicles or hire an experienced driver."
+            }
+          ]
+        },
+        {
+          "question": "8. What local food should not be missed in Majuli?",
+          "answer": [
+            {
+              "text": "There is a lot in Majuli that should not be missed when it comes to food. Below is the list: - Masor Tenga (tangy fish curry) - Pitika (mashed vegetables) - Bamboo shoot curry - Local rice beer (Apong) for a cultural experience"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Tour Packages"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Shillong Tour Packages",
+            "href": "/shillong-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Meghalaya Tour Packages",
+            "href": "/meghalaya-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Cherrapunjee Tour Packages",
+            "href": "/cherrapunji-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Dawki Tour Packages",
+            "href": "/dawki-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Jowai Tour Packages",
+            "href": "/jowai-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Mawsynram Tour Packages",
+            "href": "/mawsynram-tour-packages/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Assam Tour Packages",
+            "href": "/assam-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Guwahati Tour Packages",
+            "href": "/guwahati-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Kaziranga Tour Packages",
+            "href": "/kaziranga-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Majuli Tour Packages",
+            "href": "/majuli-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Arunachal Pradesh Tour Packages",
+            "href": "/arunachal-pradesh-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Tawang Tour Packages",
+            "href": "/tawang-tour-packages/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Honeymoon Tour Packages"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Shillong Honeymoon Tour Packages",
+            "href": "/shillong-honeymoon-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Meghalaya Honeymoon Tour Packages",
+            "href": "/meghalaya-honeymoon-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Cherrapunjee Honeymoon Tour Packages",
+            "href": "/cherrapunji-honeymoon-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Dawki Honeymoon Tour Packages",
+            "href": "/dawki-honeymoon-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Assam Honeymoon Tour Packages",
+            "href": "/assam-honeymoon-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Guwahati Honeymoon Tour Packages",
+            "href": "/guwahati-honeymoon-packages/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Kaziranga Honeymoon Tour Packages",
+            "href": "/kaziranga-honeymoon-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Majuli Honeymoon Tour Packages"
+          }
+        ],
+        [
+          {
+            "text": "Tawang Honeymoon Tour Packages",
+            "href": "/tawang-honeymoon-tour-packages/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Cab Services"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Guwahati to Shillong Shared Cabs",
+            "href": "/cars/guwahati-to-shillong-shared-cabs/"
+          }
+        ],
+        [
+          {
+            "text": "Guwahati to Cherrapunji Cabs",
+            "href": "/cars/guwahati-to-cherrapunji-cabs/"
+          }
+        ],
+        [
+          {
+            "text": "Guwahati to Kaziranga Cabs",
+            "href": "/cars/guwahati-to-kaziranga-cabs/"
+          }
+        ],
+        [
+          {
+            "text": "Shillong to Guwahati Cabs",
+            "href": "/cars/shillong-to-guwahati-cabs/"
+          }
+        ],
+        [
+          {
+            "text": "Shillong to Guwahati Airport Cabs",
+            "href": "/cars/shillong-to-guwahati-airport-cabs/"
+          }
+        ],
+        [
+          {
+            "text": "Shillong to Guwahati Shared Cabs",
+            "href": "/cars/shillong-to-guwahati-shared-cabs/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Shillong to Cherrapunjee Cabs",
+            "href": "/cars/shillong-to-cherrapunji-cabs/"
+          }
+        ],
+        [
+          {
+            "text": "Shillong to Dawki Cabs",
+            "href": "/cars/shillong-to-dawki-cabs/"
+          }
+        ],
+        [
+          {
+            "text": "Shillong to Kaziranga Cabs",
+            "href": "/cars/shillong-to-kaziranga-cabs/"
+          }
+        ],
+        [
+          {
+            "text": "Shillong Taxi",
+            "href": "/shillong-taxi/"
+          }
+        ],
+        [
+          {
+            "text": "Shillong Sightseeing Taxi",
+            "href": "/shillong-sightseeing-taxi/"
+          }
+        ],
+        [
+          {
+            "text": "Shillong Airport Taxi",
+            "href": "/shillong-airport-taxi/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Tempo Travellers Services"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Tempo Traveller in Guwahati",
+            "href": "/cars/tempo-traveller-in-guwahati/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Tempo Traveller in Shillong",
+            "href": "/cars/tempo-traveller-in-shillong/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Travel Guides"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Guwahati to Shillong Travel Guide",
+            "href": "/guwahati-to-shillong/"
+          }
+        ]
+      ]
+    }
+  ]
+}

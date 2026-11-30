@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { airportQuotes, boxConfig, cabSettings, findRoute, getCatalog, hourlyQuotes, outstationQuotes, slabLabel, type CabQuote } from "@/content/cab-booking";
 import type { BoxInitial } from "@/features/cab-booking/booking-box";
+import { OtherServices } from "@/features/cab-booking/other-services";
 import { ResultsView } from "@/features/cab-booking/results-view";
+import { CabBlocks } from "@/features/cabs/cab-blocks";
+import { getCabPage } from "@/content/cabs";
 import type { ReviewTrip, TravellerKind } from "@/features/cab-booking/review-types";
 import { clock, defaultPickup, instant, pickupProblem, returnProblem, toWhen, tripDays, whenLabel, type When } from "@/features/cab-booking/rules";
 import { parseSearch } from "@/features/cab-booking/search";
@@ -53,6 +56,8 @@ async function Results({ searchParams }: { searchParams: PageProps<"/cab-search"
   let banner: string | null = null;
   let daysNote: string | null = null;
   let quotes: CabQuote[] = [];
+  // The route's own page (its write-up, fare tables, FAQs), shown under the cabs.
+  let routeDetail: { slug: string; from: string; id: string } | null = null;
   let tripBase: { kind: TravellerKind; label: string; from: string; to: string; places: string[]; dropNote?: string } | null = null;
 
   if (q.service === "outstation") {
@@ -70,6 +75,7 @@ async function Results({ searchParams }: { searchParams: PageProps<"/cab-search"
       const days = q.trip === "round" && q.ret && instant(q.ret) ? tripDays(q.pickup, q.ret) : 1;
       if (days > 1) daysNote = `Round trip over ${days} days. The cab stays with you until your return.`;
       quotes = outstationQuotes(route, { trip: q.trip, pickup: q.pickup, ret: q.ret });
+      if (route.page) routeDetail = { slug: route.page, from: route.from, id: route.id };
       tripBase = { kind: "outstation", label: q.trip === "round" ? "Outstation Round Trip" : "Outstation One Way Trip", from: route.from, to: route.to, places: [route.from, route.to] };
     }
   } else if (q.service === "airport") {
@@ -99,18 +105,34 @@ async function Results({ searchParams }: { searchParams: PageProps<"/cab-search"
 
   const trip: ReviewTrip | null = tripBase && pickupOk ? reviewTrip(tripBase, q.pickup, when) : null;
 
+  const detail = routeDetail ? await getCabPage(routeDetail.slug) : null;
+  // Its write-up without the page's own H1 (the results already name the route).
+  const body = detail ? detail.blocks.filter((bl) => !(bl.type === "heading" && bl.level === 1)) : [];
+
   return (
-    <ResultsView
-      summary={summary}
-      box={{ config, initial }}
-      errors={errors}
-      missing={missing}
-      banner={banner}
-      daysNote={daysNote}
-      quotes={quotes}
-      trip={trip}
-      preselect={q.service === "outstation" ? q.vehicle : undefined}
-    />
+    <>
+      <ResultsView
+        summary={summary}
+        box={{ config, initial }}
+        errors={errors}
+        missing={missing}
+        banner={banner}
+        daysNote={daysNote}
+        quotes={quotes}
+        trip={trip}
+        preselect={q.service === "outstation" ? q.vehicle : undefined}
+      />
+      {detail && routeDetail ? (
+        <div className="flex flex-col gap-16 pt-16 md:pt-24">
+          <article>
+            <CabBlocks blocks={body} />
+          </article>
+          <div className="-mx-(--gutter-x)">
+            <OtherServices city={routeDetail.from} exclude={routeDetail.id} />
+          </div>
+        </div>
+      ) : null}
+    </>
   );
 }
 

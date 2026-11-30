@@ -1,0 +1,2144 @@
+{
+  "url": "/shillong-taxi/",
+  "key": "shillong-taxi",
+  "template": "cab-template",
+  "seo": {
+    "title": "Shillong Taxi Service | Affordable Local Cabs in Meghalaya",
+    "description": "Looking for reliable Shillong taxi service? Travel with experienced local cab operators offering safe, affordable, and hassle-free journeys.",
+    "canonical": "/shillong-taxi/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  },
+  "hero": {
+    "src": "/media/pages/Shillong-Taxi-Service.png",
+    "alt": ""
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Clean & Maintained Cars"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "No Hidden Charges"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Experienced Drivers"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Backend Assistance"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Shillong Taxi Service – Convenient & Safe Ride Anytime"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Book reliable cabs in Shillong for local travel, airport transfers, sightseeing adventures, and outstation trips across Shillong with our expert drivers and top-notch service."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": " 📞 Call Now ",
+          "href": "tel:+916033114867"
+        },
+        {
+          "text": " ₹ Get Instant Fare"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "✔️ 24/7 Taxi Service ✔️ Verified Local Drivers ✔️ Fully Maintained Cabs ✔️ No Hidden Charges"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Reliable Shillong Taxi Service"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "As local taxi operator from Meghalaya, we offer genuine local expertise that helps travellers explore the region with ease and clarity, with fares starting from Rs.2,980/-. Shillong, a charming capital and a peaceful hill station is a gateway to discover the beauty of Meghalaya. Shillong is adorned with pleasant weather, lush green hills, and beautiful waterfalls. Travellers can dive into its natural beauty, culture, tradition and modern lifestyle. Shillong can be reached conveniently via "
+        },
+        {
+          "text": "Guwahati to Shillong cabs",
+          "href": "/guwahati-to-shillong-cabs/"
+        },
+        {
+          "text": " covering a scenic drive with mesmerising views. We offer a trustworthy and comfortable taxi service in Shillong, ensuring safe and smooth travel for all our guests. Our skilled and knowledgeable local drivers are well-versed with the passages of Shillong, the hilly roads, and weather conditions, so you can travel with complete peace of mind while enjoying the scenic views on the way. With years of local experience, we understand the routes, timings, and travel conditions that make every journey easy and more enjoyable. Including our well-kept vehicles, punctual pickups, and honest pricing, we tend to make every ride hassle-free and dependable. Whether you need a taxi for local sightseeing or "
+        },
+        {
+          "text": "reliable airport transfers",
+          "href": "/shillong-airport-taxi/"
+        },
+        {
+          "text": " you can count on us for swift and professional service every time."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "text": "CAR TYPE"
+          },
+          {
+            "text": "STARTING FARE"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "text": "Hatchback",
+            "image": {
+              "src": "/media/pages/Hatchback-kaga.jpg",
+              "alt": "Hatchback"
+            }
+          },
+          {
+            "text": "₹2,980/-"
+          }
+        ],
+        [
+          {
+            "text": "Sedan",
+            "image": {
+              "src": "/media/pages/Sedan-2-kaga.jpg",
+              "alt": "Sedan"
+            }
+          },
+          {
+            "text": "₹3,480/-"
+          }
+        ],
+        [
+          {
+            "text": "SUV (Ertiga)",
+            "image": {
+              "src": "/media/pages/SUV-1-kaga.jpg",
+              "alt": "SUV Ertiga/Brezza"
+            }
+          },
+          {
+            "text": "₹4,480/-"
+          }
+        ],
+        [
+          {
+            "text": "SUV (Innova Crysta)",
+            "image": {
+              "src": "/media/pages/SUV-2-kaga.jpg",
+              "alt": "SUV Innova"
+            }
+          },
+          {
+            "text": "₹5,480/-"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Choose Your Shillong Taxi"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Hatchback",
+          "href": null,
+          "images": [
+            "/media/pages/Hatchback-1-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "₹2,980/-",
+          "lines": [
+            "Alto 800/Similar | Seats: 4 | AC",
+            "Extra Hours:",
+            "₹180 per hour",
+            "Extra Kms:",
+            "₹22 per km"
+          ],
+          "cta": "Book Now"
+        },
+        {
+          "title": "Sedan",
+          "href": null,
+          "images": [
+            "/media/pages/Sedan-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "₹3,480/-",
+          "lines": [
+            "Dzire/Similar | Seats: 5 | AC",
+            "Extra Hours:",
+            "₹200 per hour",
+            "Extra Kms:",
+            "₹25 per km"
+          ],
+          "cta": "Book Now"
+        },
+        {
+          "title": "SUV",
+          "href": null,
+          "images": [
+            "/media/pages/SUV-Ertiga-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "₹4,480/-",
+          "lines": [
+            "Ertiga | Seats: 6 | AC",
+            "Extra Hours:",
+            "₹250 per hour",
+            "Extra Kms:",
+            "₹35 per km"
+          ],
+          "cta": "Book Now"
+        },
+        {
+          "title": "SUV",
+          "href": null,
+          "images": [
+            "/media/pages/SUV-Innova-Crysta-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "₹5,480/-",
+          "lines": [
+            "Innova Crysta | Seats: 7 | AC",
+            "Extra Hours:",
+            "₹300 per hour",
+            "Extra Kms:",
+            "₹40 per km"
+          ],
+          "cta": "Book Now"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Shillong Taxi Fare Chart"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "text": "Car Type"
+          },
+          {
+            "text": "Price for 4 hours 40 kms"
+          },
+          {
+            "text": "Price for 8 hours 80 kms"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "text": "Hatchback",
+            "image": {
+              "src": "/media/pages/Hatchback-kaga.jpg",
+              "alt": "Hatchback"
+            }
+          },
+          {
+            "text": "₹1,980/-"
+          },
+          {
+            "text": "₹2,980/-"
+          }
+        ],
+        [
+          {
+            "text": "Sedan",
+            "image": {
+              "src": "/media/pages/Sedan-2-kaga.jpg",
+              "alt": "Sedan"
+            }
+          },
+          {
+            "text": "₹2,480/-"
+          },
+          {
+            "text": "₹3,480/-"
+          }
+        ],
+        [
+          {
+            "text": "SUV (Ertiga)",
+            "image": {
+              "src": "/media/pages/SUV-1-kaga.jpg",
+              "alt": "SUV Ertiga"
+            }
+          },
+          {
+            "text": "₹3,480/-"
+          },
+          {
+            "text": "₹4,480/-"
+          }
+        ],
+        [
+          {
+            "text": "SUV (Innova Crysta)",
+            "image": {
+              "src": "/media/pages/SUV-2-kaga.jpg",
+              "alt": "SUV Innova"
+            }
+          },
+          {
+            "text": "₹4,480/-"
+          },
+          {
+            "text": "₹5,480/-"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Extra Charges Fare Chart"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "text": "Car Type"
+          },
+          {
+            "text": "Extra KM Charges"
+          },
+          {
+            "text": "Extra Hour Charges"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "text": "Hatchback",
+            "image": {
+              "src": "/media/pages/Hatchback-kaga.jpg",
+              "alt": "Hatchback"
+            }
+          },
+          {
+            "text": "Rs.22/km"
+          },
+          {
+            "text": "180/hr"
+          }
+        ],
+        [
+          {
+            "text": "Sedan",
+            "image": {
+              "src": "/media/pages/Sedan-2-kaga.jpg",
+              "alt": "Sedan"
+            }
+          },
+          {
+            "text": "Rs.25/km"
+          },
+          {
+            "text": "200/hr"
+          }
+        ],
+        [
+          {
+            "text": "SUV (Ertiga)",
+            "image": {
+              "src": "/media/pages/SUV-1-kaga.jpg",
+              "alt": "SUV Ertiga"
+            }
+          },
+          {
+            "text": "Rs.35/km"
+          },
+          {
+            "text": "250/hr"
+          }
+        ],
+        [
+          {
+            "text": "SUV (Innova Crysta)",
+            "image": {
+              "src": "/media/pages/SUV-2-kaga.jpg",
+              "alt": "SUV Innova"
+            }
+          },
+          {
+            "text": "Rs.40/km"
+          },
+          {
+            "text": "300/hr"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Shillong Sightseeing Taxi Fare Chart"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "text": "Car Type"
+          },
+          {
+            "text": "Full Day"
+          },
+          {
+            "text": "Half Day"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "text": "Hatchback",
+            "image": {
+              "src": "/media/pages/Hatchback-kaga.jpg",
+              "alt": "Hatchback"
+            }
+          },
+          {
+            "text": "₹2,980/-"
+          },
+          {
+            "text": "₹1,980/-"
+          }
+        ],
+        [
+          {
+            "text": "Sedan",
+            "image": {
+              "src": "/media/pages/Sedan-2-kaga.jpg",
+              "alt": "Sedan"
+            }
+          },
+          {
+            "text": "₹3,480/-"
+          },
+          {
+            "text": "₹2,480/-"
+          }
+        ],
+        [
+          {
+            "text": "SUV (Ertiga)",
+            "image": {
+              "src": "/media/pages/SUV-1-kaga.jpg",
+              "alt": "SUV Ertiga"
+            }
+          },
+          {
+            "text": "₹4,480/-"
+          },
+          {
+            "text": "₹3,480/-"
+          }
+        ],
+        [
+          {
+            "text": "SUV (Innova Crysta)",
+            "image": {
+              "src": "/media/pages/SUV-2-kaga.jpg",
+              "alt": "SUV Innova"
+            }
+          },
+          {
+            "text": "₹5,480/-"
+          },
+          {
+            "text": "₹4,480/-"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Wide Range of Cars"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "We have a wide fleet of well-maintained cars which are economical in terms of their fares and are available at your doorstep. You can choose the type of cab based on the number of people you are travelling with."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "text": "Vehicle Type"
+          },
+          {
+            "text": "Seating Capacity"
+          },
+          {
+            "text": "Recommended For"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "text": "Alto/Tata Indica"
+          },
+          {
+            "text": "4"
+          },
+          {
+            "text": "Budget/Short Trips"
+          }
+        ],
+        [
+          {
+            "text": "Toyota Etios/Swift Dzire"
+          },
+          {
+            "text": "4"
+          },
+          {
+            "text": "Small Family"
+          }
+        ],
+        [
+          {
+            "text": "Toyota Innova Crysta"
+          },
+          {
+            "text": "7"
+          },
+          {
+            "text": "Big Groups"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Book Your Taxi in Shillong – Easy & Quick"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong is a home to numerous beautiful destinations. Starting from the beautiful sightseeing spots to gushing waterfalls, Adventurous trekking routes to crystal clear lakes, Shillong is no less than a paradise to explore. Each and every spot in Shillong is a glimpse of the charm Meghalaya holds. This capital city is equipped with vibrant markets and welcoming locals. Our Shillong taxi lets the visitors explore the splendid spots of Shillong like Elephant Falls, Laitlum Canyons, Ward’s Lake and many more in ease. Just call, email or WhatsApp us with your travel details, and our team will arrange a comfortable taxi for you in a few minutes. Whether you need a local ride or airport pickup, our team ensures quick confirmation, timely pickup, and a smooth travel experience for all our customers. Booking a taxi in Shillong is made easier with just a few steps:"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "📞 Call / Email Us"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "➜"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "📋 Get Fare Details"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "➜"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "💰 Pay Booking Price"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "➜"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "✅ Booking Confirmed"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Shillong Taxi Packages Rate Chart"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "text": "Duration"
+          },
+          {
+            "text": "Trip Type"
+          },
+          {
+            "text": "Places Included"
+          },
+          {
+            "text": "Package Price (PER PERSON)",
+            "colSpan": 5
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "text": "2 Days"
+          },
+          {
+            "text": "Round Trip"
+          },
+          {
+            "text": "Shillong, Cherrapunjee"
+          },
+          {
+            "text": "₹2,980/-"
+          }
+        ],
+        [
+          {
+            "text": "3 Days"
+          },
+          {
+            "text": "Round Trip"
+          },
+          {
+            "text": "Cherrapunjee, Dawki & Mawlynnong, Shillong"
+          },
+          {
+            "text": "₹3,480/-"
+          }
+        ],
+        [
+          {
+            "text": "3 Days"
+          },
+          {
+            "text": "Round Trip"
+          },
+          {
+            "text": "Cherrapunjee, Dawki & Mawlynnong, Mawphlang Sacred Forest & Laitlum"
+          },
+          {
+            "text": "₹3,480/-"
+          }
+        ],
+        [
+          {
+            "text": "4 Days"
+          },
+          {
+            "text": "Round Trip"
+          },
+          {
+            "text": "Shillong-Dawki & Mawlynnong, Krangsuri Falls & Laitlum, Cherrapunjee"
+          },
+          {
+            "text": "₹4,680/-"
+          }
+        ],
+        [
+          {
+            "text": "4 Days"
+          },
+          {
+            "text": "Round Trip"
+          },
+          {
+            "text": "Shillong, Dawki & Mawlynnong, Mawsynram, Jowai"
+          },
+          {
+            "text": "₹4,680/-"
+          }
+        ],
+        [
+          {
+            "text": "5 Days"
+          },
+          {
+            "text": "Round Trip"
+          },
+          {
+            "text": "Shillong and Mawphlang Tour, Kongthong Village, Dawki & Mawlynnong, Krangsuri & Laitlum-Cherrapunjee"
+          },
+          {
+            "text": "₹5,880/-"
+          }
+        ],
+        [
+          {
+            "text": "6 Days"
+          },
+          {
+            "text": "Round Trip"
+          },
+          {
+            "text": "Umden Village, Kongthong Village, Dawki & Mawlynnong, Krangsuri & Laitlum, Mawsynram, Cherrapunjee"
+          },
+          {
+            "text": "₹6,780/-"
+          }
+        ],
+        [
+          {
+            "text": "7 Days"
+          },
+          {
+            "text": "Round Trip"
+          },
+          {
+            "text": "Guwahati, Cherrapunjee, Umden Village, Mawlynnong & Dawki, Kongthong Village, Shillong, Krang Suri Falls & Laitlum Canyons"
+          },
+          {
+            "text": "₹7,680/-"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Popular Routes We Serve"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong routes are filled with immense beauty and are well-connected offering scenic drives through verdant hills, thick forests, and giant valleys. We provide Shillong taxi services on all major and commonly travelled routes from Shillong. From charming hilly roads to busy highways, we cover the most famous tourist routes with our well-kept cars at transparent fares. We comprehend routes and local places of Shillong very well, helping our travellers take the best routes while avoiding unnecessary delays. Get to know more about the most scenic route"
+        },
+        {
+          "text": " with our Guwahati to Shillong transport guide",
+          "href": "/guwahati-to-shillong/"
+        },
+        {
+          "text": " containing all the information for a traveller to know. With strong local insight, we aim to guide our travellers through scenic routes, hidden attractions, and convenient stops, making the journey across Shillong and nearby areas enjoyable and memorable. If you are planning a small sightseeing trip or a long-distance journey, our trained local drivers ensure a safe, comfortable, and timely ride. These popular routes are perfect for a hassle-free travel experience in and around Shillong, Meghalaya. Our "
+        },
+        {
+          "text": "Shillong tour packages",
+          "href": "/shillong-tour-packages/"
+        },
+        {
+          "text": " let you choose the best tours for your Shillong expedition. Below given is a glimpse of some popular Shillong routes that can be enjoyed and visited via our Shillong taxi."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong to Umiam Lake"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong to Dawki"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong to Mawlynnong"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong to Cherrapunji"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong to Guwahati"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong Local Sightseeing"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Handy Guide for Visiting Famous Places in Shillong"
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "1. Umiam Lake"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "It is a beautiful and peaceful lake surrounded by green hills all around. Umiam Lake is a perfect spot for enjoying water activities like boating, taking in the cool breeze, and watching a mesmerising sunset. Visitors can enjoy the scenic view of this crystal clear lake. It is one of the most amazing places to visit in Shillong."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "2. Shillong Peak"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong Peak is the highest viewpoint of Shillong, which offers a breathtaking panoramic view of the capital city. On any clear day, visitors can view the mountain ranges that are far away from the valley. It is the best place to engage in photography and take in the mesmerising beauty of nature."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "3. Elephant Falls"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Elephant Falls is one of the most famous waterfalls with three levels of cascades. It is counted among the best places to visit in Shillong. It is easy for the visitors to reach there and is no less than a great spot for clicking the best photos. The falls look lively especially during the monsoon season."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "4. Ward’s Lake"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A beautiful and calm lake in the heart of the Shillong city. Visitors can engage in a short walk around the lake and enjoy boating, or just relax in the scenic surroundings of the garden. It is the best place to spend time with family and enjoy the peaceful surroundings."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "5. Don Bosco Museum"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A well-maintained museum showcasing the rich culture, heritage, art, and traditions of Northeast India. A visit to Don Bosco Museum can turn out to be highly informative and colourful. The rooftop has a viewpoint which is worth watching. Don Bosco Museum is one of the best places to visit in Shillong and is a must-take experience exploring the history of Shillong."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "These are some of the must-visit places and are often visited by travellers on their "
+        },
+        {
+          "text": "way from Guwahati to Shillong",
+          "href": "/guwahati-to-shillong/"
+        },
+        {
+          "text": " which is the most popular and scenic route."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Why Choose Our Shillong Taxi Service?"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Our Shillong taxi service aims to deliver a comfortable and safe ride for every traveller. We offer a stress-free pick and drop service, ensuring to make your journey convenient from beginning to end. Our easy online booking system for booking a cab is quick and hassle-free. Our 24/7 customer support is always available to assist the travellers while our knowledgeable and expert local drivers guarantee a smooth journey. We offer the best service with punctual and flexible timings, and our fleet is filled with trust-worthy vehicles. Our team at Kajaawa, ensures transparent fares with no hidden charges, and a trip filled with ease, comfort and an experience worth-taking."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Comfortable and Safe Ride"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Smooth Pick and Drop Service"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Easy Online Booking System"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Knowledgeable and Expert Drivers"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "24/7 Customer Support"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Top-notch service"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Punctual and Flexible timings"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Reliable cars"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "No Hidden Charges/cabs"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Popular Destinations from Shillong"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "There are various places to explore in and around Shillong. Travellers can visit various popular places which are worth exploring no matter the distance. Below listed are a few popularand must-visit destinations from the capital city of Shillong."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Cherrapunjee (1hr 47 mins from Shillong)"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Mawlynnong (2hrs 49 mins from Shillong)"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Dawki (3 Hours from Shillong)"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Laitlum Canyons (1 hr 5 mins from Shillong)"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Nongriat (2 hrs 12 mins from Shillong)"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Best Time to Visit Shillong"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Popular Pick & Drop Points in Shillong"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Once you reach Shillong, you will have a pool of options to explore with our Shillong taxi service. Below listed are some very famous pick-up and drop points in Shillong for traveller’s reference."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "text": "Popular Pickup Points in Shillong"
+          },
+          {
+            "text": "Popular Drop Points in Shillong"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "text": "Shillong Airport (Umroi Airport)"
+          },
+          {
+            "text": "Hotels & Homestays across Shillong"
+          }
+        ],
+        [
+          {
+            "text": "Shillong Bus Stand"
+          },
+          {
+            "text": "Ward’s Lake"
+          }
+        ],
+        [
+          {
+            "text": "Police Bazar"
+          },
+          {
+            "text": "Shillong Peak"
+          }
+        ],
+        [
+          {
+            "text": "Laitumkhrah"
+          },
+          {
+            "text": "Elephant Falls"
+          }
+        ],
+        [
+          {
+            "text": "Nongthymmai"
+          },
+          {
+            "text": "Don Bosco Museum"
+          }
+        ],
+        [
+          {
+            "text": "Mawprem"
+          },
+          {
+            "text": "Lady Hydari Park"
+          }
+        ],
+        [
+          {
+            "text": "Happy Valley"
+          },
+          {
+            "text": "Golf Links (Shillong Golf Course)"
+          }
+        ],
+        [
+          {
+            "text": "Upper Shillong"
+          },
+          {
+            "text": "Secretariat Area"
+          }
+        ],
+        [
+          {
+            "text": "Lachumiere"
+          },
+          {
+            "text": "Cathedral of Mary Help of Christians"
+          }
+        ],
+        [
+          {
+            "text": "Paltan Bazar (Shillong)"
+          },
+          {
+            "text": "Mawphlang Sacred Forest"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Outstation Shillong Cabs"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "One-Way and Round Trip – Shillong Taxi Service"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Our Shillong taxi service offers flexible travel options to match the needs of our valued customers."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "➜One-Way Trip:",
+            "bold": true
+          },
+          {
+            "text": " This is ideal for travellers who want to reach a destination without returning to Shillong immediately. You can book "
+          },
+          {
+            "text": "affordable one-way cabs from Guwahati to Shillong",
+            "href": "/guwahati-to-shillong-cabs/"
+          },
+          {
+            "text": " , Shillong to Cherrapunji, Dawki or any nearby city to experience a stress-free ride with our comfortable and clean vehicle."
+          }
+        ],
+        [
+          {
+            "text": "➜Round Trip:",
+            "bold": true
+          },
+          {
+            "text": " This option is perfect for the travellers who are planning a full-day excursion or a journey where they can halt at multiple sightseeing stops. Booking a taxi for a round trip, offers our customers to enjoy the ease of having the same driver for pick-up, sightseeing places or stops, and drop-off without stressing about booking or availability of transport for the return journey."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Both of our options features well-maintained vehicles, professional drivers, and transparent pricing, giving you a safe, memorable and pleasant travel experience."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Travel Tips"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Travellers can carry essentials like water, light snacks, sunglasses, umbrella and warm clothing as Shillong’s weather can rapidly change."
+          }
+        ],
+        [
+          {
+            "text": "Aim to start early to avoid traffic in the city."
+          }
+        ],
+        [
+          {
+            "text": "A medicine box is recommended."
+          }
+        ],
+        [
+          {
+            "text": "Visitors are advised to wear or carry good-quality shoes for trekking or even engaging in bliss walking."
+          }
+        ],
+        [
+          {
+            "text": "Carrying a mobile charger is a must for travellers."
+          }
+        ],
+        [
+          {
+            "text": "To ensure a comfortable journey, the choice of vehicle should be made with adherence to the group size and luggage."
+          }
+        ],
+        [
+          {
+            "text": "In order to avoid delays, visitors are advised to check the weather conditions specifically during the monsoon time."
+          }
+        ],
+        [
+          {
+            "text": "Travellers should carry a valid identity proof as it can be required at certain sightseeing spots."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Points to Remember"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "⚠️Since continuous AC usage puts extra load on the vehicle’s engine, air conditioning may not be used in hilly areas."
+          }
+        ],
+        [
+          {
+            "text": "⚠️The driver’s duty hours will be up to 10 hours per day, during which sightseeing will be covered as per the itinerary."
+          }
+        ],
+        [
+          {
+            "text": "⚠️If AC is preferred to be used for the entire the trip, an additional charge will apply: ₹300 per day for Sedan and ₹400 per day for SUV."
+          }
+        ],
+        [
+          {
+            "text": "⚠️A night allowance will be charged additionally, if the driver drives between 10:00 PM and 6:00 AM: ₹500 per night for Sedan and ₹700 per night for SUV."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Inclusions"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "️Convenient transportation is provided for the sightseeing according to the planned itinerary."
+          }
+        ],
+        [
+          {
+            "text": "️Toll taxes that are applicable during the journey are included in the package cost."
+          }
+        ],
+        [
+          {
+            "text": "️The daily allowance of the driver is included in the trip."
+          }
+        ],
+        [
+          {
+            "text": "️The driver’s food expenses during the trip are covered as part of the package."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Exclusions"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "❌Entry fees or tickets for visiting monuments, parks, museums, or any sightseeing attractions are not included."
+          }
+        ],
+        [
+          {
+            "text": "❌Any services, expenses, or items not specifically mentioned in the inclusions are excluded from the package."
+          }
+        ],
+        [
+          {
+            "text": "❌Parking charges at tourist spots, hotels, or any other locations are not included."
+          }
+        ],
+        [
+          {
+            "text": "❌Goods and Services Tax (GST) will be charged additionally as applicable."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Refund Policy"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cancellation Policy"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Trusted by Happy Travellers"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "❮"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "❯"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Great journey with Kajaawa Tours and Cabs. They made our entire trip smooth, comfortable, and truly relaxing. Their commitment to quality service and regular follow-ups to ensure everything was going well really stood out…"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "View Full Review"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Sumanta Chatterjee"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "★★★★★"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Great experience with Kajaawa! The cab service was smooth, response time was quick, and both pickup and drop-off were…"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "View Full Review"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Mohan Murari"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "★★★★★"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Our recent trip to Shillong was wonderful. The driver was very knowledgeable about the routes and all the sightseeing spots, which made the journey smooth and informative. The ride was comfortable throughout, and overall it was a very pleasant and well-managed experience…"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "View Full Review"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Soni Gaikwad"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "★★★★★"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Very friendly and reliable service. Sonia is helpful throughout- gave amazing support and suggestions of where to go & what to buy. We had a great time during the journey. Thank you!!…"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "View Full Review"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Harsha P"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "★★★★★"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "I highly recommend this company especially for anyone visiting from outside of India like we did. We heard about how they run a shared taxi from Guwahati airport to Shillong, so I looked up their website to ask about their private cab service directly from Guwahati airport to the Wakhen village (Bamboo trek) without stopping in Shilliong…"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "View Full Review"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Namfon Natrakul"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "★★★★★"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The trip was wonderful and they cater to my requests on my planned Itinerary. The driver Johnyfer Sumer was excellent and provided comfortable and safe experience throughout the trip. They were approachable during the trip and asked for feedback frequently. I would recommend…"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "View Full Review"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Apoorva Paliwal"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "★★★★★"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "I had to attend an important conference in Delhi, flying from Shillong Airport via Kolkata. I needed a very reliable source of transport from Shillong, that wouldn’t get caught in traffic and provide friendly company for the hour long journey…"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "View Full Review"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Adam Greenwell"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "★★★★★"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "They have provided the cab within an hour from Guwahati to Shillong. Driver and cab both are good. Moreover, their charges are genuine."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "View Full Review"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Nitesh Chaturvedi"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "★★★★★"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "We had a great experience with them, they provide very good drivers also they are budget friendly as compared to other travel agents. We were safely taken to our desired destinations and all the confirmations regarding bookings were shared beforehand, they tailor your tour…"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "View Full Review"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Sunity Shaw"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "★★★★★"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Excellent service – prompt responses and attentive service. All the drivers were excellent, spot on time. Booking experience was superb – esp. would like to call out Sonia who was so helpful, on phone, on email, helped me book three tours – cherapunji, shillong, and dawki…."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "View Full Review"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Krish Nagarajan"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "★★★★★"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently Asked Questions About Shillong Taxi Service"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "1. How can one book a taxi in Shillong?",
+          "answer": [
+            {
+              "text": "Travellers can easily book a Shillong taxi by filling the form on top of the page, by calling us or via email. Our team will confirm availability and arrange the cab for you by sharing the details instantly."
+            }
+          ]
+        },
+        {
+          "question": "2. Can one book taxis for outstation trips from Shillong?",
+          "answer": [
+            {
+              "text": "Yes, taxis for outstation trips to Cherrapunjee, Dawki, Mawlynnong, and other destinations across Meghalaya can be booked easily with our smooth and simple booking process."
+            }
+          ]
+        },
+        {
+          "question": "3. Is Shillong taxi service available for airport transfers?",
+          "answer": [
+            {
+              "text": "Yes, we provide "
+            },
+            {
+              "text": "Shillong airport taxi",
+              "href": "/shillong-airport-taxi/"
+            },
+            {
+              "text": " service for Guwahati Airport pickups and drops with on-time arrival and comfortable ride."
+            }
+          ]
+        },
+        {
+          "question": "4. Is advance booking required for Shillong taxi service?",
+          "answer": [
+            {
+              "text": "Indeed, advance booking is recommended, specifically during peak tourist seasons, weekends, and holidays, to ensure availability of the vehicles and best fares."
+            }
+          ]
+        },
+        {
+          "question": "5. Is Shillong local sightseeing taxi service available?",
+          "answer": [
+            {
+              "text": "Yes, our "
+            },
+            {
+              "text": "Shillong local sightseeing taxi service",
+              "href": "/shillong-sightseeing-taxi/"
+            },
+            {
+              "text": " covering popular places like Shillong Peak, Elephant Falls, Ward’s Lake, Don Bosco Museum, and Lady Hydari Park is available for tourists providing comfort with 24/7 customer support."
+            }
+          ]
+        },
+        {
+          "question": "6. Can one book a taxi in Shillong in advance?",
+          "answer": [
+            {
+              "text": "Yes, you can book a Shillong taxi in advance online. Advance booking is recommended, specifically during peak tourist season to ensure availability."
+            }
+          ]
+        },
+        {
+          "question": "7. Do Shillong taxi services allow custom itineraries?",
+          "answer": [
+            {
+              "text": "Yes, our Shillong taxi services offer flexible and custom itineraries wherein we help plan their routes, sightseeing spots, and trip duration according to their requirements."
+            }
+          ]
+        },
+        {
+          "question": "8. Are Shillong taxi charges fixed or flexible?",
+          "answer": [
+            {
+              "text": "Taxi charges generally depend on the vehicle type, travel duration, and places covered. At Kajaawa, we maintain transparent pricing with no hidden costs."
+            }
+          ]
+        },
+        {
+          "question": "9. How many people can travel in one taxi?",
+          "answer": [
+            {
+              "text": "The seating capacity depends on the type of vehicle chosen. Hatchbacks and sedans are suitable for small groups, while SUVs are ideal for families or larger groups."
+            }
+          ]
+        },
+        {
+          "question": "10. Are taxi drivers in Shillong experienced with hill roads?",
+          "answer": [
+            {
+              "text": "Yes, our Shillong taxi drivers are certified and experienced. They are well-versed with the knowledge of the routes and the region as well."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Tour Packages"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Shillong Tour Packages",
+            "href": "/shillong-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Meghalaya Tour Packages",
+            "href": "/meghalaya-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Cherrapunjee Tour Packages",
+            "href": "/cherrapunji-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Dawki Tour Packages",
+            "href": "/dawki-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Jowai Tour Packages",
+            "href": "/jowai-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Mawsynram Tour Packages",
+            "href": "/mawsynram-tour-packages/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Assam Tour Packages",
+            "href": "/assam-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Guwahati Tour Packages",
+            "href": "/guwahati-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Kaziranga Tour Packages",
+            "href": "/kaziranga-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Majuli Tour Packages",
+            "href": "/majuli-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Arunachal Pradesh Tour Packages",
+            "href": "/arunachal-pradesh-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Tawang Tour Packages",
+            "href": "/tawang-tour-packages/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Honeymoon Tour Packages"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Shillong Honeymoon Tour Packages",
+            "href": "/shillong-honeymoon-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Meghalaya Honeymoon Tour Packages",
+            "href": "/meghalaya-honeymoon-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Cherrapunjee Honeymoon Tour Packages",
+            "href": "/cherrapunji-honeymoon-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Dawki Honeymoon Tour Packages",
+            "href": "/dawki-honeymoon-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Assam Honeymoon Tour Packages",
+            "href": "/assam-honeymoon-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Guwahati Honeymoon Tour Packages",
+            "href": "/guwahati-honeymoon-packages/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Kaziranga Honeymoon Tour Packages",
+            "href": "/kaziranga-honeymoon-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Majuli Honeymoon Tour Packages",
+            "href": "/majuli-honeymoon-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Tawang Honeymoon Tour Packages",
+            "href": "/tawang-honeymoon-tour-packages/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Cab Services"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Guwahati to Shillong Cabs",
+            "href": "/guwahati-to-shillong-cabs/"
+          }
+        ],
+        [
+          {
+            "text": "Guwahati to Cherrapunji Cabs",
+            "href": "/cars/guwahati-to-cherrapunji-cabs/"
+          }
+        ],
+        [
+          {
+            "text": "Guwahati to Kaziranga Cabs",
+            "href": "/cars/guwahati-to-kaziranga-cabs/"
+          }
+        ],
+        [
+          {
+            "text": "Shillong to Guwahati Cabs",
+            "href": "/cars/shillong-to-guwahati-cabs/"
+          }
+        ],
+        [
+          {
+            "text": "Shillong to Guwahati Airport Cabs",
+            "href": "/cars/shillong-to-guwahati-airport-cabs/"
+          }
+        ],
+        [
+          {
+            "text": "Shillong to Guwahati Shared Cabs",
+            "href": "/cars/shillong-to-guwahati-shared-cabs/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Shillong to Cherrapunjee Cabs",
+            "href": "/cars/shillong-to-cherrapunji-cabs/"
+          }
+        ],
+        [
+          {
+            "text": "Shillong to Dawki Cabs",
+            "href": "/cars/shillong-to-dawki-cabs/"
+          }
+        ],
+        [
+          {
+            "text": "Shillong to Kaziranga Cabs",
+            "href": "/cars/shillong-to-kaziranga-cabs/"
+          }
+        ],
+        [
+          {
+            "text": "Shillong Taxi",
+            "href": "/shillong-taxi/"
+          }
+        ],
+        [
+          {
+            "text": "Shillong Sightseeing Taxi",
+            "href": "/shillong-sightseeing-taxi/"
+          }
+        ],
+        [
+          {
+            "text": "Shillong Airport Taxi",
+            "href": "/shillong-airport-taxi/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Tempo Travellers Services"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Tempo Traveller in Guwahati",
+            "href": "/cars/tempo-traveller-in-guwahati/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Tempo Traveller in Shillong",
+            "href": "/cars/tempo-traveller-in-shillong/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Travel Guides"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Guwahati to Shillong Travel Guide",
+            "href": "/guwahati-to-shillong/"
+          }
+        ]
+      ]
+    }
+  ]
+}

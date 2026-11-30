@@ -34,7 +34,7 @@ export function CabPageView({ page }: { page: CabPage }) {
   const booking = cabPageBooking(page.slug);
 
   return (
-    <SiteShell section="/cars/">
+    <SiteShell section="/cars/" taxiLinks>
       <section aria-labelledby={title ? "cab-title" : undefined} className="wrap pt-[calc(var(--header-h)+1.5rem)] md:pt-[calc(var(--header-h)+2.5rem)]">
         {/* Inset "window" (like the homepage panorama) so the header always sits on the light page. */}
         <div className={`relative isolate rounded-tl-[2.5rem] rounded-br-[2.5rem] bg-river-deep px-5 py-10 sm:px-8 md:px-12 md:py-14`}>

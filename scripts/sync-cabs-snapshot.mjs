@@ -293,7 +293,7 @@ async function blocksOf(nodes, where) {
       out.push(await tableOf(n));
       return;
     }
-    if (tag === "FIGURE" || n.matches(".wp-block-image")) {
+    if ((tag === "FIGURE" || n.matches(".wp-block-image")) && !n.querySelector("table")) {
       const img = n.querySelector("img");
       const src = await localize(imgSrc(img));
       const caption = clean(n.querySelector("figcaption")?.textContent ?? "");

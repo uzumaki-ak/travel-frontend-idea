@@ -56,6 +56,20 @@ const attraction = z.object({
   stops: z.array(z.string()).min(1),
   /** Tour themes it belongs to (ids from the hub's `categories`; the tour page filter uses these). */
   categories: z.array(z.string()).default([]),
+  /** Its own page: /destinations/<destination>/attractions/<slug>/. */
+  slug: z.string().regex(/^[a-z0-9-]+$/),
+  /** The attraction page's details (sample until the admin fills them). */
+  details: z
+    .object({
+      about: z.array(z.string()).min(1),
+      timings: z.string().optional(),
+      entry: z.string().optional(),
+      bestTime: z.string().optional(),
+      duration: z.string().optional(),
+      fromShillong: z.string().optional(),
+      tips: z.array(z.string()).default([]),
+    })
+    .optional(),
   /** Attraction themes (ids from `attractionThemes`; the destination page uses these). */
   themes: z.array(z.string()).default([]),
 });
@@ -145,6 +159,18 @@ export const destinationSchema = z
         callback: z.object({ title: z.string(), text: z.string(), cta: z.string() }).optional(),
       })
       .optional(),
+    /** Day-by-day trip plans ("3 days in Meghalaya"): what to see each day. Not priced. */
+    itineraries: z
+      .array(
+        z.object({
+          title: z.string().min(1),
+          days: z.number().int().positive(),
+          image,
+          summary: z.string(),
+          plan: z.array(z.object({ title: z.string().min(1), places: z.array(z.string()).min(1) })).min(1),
+        }),
+      )
+      .default([]),
     /** At-a-glance facts beside the destination title ("Best time", "Nearest airport", …). */
     quickFacts: z.array(z.object({ label: z.string().min(1), value: z.string().min(1) })).default([]),
     /** "Good to know": tips and facts, each led by a big figure or phrase. */

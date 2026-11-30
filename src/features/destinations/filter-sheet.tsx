@@ -10,6 +10,7 @@
 import * as Dialog from "@radix-ui/react-dialog";
 import { useState } from "react";
 import { CrossIcon } from "@/ui/icons";
+import { useBackToClose } from "@/ui/use-back-to-close";
 
 export type Duration = "day" | "short" | "long";
 export type Filters = { themes: string[]; durations: Duration[] };
@@ -29,6 +30,8 @@ type Props = {
 };
 
 export function FilterSheet({ open, onOpenChange, ...rest }: Props) {
+  // Phone Back closes the sheet instead of leaving the page.
+  useBackToClose(open, () => onOpenChange(false));
   return (
     <Dialog.Root open={open} onOpenChange={onOpenChange}>
       <Dialog.Portal>

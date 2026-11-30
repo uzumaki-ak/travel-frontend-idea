@@ -1,0 +1,554 @@
+{
+  "url": "/majuli-honeymoon-packages/",
+  "key": "majuli-honeymoon-packages",
+  "template": "tour-page-template",
+  "seo": {
+    "title": "Majuli Honeymoon Tour Packages- 2026 | Kajaawa",
+    "description": "Get the best deals on Majuli Honeymoon Tour Packages and visit all the mesmerizing places of Majuli only with Kajaawa.",
+    "canonical": "/majuli-honeymoon-packages/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  },
+  "hero": {
+    "src": "/media/home/assam-unsplash-1-kaga.jpg",
+    "alt": ""
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Majuli Honeymoon Tour Packages"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Majuli, the largest river island in the world, is formed by the Brahmaputra in the south and the Kherkutia Xuti linked by the river Subansiri in the north. It is situated on the river Brahmaputra in Assam. It is a peaceful place where many migratory birds call home. Majuli, which is 1100 kilometres from the Brahmaputra River’s mouth, had an area of 1256 square kilometres in 1991, however it is currently only 875 square kilometres owing to soil erosion. You will be mesmerised by Majuli’s gorgeous surroundings and lush paddy fields. The island is about 421 sq. km. in size, but due to the tremendous erosion caused by the Brahmaputra River, it is steadily getting smaller. Little islands tucked inside larger ones can be seen in Majuli, where the landmass shifts after each summer."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Shillong Tour Package From Guwahati",
+          "href": "/tours/shillong-tour-package-from-guwahati/",
+          "images": [
+            "/media/pages/Guwahati-to-Shillong-Road-kaga.jpg",
+            "/media/tours/Umiam-Lake-11-kaga.jpg",
+            "/media/tours/Wards-lake-1-kaga.jpg",
+            "/media/tours/Lady-Hydari-Park-1-kaga.jpg",
+            "/media/tours/Elephant-Falls-1-kaga.jpg",
+            "/media/tours/police-bazar-10-kaga.jpg",
+            "/media/tours/Shnongpdeng-Camping-4-kaga.jpg",
+            "/media/tours/Dawki-Shnongpdeng-Private-Camping-2-kaga.jpg",
+            "/media/home/Shnongpdeng-1-kaga.jpg",
+            "/media/tours/Mawkdok-Dympep-Valley-3-kaga.jpg",
+            "/media/home/Nohkalikai-Falls-1-kaga.jpg",
+            "/media/tours/eco-park.jpg",
+            "/media/home/Seven-Sisters-Falls-5-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "Starting From 13,450per person on twin sharing basis",
+          "lines": [
+            "Majuli,guwahati",
+            "Shillong (1N) Shnongpdeng (1N) Cherrapunji (1N)",
+            "Discover the charm of Meghalaya with this exciting 4-Day Shillong Tour Package from Guwahati. Explore the best of Shillong's beauty by witnessing some of the most famous attractions like Umiam Lake, Elephant Falls and the clean village of Mawlynnong while conveniently travelling from Guwahati. This tour package let's the travellers enjoy and experience the best of Shillong with family, friends or loved ones.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Camping",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Amazing Majuli Tour",
+          "href": "/tours/amazing-majuli-tour/",
+          "images": [
+            "/media/home/assam-unsplash-2-kaga.jpg",
+            "/media/home/guwahati-assasm-unsplash-1-kaga.jpg",
+            "/media/tours/assam-unsplash-1-cvimg.jpg"
+          ],
+          "duration": "4D/3N",
+          "price": "Starting From 13,450per person on twin sharing basis",
+          "lines": [
+            "Majuli,guwahati",
+            "Jorhat (1N) Majuli (2N)",
+            "This is a beautiful tour package to the wonderful river island, probably the largest one in the entire world, the Majuli River Island. It is a must visit place for all nature lovers. A land full of exciting games and water sports with beautiful villages and monuments to witness all around, you will definitely love it",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Splendid 4 Days 3 Nights Assam Meghalaya Tour",
+          "href": "/tours/splendid-assam-meghalaya-tour/",
+          "images": [
+            "/media/tours/Mawlynnong-Village-3-kaga.jpg",
+            "/media/home/umiam-lake-26-kaga.jpg",
+            "/media/tours/Wards-Lake-3-kaga.jpg",
+            "/media/tours/Shillong-Peak-1-kaga.jpg",
+            "/media/home/Nohkalikai-Falls-1-.jpg",
+            "/media/home/Seven-Sisters-Falls-3-kaga.jpg"
+          ],
+          "duration": "4D/3N",
+          "price": "Starting From 13,650per person on twin sharing basis",
+          "lines": [
+            "Majuli,guwahati",
+            "Shillong(2N) Chandubi (1N)",
+            "Book this Meghalaya Tour with Assam and explore the treasures of Northeast. This Splendid Assam and Meghalaya Tour is of 4 days during which you will experience nature at its best.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Meghalaya Adventure Honeymoon Tour",
+          "href": "/tours/meghalaya-adventure-honeymoon-tour/",
+          "images": [
+            "/media/tours/Meghalaya-2-kaga.jpg",
+            "/media/tours/Double-Decker-Root-Bridge.jpg",
+            "/media/tours/Rainbow-Falls-4-kaga.jpg",
+            "/media/tours/Living-Root-Bridge-1-Mawlynnong-kaga.jpg",
+            "/media/tours/Umngot-River-4-kaga.jpg",
+            "/media/tours/Shnongpdeng-Camping-1-kaga.jpg",
+            "/media/tours/Umiam-Lake-3-kaga.jpg",
+            "/media/tours/mawlynnong-1-kaga.jpg",
+            "/media/tours/umngot-river-2-kaga.jpg",
+            "/media/tours/Meghalaya-1-kaga.jpg"
+          ],
+          "duration": "5D/4N",
+          "price": "Starting From 17,500per person on twin sharing basis",
+          "lines": [
+            "Majuli,guwahati",
+            "Shillong(1N) Cherrapunji(1N) Shnongpdeng(1N) +1 More",
+            "You will have one of the the best time of your life by booking this Meghalaya Travel Package. At the start of this tour, you will visit the beautiful Umiam Lake and explore the amazing culture of Shillong and its people. Visit the Romantic view of Shillong, Mawlynnong and Dawki. Enjoy boating on the crystal clear Umngot River and spend your lovely time admiring the beauty of its beauty. Have many adventurous activities with your loved one at the riverside of Shnongpdeng.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Camping",
+            "Sightseeing",
+            "Activities"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Splendid Guwahati Shillong Cherrapunji Tour",
+          "href": "/tours/splendid-guwahati-shillong-cherrapunji-tour/",
+          "images": [
+            "/media/tours/Umiam-lake-18-kaga.jpg",
+            "/media/tours/umiam-lake-21-kaga.jpg",
+            "/media/tours/Umiam-Lake-12-kaga.jpg",
+            "/media/home/police-bazar-8-kaga.jpg",
+            "/media/home/Seven-Sisters-Falls-5-kaga.jpg",
+            "/media/tours/Living-Root-Bridge-1-Mawlynnong-kaga.jpg"
+          ],
+          "duration": "5D/4N",
+          "price": "Starting From 18,100per person on twin sharing basis",
+          "lines": [
+            "Majuli,guwahati",
+            "Guwahati(1N) Shillong(1N) Cherrapunji(1N) +1 More",
+            "The northeast region of India, seven sisters of the country is considered to be the most gorgeous and endearing place across the globe. In addition to having region-specific beauties like the only floating national park in the world, and the wettest place on land, Northeast India is also known for having the cleanest hamlet in Asia among many other great. This tour visit will take you around some of the most intriguing places around Assam. You will also get to visit the wettest place on and-Cherrapunji and also get to see the beauty of the cleanest village on the Asian continent- Mawlynnong village.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing",
+            "Activities"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Meghalaya Assam Tour",
+          "href": "/tours/meghalaya-assam-tour/",
+          "images": [
+            "/media/tours/Umiam-Lake-13-kaga.jpg",
+            "/media/tours/meghalaya-road-kaga-1.jpg",
+            "/media/tours/Wards-Lake-3-kaga.jpg",
+            "/media/tours/Mawkdok-Dympep-Valley-3-kaga.jpg",
+            "/media/home/Kaziranga-National-Park-1-kaga.jpg"
+          ],
+          "duration": "6D/5N",
+          "price": "Starting From 21,400per person on twin sharing basis",
+          "lines": [
+            "Majuli,guwahati",
+            "Shillong(2N) Kaziranga(2N) Guwahati(1N)",
+            "Meghalaya Assam Tour will cover living root bridges, cosy rainforests, green mountains, clean rivers, and breath-taking scenery. Meghalaya has a treasure of least explored nature. The foggy hills, moss and orchid plants, root bridges, terraced slopes, valleys, clean lakes, tumbling waterfalls, forests, and fascinating caverns are all part of this wonderland.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Fascinating Assam Meghalaya Tour Package",
+          "href": "/tours/fascinating-assam-meghalaya-tour-package/",
+          "images": [
+            "/media/tours/Wards-lake-1-kaga.jpg",
+            "/media/home/dawki-river-4-kaga.jpg",
+            "/media/tours/Lady-Hydari-park-4-kaga.jpg",
+            "/media/tours/Nohkalikai-Falls-3-kaga.jpg",
+            "/media/tours/Seven-Sister-Falls-1.jpg",
+            "/media/tours/mawlynnong-1-kaga.jpg",
+            "/media/home/Kaziranga-National-Park-1-kaga.jpg",
+            "/media/home/Kaziranga-national-park-5-kaga.jpg"
+          ],
+          "duration": "6D/5N",
+          "price": "Starting From 23,950per person on twin sharing basis",
+          "lines": [
+            "Majuli,guwahati",
+            "Shillong (2N) Shnongpdeng (1N) Kaziranga (2N)",
+            "The tour to these beautiful states of northeast India is the best part. Meghalaya also known as the abode of clouds offers a tremendous number of tourist sights to visit. Stretching from the huge lavish green mountains to the big waterfalls falling majestically from a certain height, every single phenomena here is breathtaking. Also the historic state of Assam is not less. Here you can find great institutes to visit and unique parks and world renowned Natural Wild Life Park Of Kaziranga, Assam endowed with nature and many more.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Camping",
+            "Sightseeing",
+            "Activities"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Mesmerizing Assam and Meghalaya Tour",
+          "href": "/tours/mesmerizing-assam-and-meghalaya-tour/",
+          "images": [
+            "/media/home/dawki-river-6-kaga.jpg",
+            "/media/tours/Wards-Lake-3-kaga.jpg",
+            "/media/tours/Lady-Hydari-Park-1-kaga.jpg",
+            "/media/tours/seven-sister-falls-8-kaga.jpg",
+            "/media/tours/Mawkdok-Dympep-Valley-1-cvimg.jpg",
+            "/media/tours/Nohkalikai-Falls-3-kaga.jpg",
+            "/media/tours/Mawlynnong-Village-3-kaga.jpg",
+            "/media/home/krang-suri-falls-8-kaga.jpg"
+          ],
+          "duration": "7D/6N",
+          "price": "",
+          "lines": [
+            "Majuli,guwahati",
+            "Shillong (2N) Cherrapunji (1N) Guwahati (2N) +1 More",
+            "Wonderful package for wonderful people. This is the best opportunity to visit the two of the most popular states of Northeast together. Meghalaya being the abode of clouds literally keeps up to its name. Its mesmerizing scenic beauties are enough to prove why tourists love to visit this place. Assam on the other hand, is heritage wise considered to be one of the richest among all.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Camping",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Majestic Cherrapunji Dawki Mawlynnong Tour",
+          "href": "/tours/majestic-cherrapunji-dawki-mawlynnong-tour/",
+          "images": [
+            "/media/tours/Seven-sister-falls-1-kaga.jpg",
+            "/media/tours/Eco-Park-2-kaga.jpg",
+            "/media/home/Nohkalikai-Falls-1-.jpg",
+            "/media/home/wei-sawdong-falls-3-kaga.jpg",
+            "/media/home/Double-Decker-5-kaga.jpg",
+            "/media/tours/double-decker-living-root-bridge-1-kaga.jpg",
+            "/media/home/Dawki-River-5.jpg",
+            "/media/tours/Krang-Suri-Falls-1-kaga.jpg",
+            "/media/tours/Shnongpdeng-Camping-4-kaga.jpg",
+            "/media/tours/Umiam-Lake-9-kaga.jpg",
+            "/media/tours/Mawkdok_kaga_4-kaga.jpg"
+          ],
+          "duration": "7D/6N",
+          "price": "Starting From 25,320per person on twin sharing basis",
+          "lines": [
+            "Majuli,guwahati",
+            "Shillong(2N) Cherrapunji(2N) Shnongpdeng(1N) +1 More",
+            "This 7-day Meghalaya tour is ideal for individuals who enjoy visiting new areas and natural wonders. Shillong, Meghalaya's capital, has numerous beautiful and magnificent tourist attractions, including Ward's Lake, Lady Hydari Park, Shillong Golf Course, and the Don Bosco Museum, which reflect the local culture. You'll be seeing Cherrapunji, the world's wettest spot, with its beautiful waterfalls and tunnels. Trek to Nongriat to view the amazing Double Decker Root Bridge and the lush nature surrounding it. In Dawki, see the Indo-Bangladesh Border and the Umngot River, where you may swim. Enjoy boating on the crystal clear water, which allows you to view the riverbed. Visit Mawlynnong, Asia's cleanest hamlet, and see the incredible Balancing Rock and Living Root Bridge. Visit Jowai, which is known for its gorgeous waterfalls such as Krang Suri Falls, Tyrshi Falls, and the Nartiang Monoliths Garden. Enjoy a boat cruise on the Brahmaputra River in Guwahati.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Camping",
+            "Sightseeing",
+            "Activities"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Guwahati Kaziranga Shillong Cherrapunji Tour Package",
+          "href": "/tours/guwahati-kaziranga-shillong-cherrapunji-tour-package/",
+          "images": [
+            "/media/tours/umiam-lake-28-kaga.jpg",
+            "/media/home/dawki-river-4-kaga.jpg",
+            "/media/tours/Mawkdok-Dympep-Valley-1-cvimg.jpg",
+            "/media/tours/jeep-safari-kaziranga-1-kaga.jpg",
+            "/media/tours/Kaziranga-National-Park-kaga.jpg",
+            "/media/tours/kaziranga-natioanl-park-4-kaga.jpg",
+            "/media/home/Kaziranga-national-park-4-kaga.jpg",
+            "/media/tours/Elephant-Falls-1-kaga.jpg",
+            "/media/tours/Nohkalikai-Falls-3-kaga.jpg",
+            "/media/tours/mawlynnong-1-kaga.jpg"
+          ],
+          "duration": "7D/6N",
+          "price": "Starting From 25,330per person on twin sharing basis",
+          "lines": [
+            "Majuli,guwahati",
+            "Kaziranga (1N) Shillong(1N) Cherrapunji(2N) +1 More",
+            "The northeast region of India also referred to as the country's seven sisters are considered among the most gorgeous, endearing, and wondrous places across the globe. In addition to being the only floating national park in the world, Northeast India is also known for having the cleanest village in Asia and the wettest spot on the planet. This tour visit will take you around some of the most mesmerizing and fascinating places around Assam and Meghalaya as you visit the Kaziranga National Park and witness the beauty of Cherrapunji and Mawlynnong as you travel around Shillong.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing",
+            "Activities"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Guwahati Shillong Cherrapunji Tour Package",
+          "href": "/tours/guwahati-shillong-cherrapunji-tour-package/",
+          "images": [
+            "/media/tours/seven-sister-falls-8-kaga.jpg",
+            "/media/tours/umiam-lake-20-kaga.jpg",
+            "/media/home/Kaziranga-national-park-4-kaga.jpg",
+            "/media/home/Kaziranga-National-Park-1-kaga.jpg",
+            "/media/tours/Kaziranga-National-Park-2-kaga.jpg",
+            "/media/home/Nohkalikai-Falls-1-kaga.jpg"
+          ],
+          "duration": "7D/6N",
+          "price": "Starting From 25,420per person on twin sharing basis",
+          "lines": [
+            "Majuli,guwahati",
+            "Guwahati(2N) Kaziranga (2N) Cherrapunji(2N)",
+            "The northeast region of India also referred to as the seven sisters of the country is considered to be the most endearing, and wondrous place across the globe. In addition to being the only floating national park in the world, Northeast India is also known for having the cleanest hamlet in Asia and the wettest spot on the planet. This tour visit will take you around some of the most mesmerizing and fascinating places around Assam and Meghalaya as you visit the Kaziranga National Park and witness the beauty of Cherrapunjii as you travel around Shillong.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing",
+            "Activities"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "7 Days Kaziranga Meghalaya Wildlife Trip",
+          "href": "/tours/kaziranga-meghalaya-wildlife-trip/",
+          "images": [
+            "/media/home/assam-unsplash-1-kaga.jpg",
+            "/media/tours/Shillong-Peak-1-kaga.jpg",
+            "/media/home/Kaziranga-national-park-5-kaga.jpg",
+            "/media/tours/Umiam-Lake-12-kaga.jpg",
+            "/media/tours/Dainthlen-Falls-3-kaga.jpg",
+            "/media/home/Kaziranga-National-Park-1-kaga.jpg",
+            "/media/home/Seven-Sisters-Falls-3-kaga.jpg"
+          ],
+          "duration": "7D/6N",
+          "price": "Starting From 25,300per person on twin sharing basis",
+          "lines": [
+            "Majuli,guwahati",
+            "Shillong (3N) Kaziranga (2N) Guwahati (1N)",
+            "A honeymoon package designed specifically for couples looking to freshen up in the midst of nature while exploring India's farthest reaches. Northeast India, with its rolling hills and valleys, waterfalls, culture, traditions, and life celebrations, is an adventure hunt for explorers.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Mesmerising 7 Days Assam Meghalaya Tour",
+          "href": "/tours/mesmerising-7-days-assam-meghalaya-tour/",
+          "images": [
+            "/media/tours/meghalaya-mountains-3-kaga.jpg",
+            "/media/home/Kaziranga-National-Park-1-kaga.jpg",
+            "/media/home/scenic-mountains-meghalaya-1-kaga.jpg",
+            "/media/tours/Kaziranga-National-Park-3-kaga.jpg",
+            "/media/tours/Nohkalikai-Falls-3-kaga.jpg",
+            "/media/home/Seven-Sisters-Falls-5-kaga.jpg",
+            "/media/home/Dawki-River-5.jpg",
+            "/media/tours/Elephant-Falls-1-kaga.jpg",
+            "/media/tours/Lady-Hydari-Park-1-kaga.jpg",
+            "/media/tours/Wards-lake-1-kaga.jpg",
+            "/media/tours/eco-park.jpg",
+            "/media/tours/Shillong-Golf-Course-2-kaga.jpg"
+          ],
+          "duration": "7D/6N",
+          "price": "Starting From 25,380per person on twin sharing basis",
+          "lines": [
+            "Majuli,guwahati",
+            "Kaziranga(2N) Shillong(2N) Cherrapunji(1N) +1 More",
+            "Northeast is also known as the seven sisters of India. North is recognised for numerous things like it has the only floating national park in the world, the wettest place on earth, the cleanest village in Asia and popularly famous for its pleasant weather. In this tour you will visit the best of the places in Meghalaya like the beautiful view of Umiam Lake and witness the amazing Double Decker Root Bridge along with a visit to the cleanest village in Asia, Mawlynnong.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Camping",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Majestic 10 Days Meghalaya Tour",
+          "href": "/tours/majestic-10-days-meghalaya-tour/",
+          "images": [
+            "/media/tours/Krang-Suri-Falls-1-kaga.jpg",
+            "/media/home/wei-sawdong-falls-3-kaga.jpg",
+            "/media/tours/mawlynnong-1-kaga.jpg",
+            "/media/tours/Dawki-River-2.jpg",
+            "/media/home/Camping-at-Shnongpdeng-Dawki-1-kaga.jpg",
+            "/media/tours/Krang-Suri-Falls-3.jpg",
+            "/media/tours/Laitlum-Canyons-6-kaga.jpg",
+            "/media/home/Laitlum-Canyons-5-kaga.jpg",
+            "/media/tours/Mawryngkhang-Trek-4-kaga.jpg",
+            "/media/home/Seven-Sisters-Falls-4-kaga.jpg",
+            "/media/home/Double-Decker-5-kaga.jpg",
+            "/media/tours/Wards-lake-1-kaga.jpg",
+            "/media/tours/Lady-Hydari-Park-3-kaga.jpg",
+            "/media/tours/Shillong-Golf-Course-3-Kaga.jpg"
+          ],
+          "duration": "10D/9N",
+          "price": "Starting From 37,000per person on twin sharing basis",
+          "lines": [
+            "Majuli,guwahati",
+            "Shillong(5N) Dawki(1N) Cherrapunji(2N) +1 More",
+            "Enjoy your 10 days holiday with this majestic tour package where you will be visiting almost all the famous sites and tourist spots of Meghalaya and Shillong. Meghalaya will mesmerise you with its hills, valleys, lakes, caves, and waterfalls, which, when coupled with the lovely clouds, give it a very tranquil, attractive appearance. Visit Asia's cleanest village and take a boat ride along with the crystal clear Umngot River, where riverbeds can be seen from the water's surface. Visit the stunning Krang Suri Falls in Jowai and take in the breathtaking views of the Liatlum Canyon. The fascinating Mawryngkhang Bamboo hike will turn up your daring side. Visit Cherrapunji's spectacular waterfalls and hike to the Double Decker Root Bridge. Visit the area of the Seven Lakes, Mawphanlur, and the Nongkhnum River Island. See the famous bee farming output in the old Kongthong Village. Finally, this itinerary includes a boat excursion on the enormous Brahmaputra River as well as visits to the top locations in Shillong.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Camping",
+            "Sightseeing",
+            "Activities"
+          ],
+          "cta": "View Details"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Weather in Majuli"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "One of the finest time to plan a honeymoon trip to Majuli Island is the winter season because at this time a cool breeze from the himalayan sides reaches the state of Assam and reduces its required temperature, later on which makes it really favourable for anyone to plan their honeymoon trip at this greenish island. In Assam the hottest time period lies between the months of March and September. Within this period of time the maximum temperature reaches up to 43 degree celsius whereas minimum temperature recorded at this period time is 25 degree celsius. Therefore, it is recommended to avoid visiting it during the summer season. In Majuli the monsoon season hits at the starting of July and lasts till the end of September. Although during this time the required Majuli island looks at its utmost level, it is not advisable to visit it during the monsoon season. Because at this spell of time the maximum part of this mesmerising island gets submerged in the river water of Brahmaputra. The only time where couples can explore and perform various adventure activities at or around this pleasing island is the winter season because at this time the maximum weather temperature lies in between 17-19 degree celsius whereas minimum temperature lies in between 5-8 degree celsius."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How to Reach Majuli"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "By Air:",
+          "bold": true
+        },
+        {
+          "text": " For honeymoon couples who are planning to spend the best hours of their life in Majuli island then for them the nearest airport at which they can arrive is Jorhat airport. After reaching Guwahati international airport couples can take another flight to Jorhat airport. Couples can also avail a facility of direct flight from Kolkata to Jorhat. From Jorhat couples can book a cab to Neemati ghat and later on continue their journey with a ferry to this lush green Majuli island. "
+        },
+        {
+          "text": "By Train:",
+          "bold": true
+        },
+        {
+          "text": " Couples travelling by train for honeymoon trips to Majuli for them the nearest railway station will be Jorhat railway station but for that couples have to appear first at Guwahati railway station. After your arrival at the Jorhat railway station you can continue your journey with a booked cab to Neemati Ghat. From this river bank couples have to take a ferry service to reach their desired destination. "
+        },
+        {
+          "text": "By Road:",
+          "bold": true
+        },
+        {
+          "text": " Couples travelling by road to this beautiful green island have to arrive first at the central part of the Brahmaputra valley or Jorhat after reaching here they can avail a cab or bus service to Neemati ghat. From this pretty river bank couples are required to urged a ferry service to Majuli."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently Asked Questions on Majuli"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "1. Best time to visit Majuli for a honeymoon couples?",
+          "answer": [
+            {
+              "text": "Best time for honeymoon couples to plan their honey trip to Majuli is the winter season because at this time they can find a moderate temperature in Assam. At this time couples can also perform various adventure activities like ferry rides, Bamboo hut stay etc."
+            }
+          ]
+        },
+        {
+          "question": "2. Where can I find Majuli island?",
+          "answer": [
+            {
+              "text": "Majuli island is located in the state of Assam, it is also known as the biggest island of the world. This island is situated in between two parallel rivers, with a mass area of 352 sq km."
+            }
+          ]
+        },
+        {
+          "question": "3. What makes this Majuli Island special?",
+          "answer": [
+            {
+              "text": "Majuli island is a pollution free island with a lush green environment situated on the river called as brahmaputra. It is a shredded site competing with others to achieve a place in UNESCO’s world heritage sites, which makes it special for its visitors."
+            }
+          ]
+        },
+        {
+          "question": "4. What mementos can i buy from majuli?",
+          "answer": [
+            {
+              "text": "You can buy various small-small handicrafts made with bamboo as mementos during your honeymoon trip to majuli. You can buy traditional clothes made by the locals with their hands."
+            }
+          ]
+        },
+        {
+          "question": "5. Why is this beautiful island disappearing?",
+          "answer": [
+            {
+              "text": "Regular floods in the river Brahmaputra cause a great amount of soil erosion from this island because of which its maximum area gets submerged inside the river. Its submerging rate is so high that it will totally disappear within the next 15-20 years."
+            }
+          ]
+        },
+        {
+          "question": "6. Is visiting majuli for honeymoon couples worthy?",
+          "answer": [
+            {
+              "text": "Yes, visiting Majuli or planning a honeymoon trip to majuli is worthwhile because apart from sightseeing you can also do adventurous things out here like boating, bamboo hut stay, etc. You can also witness tribal culture, cultural dance, enormous numbers of migratory birds along with its pretty and green environments."
+            }
+          ]
+        },
+        {
+          "question": "7. What will be the meaning of Majuli?",
+          "answer": [
+            {
+              "text": "In Assamese the meaning of Majuli or Mojoli is a land between two rivers. This land gots its name ‘Majuli’ when a strong flood was separated in two equal parts by a channel."
+            }
+          ]
+        },
+        {
+          "question": "8. How can I communicate on Majuli and its region?",
+          "answer": [
+            {
+              "text": "The local languages of this region are Assamese, Mising, Deori and if you are not familiar with these languages then you can also communicate in English or Hindi, as the peoples of this region are quite familiar with English as well as Hindi."
+            }
+          ]
+        },
+        {
+          "question": "9. At present what is the total area of Majuli?",
+          "answer": [
+            {
+              "text": "At present its total area is 352 sq km, at the beginning of the 20th century its mass area was 1,255 sq km but slowly and gradually its total area decreases because of regular floods in the Brahmaputra river which causes a lot of soil erosion."
+            }
+          ]
+        },
+        {
+          "question": "10. Do honeymoon couples mention the shortest way to reach Majuli?",
+          "answer": [
+            {
+              "text": "The nearest airport to Majuli island is Jorhat Airport and the nearest railway station to Majuli is Jorhat railway station. After arriving at your Airport and railway station you can book a cab to Neemati Ghat, from where you can avail a ferry facility to your desired island (Majuli)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "capturedAt": "2026-11-29T19:21:10.525Z",
+  "pages": [
+    {
+      "url": "/about-us/",
+      "key": "about-us",
+      "template": "default"
+    },
+    {
+      "url": "/arunachal-pradesh-honeymoon-packages/",
+      "key": "arunachal-pradesh-honeymoon-packages",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/arunachal-pradesh-tour-packages/",
+      "key": "arunachal-pradesh-tour-packages",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/arunachal-pradesh-tourism/",
+      "key": "arunachal-pradesh-tourism",
+      "template": "multi-template"
+    },
+    {
+      "url": "/assam-honeymoon-packages/",
+      "key": "assam-honeymoon-packages",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/assam-tour-packages/",
+      "key": "assam-tour-packages",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/assam-tourism/",
+      "key": "assam-tourism",
+      "template": "multi-template"
+    },
+    {
+      "url": "/blog/",
+      "key": "blog",
+      "template": "default"
+    },
+    {
+      "url": "/blog/shillong-trip-a-complete-guide-before-you-go/",
+      "key": "blog__shillong-trip-a-complete-guide-before-you-go",
+      "template": "default"
+    },
+    {
+      "url": "/camping-in-cherrapunji/",
+      "key": "camping-in-cherrapunji",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/camping-in-meghalaya/",
+      "key": "camping-in-meghalaya",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/camping-in-shillong/",
+      "key": "camping-in-shillong",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/cherrapunji-honeymoon-packages/",
+      "key": "cherrapunji-honeymoon-packages",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/cherrapunji-tour-packages/",
+      "key": "cherrapunji-tour-packages",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/cherrapunji-tourism/",
+      "key": "cherrapunji-tourism",
+      "template": "multi-template"
+    },
+    {
+      "url": "/contact-us/",
+      "key": "contact-us",
+      "template": "default"
+    },
+    {
+      "url": "/dawki-honeymoon-packages/",
+      "key": "dawki-honeymoon-packages",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/dawki-tour-packages/",
+      "key": "dawki-tour-packages",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/dawki-tourism/",
+      "key": "dawki-tourism",
+      "template": "multi-template"
+    },
+    {
+      "url": "/guwahati-honeymoon-packages/",
+      "key": "guwahati-honeymoon-packages",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/guwahati-to-shillong-cabs/",
+      "key": "guwahati-to-shillong-cabs",
+      "template": "cab-template"
+    },
+    {
+      "url": "/guwahati-to-shillong/",
+      "key": "guwahati-to-shillong",
+      "template": "default"
+    },
+    {
+      "url": "/guwahati-tour-packages/",
+      "key": "guwahati-tour-packages",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/guwahati-tourism/",
+      "key": "guwahati-tourism",
+      "template": "multi-template"
+    },
+    {
+      "url": "/jowai-honeymoon-packages/",
+      "key": "jowai-honeymoon-packages",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/jowai-tour-packages/",
+      "key": "jowai-tour-packages",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/jowai-tourism/",
+      "key": "jowai-tourism",
+      "template": "multi-template"
+    },
+    {
+      "url": "/kaziranga-honeymoon-packages/",
+      "key": "kaziranga-honeymoon-packages",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/kaziranga-tour-packages/",
+      "key": "kaziranga-tour-packages",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/kaziranga-tourism/",
+      "key": "kaziranga-tourism",
+      "template": "multi-template"
+    },
+    {
+      "url": "/majuli-honeymoon-packages/",
+      "key": "majuli-honeymoon-packages",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/majuli-tour-packages/",
+      "key": "majuli-tour-packages",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/majuli-tourism/",
+      "key": "majuli-tourism",
+      "template": "multi-template"
+    },
+    {
+      "url": "/mawsynram-honeymoon-packages/",
+      "key": "mawsynram-honeymoon-packages",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/mawsynram-tour-packages/",
+      "key": "mawsynram-tour-packages",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/mawsynram-tourism/",
+      "key": "mawsynram-tourism",
+      "template": "multi-template"
+    },
+    {
+      "url": "/meghalaya-honeymoon-packages/",
+      "key": "meghalaya-honeymoon-packages",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/meghalaya-tour-packages/",
+      "key": "meghalaya-tour-packages",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/meghalaya-tourism/",
+      "key": "meghalaya-tourism",
+      "template": "multi-template"
+    },
+    {
+      "url": "/northeast-tourism/",
+      "key": "northeast-tourism",
+      "template": "multi-template"
+    },
+    {
+      "url": "/places-to-visit-in-arunachal-pradesh/",
+      "key": "places-to-visit-in-arunachal-pradesh",
+      "template": "default"
+    },
+    {
+      "url": "/places-to-visit-in-assam/",
+      "key": "places-to-visit-in-assam",
+      "template": "default"
+    },
+    {
+      "url": "/places-to-visit-in-cherrapunji/",
+      "key": "places-to-visit-in-cherrapunji",
+      "template": "default"
+    },
+    {
+      "url": "/places-to-visit-in-dawki/",
+      "key": "places-to-visit-in-dawki",
+      "template": "default"
+    },
+    {
+      "url": "/places-to-visit-in-guwahati/",
+      "key": "places-to-visit-in-guwahati",
+      "template": "default"
+    },
+    {
+      "url": "/places-to-visit-in-jowai/",
+      "key": "places-to-visit-in-jowai",
+      "template": "default"
+    },
+    {
+      "url": "/places-to-visit-in-kaziranga/",
+      "key": "places-to-visit-in-kaziranga",
+      "template": "default"
+    },
+    {
+      "url": "/places-to-visit-in-majuli/",
+      "key": "places-to-visit-in-majuli",
+      "template": "default"
+    },
+    {
+      "url": "/places-to-visit-in-mawsynram/",
+      "key": "places-to-visit-in-mawsynram",
+      "template": "default"
+    },
+    {
+      "url": "/places-to-visit-in-meghalaya/",
+      "key": "places-to-visit-in-meghalaya",
+      "template": "default"
+    },
+    {
+      "url": "/places-to-visit-in-northeast/",
+      "key": "places-to-visit-in-northeast",
+      "template": "multi-template"
+    },
+    {
+      "url": "/places-to-visit-in-shillong/",
+      "key": "places-to-visit-in-shillong",
+      "template": "default"
+    },
+    {
+      "url": "/places-to-visit-in-tawang/",
+      "key": "places-to-visit-in-tawang",
+      "template": "default"
+    },
+    {
+      "url": "/places/",
+      "key": "places",
+      "template": "places-archive"
+    },
+    {
+      "url": "/places/nongjrong/",
+      "key": "places__nongjrong",
+      "template": "place"
+    },
+    {
+      "url": "/privacy-policy/",
+      "key": "privacy-policy",
+      "template": "default"
+    },
+    {
+      "url": "/shillong-airport-taxi/",
+      "key": "shillong-airport-taxi",
+      "template": "cab-template"
+    },
+    {
+      "url": "/shillong-honeymoon-packages/",
+      "key": "shillong-honeymoon-packages",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/shillong-sightseeing-taxi/",
+      "key": "shillong-sightseeing-taxi",
+      "template": "cab-template"
+    },
+    {
+      "url": "/shillong-taxi/",
+      "key": "shillong-taxi",
+      "template": "cab-template"
+    },
+    {
+      "url": "/shillong-tour-packages/",
+      "key": "shillong-tour-packages",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/shillong-tourism/",
+      "key": "shillong-tourism",
+      "template": "multi-template"
+    },
+    {
+      "url": "/tawang-honeymoon-tour-packages/",
+      "key": "tawang-honeymoon-tour-packages",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/tawang-tour-packages/",
+      "key": "tawang-tour-packages",
+      "template": "tour-page-template"
+    },
+    {
+      "url": "/tawang-tourism/",
+      "key": "tawang-tourism",
+      "template": "multi-template"
+    },
+    {
+      "url": "/terms-and-conditions/",
+      "key": "terms-and-conditions",
+      "template": "default"
+    },
+    {
+      "url": "/things-to-do-in-arunachal-pradesh/",
+      "key": "things-to-do-in-arunachal-pradesh",
+      "template": "multi-template"
+    },
+    {
+      "url": "/things-to-do-in-assam/",
+      "key": "things-to-do-in-assam",
+      "template": "default"
+    },
+    {
+      "url": "/things-to-do-in-cherrapunji/",
+      "key": "things-to-do-in-cherrapunji",
+      "template": "default"
+    },
+    {
+      "url": "/things-to-do-in-dawki/",
+      "key": "things-to-do-in-dawki",
+      "template": "default"
+    },
+    {
+      "url": "/things-to-do-in-guwahati/",
+      "key": "things-to-do-in-guwahati",
+      "template": "default"
+    },
+    {
+      "url": "/things-to-do-in-jowai/",
+      "key": "things-to-do-in-jowai",
+      "template": "default"
+    },
+    {
+      "url": "/things-to-do-in-kaziranga/",
+      "key": "things-to-do-in-kaziranga",
+      "template": "multi-template"
+    },
+    {
+      "url": "/things-to-do-in-majuli/",
+      "key": "things-to-do-in-majuli",
+      "template": "multi-template"
+    },
+    {
+      "url": "/things-to-do-in-mawsynram/",
+      "key": "things-to-do-in-mawsynram",
+      "template": "multi-template"
+    },
+    {
+      "url": "/things-to-do-in-meghalaya/",
+      "key": "things-to-do-in-meghalaya",
+      "template": "default"
+    },
+    {
+      "url": "/things-to-do-in-northeast/",
+      "key": "things-to-do-in-northeast",
+      "template": "multi-template"
+    },
+    {
+      "url": "/things-to-do-in-shillong/",
+      "key": "things-to-do-in-shillong",
+      "template": "default"
+    },
+    {
+      "url": "/things-to-do-in-tawang/",
+      "key": "things-to-do-in-tawang",
+      "template": "multi-template"
+    }
+  ]
+}

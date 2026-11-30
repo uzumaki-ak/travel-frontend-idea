@@ -1,0 +1,430 @@
+{
+  "url": "/places/nongjrong/",
+  "key": "places__nongjrong",
+  "template": "place",
+  "seo": {
+    "title": "Nongjrong Village Travel Guide – 2026 - Know Before You Go",
+    "description": "This is an ultimate guide detailed on Nongjrong Village, Meghalaya. Get detail information about Nongjrong Village and its sunrise point.",
+    "canonical": "/places/nongjrong/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  },
+  "hero": {
+    "src": "/media/pages/Nongjrong-Shillong-1-cvimg.jpg",
+    "alt": "Nongjrong Shillong"
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Nongjrong Village Travel Guide – 2026"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Nongjrong is a village in the Indian state of Meghalaya, located in the Mawkynrew Tehsil of the East Khasi Hills region. Nongjrong is a lesser-known location of Meghalaya with few visitors. Nongjrong’s breathtaking surroundings will take your breath away. It is a sunrise location where the Nongjrong Valley is covered with clouds at sunrise. They have a total population of 1440 people. It is around 30 kilometres from the Mawkynrew sub-district headquarters and approximately 60 kilometres from the Shillong district headquarters. Nonjrong’s breathtaking beauty will definitely captivate you, enabling you to forget about your concerns for a moment and provides a revitalizing experience. You must hike all the way to the top of the hill for a best view of the stunning clouds."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "About Nongjrong: The Stunning Sunrise View"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "From the base of the hilltop a Nongjrong, you can see the clouds like a long stretch of a white sea flowing endlessly over the magnificent green hills and valleys. Nongjrong Valley looks more beautiful when the sun approaches the horizon. Tourists from all over the world come to see the stunning sunrise view of Nongjrong from its hilltop where the clouds are below the hilltop and this view makes Nongjrong one of the must visit places in Meghalaya."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How to see the stunning sunrise view of Nongjrong"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "You can see the sunrise view of Nongjrong when the clouds float below the hilltop. Wake up early in the morning around 3:00 am in the dark and hire a cab from Shillong to Nongjrong which is almost 49 kilometres. After reaching Nongjrong, hike to the hilltop of the Nongjrong and wait for the stunning sunrise view."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Weather in Nongjrong"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The weather in Nongjrong is pleasant where you will feel the cool breezy wind passing through you and making you refreshed. During summer the temperature varies from 16 degree to 26 degree with moderate rainfalls and during monsoon the temperature is between 14 degree to 23 degree with heavy to very heavy rainfalls. In winters it’s very cold and the temperature gets low to 6 degree to 14 degree."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Best time to visit Nongjrong"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Best time to visit Nongjrong is during November till February when the weather is pleasant and cold. During this time you will get the best view of the clouds at the valley."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Distance from Shillong"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The distance between Shillong and Nongjrong is about 46.8 km and takes about "
+        },
+        {
+          "text": "2 hr 8 min",
+          "bold": true
+        },
+        {
+          "text": " via EKH MDR. You can reach as per stated time assuming there is little or no traffic."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Distance from Guwahati"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The distance from Guwahati to Nongjrong is about 144 km which is almost a 4 hr 40 min drive via NH6."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Distance from Cherrapunji"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The distance from Cherrapunji to Nongjrong is 69 km which is almost a 2 hr 24 min ride via SH 5."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Explore Shillong Tour Packages"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "8 Days Meghalaya Holiday Tour",
+          "href": "/tours/8-days-meghalaya-holiday-tour/",
+          "images": [
+            "/media/home/Umiam-lake-1-kaga.jpg"
+          ],
+          "duration": "8D/7N",
+          "price": "29,250",
+          "lines": []
+        },
+        {
+          "title": "Mesmerising 7 Days Assam Meghalaya Tour",
+          "href": "/tours/mesmerising-7-days-assam-meghalaya-tour/",
+          "images": [
+            "/media/home/scenic-mountains-meghalaya-1-kaga.jpg"
+          ],
+          "duration": "7D/6N",
+          "price": "25,380",
+          "lines": []
+        },
+        {
+          "title": "Shillong Cherrapunji Honeymoon Tour",
+          "href": "/tours/shillong-cherrapunji-honeymoon-tour/",
+          "images": [
+            "/media/home/Wei-Sawdong-Falls-4-kaga.jpg"
+          ],
+          "duration": "5D/4N",
+          "price": "17,600",
+          "lines": []
+        },
+        {
+          "title": "Adventure Camping in Dawki",
+          "href": "/tours/camping-at-dawki-shnongpdeng/",
+          "images": [],
+          "duration": "2D/1N",
+          "price": "400",
+          "lines": []
+        },
+        {
+          "title": "Deluxe Camping in Cafe Cherrapunji",
+          "href": "/tours/camping-in-cafe-cherrapunji/",
+          "images": [
+            "/media/home/Cafe-Cherrapunji-1-kaga.jpg"
+          ],
+          "duration": "2D/1N",
+          "price": "2,000",
+          "lines": []
+        },
+        {
+          "title": "Camping at 100 Waterfalls, Cherrapunji",
+          "href": "/tours/camping-at-100-waterfalls-cherrapunji/",
+          "images": [
+            "/media/home/Camping-at-100-Waterfalls-Cherrapunji-6-kaga.jpg"
+          ],
+          "duration": "2D/1N",
+          "price": "2,250",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Where can we stay in Nongjrong or nearby?"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The top five locations you can stay are listed below:"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "text": "Hotel Name"
+          },
+          {
+            "text": "Location"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "text": "IP PWD"
+          },
+          {
+            "text": "This location is about 8.3 km distant in the East Khasi Hills area."
+          }
+        ],
+        [
+          {
+            "text": "MRK3 TYRCHI-INN"
+          },
+          {
+            "text": "This inn is around 10.9 km distant in the West Jaintia Hills area."
+          }
+        ],
+        [
+          {
+            "text": "Tyrchi INN"
+          },
+          {
+            "text": "This one is also in the West Jaintia Hills area, at a distance of 10.9 kilometres."
+          }
+        ],
+        [
+          {
+            "text": "CTC ORCHID INN"
+          },
+          {
+            "text": "This location is 11.2 kilometres away in the Thadlaskein area."
+          }
+        ],
+        [
+          {
+            "text": "Highwinds"
+          },
+          {
+            "text": "Highwinds is located in the West Jaintia Hills, approximately 11.3 kilometres away."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Where can we eat in Nongjrong?"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Here is a list of the top 5 restaurants in the area-"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "text": "Hotel Name"
+          },
+          {
+            "text": "Location"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "text": "Veg Hotel"
+          },
+          {
+            "text": "It is 9.4 kilometres away at Moodymmai, Meghalaya 793151."
+          }
+        ],
+        [
+          {
+            "text": "MRK3 TYRCHI-INN"
+          },
+          {
+            "text": "It is located in the West Jaintia Hills area; Meghalaya 793151, and it is 11.2 kilometres away."
+          }
+        ],
+        [
+          {
+            "text": "Five-Star Dhaba"
+          },
+          {
+            "text": "Meghalaya 793151, another popular restaurant in West Jaintia Hills, is around 12 kilometres distant."
+          }
+        ],
+        [
+          {
+            "text": "Choice Dhaba"
+          },
+          {
+            "text": "This location is 11.2 kilometres away in the Thadlaskein area. Details about the location: Meghalaya 793151."
+          }
+        ],
+        [
+          {
+            "text": "Hill Top Dhaba"
+          },
+          {
+            "text": "This dhaba is also roughly 12.1 kilometres distant in the West Jaintia Hills area; Meghalaya 793151.."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Things to Carry at Nongjrong"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Here is a list of what you should bring with you when visiting Nongjrong."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Face Cream, Hair Oil"
+          }
+        ],
+        [
+          {
+            "text": "Mobile Phone Charger"
+          }
+        ],
+        [
+          {
+            "text": "Water Bottle"
+          }
+        ],
+        [
+          {
+            "text": "Shoes that are comfortable (avoid heels)"
+          }
+        ],
+        [
+          {
+            "text": "Your prescribed medicines"
+          }
+        ],
+        [
+          {
+            "text": "Jacket in Winters (because it gets really cold there)"
+          }
+        ],
+        [
+          {
+            "text": "A poncho, raincoat or umbrella (as it rains a lot in this region)"
+          }
+        ],
+        [
+          {
+            "text": "Your specs or contact lenses (if you wear them)"
+          }
+        ],
+        [
+          {
+            "text": "Carry a durable backpack to store all of your necessary belongings"
+          }
+        ],
+        [
+          {
+            "text": "Any other important thing that you may require"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Nongjrong Tour Packages"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Nongjrong Shillong Tour Package",
+            "href": "/tours/nongjrong-shillong-tour-package/"
+          }
+        ],
+        [
+          {
+            "text": "Camping at Nongjrong",
+            "href": "/tours/camping-at-nongjrong/"
+          }
+        ],
+        [
+          {
+            "text": "Paragliding in Nongjrong",
+            "href": "/tours/paragliding-in-nongjrong/"
+          }
+        ]
+      ]
+    }
+  ]
+}

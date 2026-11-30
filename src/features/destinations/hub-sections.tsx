@@ -4,10 +4,10 @@
  */
 import Image from "next/image";
 import Link from "next/link";
-import type { Destination, DestinationListing } from "@/content/destinations/schema";
-import { experiencePath } from "@/content/experiences/slugs";
+import type { Destination } from "@/content/destinations/schema";
+import { attractionPath } from "@/content/destinations/slugs";
 import { resolveSitePath } from "@/content/routes";
-import { formatInr, plural } from "@/features/experiences/format";
+import { plural } from "@/features/experiences/format";
 import { NearbyPanels } from "./nearby-panels";
 import { ReviewList } from "./review-list";
 import { RatingStars } from "@/features/experiences/rating-stars";
@@ -16,8 +16,8 @@ import { ArrowRightIcon, ArrowUpRightIcon, CarIcon, HeadsetIcon, ShieldCheckIcon
 /** Section title, with an optional action on the right. */
 export function SectionHead({ id, title, action }: { id: string; title: string; action?: React.ReactNode }) {
   return (
-    <div className="wrap flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
-      <h2 id={id} className="font-display text-title font-bold tracking-[-0.03em]">
+    <div className="wrap flex items-end justify-between gap-4 md:gap-8">
+      <h2 id={id} className="min-w-0 flex-1 font-display text-title font-bold tracking-[-0.03em]">
         {title}
       </h2>
       {action}
@@ -29,8 +29,8 @@ export function SectionHead({ id, title, action }: { id: string; title: string; 
 
 /* ---------------------------------------------------------------- Attractions */
 
-/** Numbered photo tiles. Phones: a sideways swipe row. Not links (no attraction pages yet). */
-export function Attractions({ name, attractions, action }: { name: string; attractions: Destination["attractions"]; action?: React.ReactNode }) {
+/** Photo tiles; each opens the attraction's page. Phones: a sideways swipe row. */
+export function Attractions({ name, slug, attractions, action }: { name: string; slug: string; attractions: Destination["attractions"]; action?: React.ReactNode }) {
   if (!attractions.length) return null;
   return (
     <section id="attractions" aria-labelledby="attractions-title" className="scroll-mt-28 md:scroll-mt-36 flex flex-col gap-10 py-20 md:py-28">
@@ -38,12 +38,14 @@ export function Attractions({ name, attractions, action }: { name: string; attra
       <div className="sm:wrap">
       <ol className="scrollbar-none relative flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-(--gutter-x) px-(--gutter-x) pb-1 sm:grid sm:grid-cols-2 sm:gap-x-6 sm:gap-y-10 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-4">
         {attractions.map((a) => (
-          <li key={a.name} className="flex w-[60%] shrink-0 snap-start flex-col gap-4 sm:w-auto">
+          <li key={a.name} className="group relative flex w-[60%] shrink-0 snap-start flex-col gap-4 sm:w-auto">
             <div className="relative aspect-square overflow-hidden rounded-xl bg-cloud">
-              <Image src={a.image.src} alt={a.image.alt} fill sizes="(min-width: 1024px) 24vw, (min-width: 640px) 45vw, 60vw" className="object-cover" />
+              <Image src={a.image.src} alt={a.image.alt} fill sizes="(min-width: 1024px) 24vw, (min-width: 640px) 45vw, 60vw" className="object-cover transition-[scale] duration-700 ease-out-expo group-hover:scale-[1.04]" />
             </div>
             <div className="flex flex-col gap-1.5">
-              <span className="font-display text-[1.05rem] leading-snug font-semibold tracking-[-0.01em]">{a.name}</span>
+              <Link href={attractionPath(slug, a.slug)} className="font-display text-[1.05rem] leading-snug font-semibold tracking-[-0.01em] after:absolute after:inset-0 focus-visible:outline-none group-has-focus-visible:underline">
+                {a.name}
+              </Link>
               <span className="text-[0.85rem] font-medium text-mandarin">{a.place}</span>
               <span className="text-[0.92rem] leading-relaxed text-moss">{a.text}</span>
             </div>
@@ -84,38 +86,31 @@ export function HubReviews({ name, rating, reviewCount, reviews }: { name: strin
 
 /* ---------------------------------------------------------------- Itineraries */
 
-/** A multi-day tour drawn as its route: stops on a line, one per place. */
-export function RouteCard({ listing }: { listing: DestinationListing }) {
-  const stops = listing.route;
+type Itinerary = Destination["itineraries"][number];
+
+/** A trip plan: photo, "Meghalaya in 3 days", then what to see each day. Not a package, so no price. */
+export function ItineraryCard({ itinerary }: { itinerary: Itinerary }) {
   return (
-    <article className="group relative flex h-full flex-col overflow-hidden rounded-xl bg-cloud">
+    <article className="flex h-full flex-col overflow-hidden rounded-xl bg-cloud">
       <div className="relative aspect-[16/10] overflow-hidden">
-        <Image src={listing.images[0]!.src} alt={listing.images[0]!.alt} fill sizes="(min-width: 640px) 320px, 72vw" className="object-cover transition-transform duration-[1.2s] ease-out-expo group-hover:scale-[1.05]" />
+        <Image src={itinerary.image.src} alt={itinerary.image.alt} fill sizes="(min-width: 640px) 640px, 90vw" className="object-cover" />
       </div>
-      <div className="flex flex-1 flex-col gap-3 p-5">
-        <h3 className="font-display text-[1.05rem] leading-snug font-semibold tracking-[-0.01em]">
-          <Link href={experiencePath(listing.experience)} className="after:absolute after:inset-0 focus-visible:outline-none group-has-focus-visible:underline">
-            {listing.title}
-          </Link>
-        </h3>
-        {/* The route on one line: start and end filled, stops in between hollow. */}
-        <ol aria-label="Route" className="flex items-center">
-          {stops.map((stop, i) => (
-            <li key={stop} className={`flex min-w-0 items-center ${i < stops.length - 1 ? "flex-1" : ""}`}>
-              <span title={stop} aria-hidden="true" className={`size-2.5 shrink-0 rounded-full border-2 ${i === 0 || i === stops.length - 1 ? "border-river bg-river" : "border-river bg-cloud"}`} />
-              <span className="sr-only">{stop}</span>
-              {i < stops.length - 1 ? <span aria-hidden="true" className="mx-1 h-px flex-1 bg-river/40" /> : null}
+      <div className="flex flex-1 flex-col gap-4 p-5">
+        <div className="flex flex-col gap-1.5">
+          <h3 className="font-display text-[1.15rem] leading-snug font-semibold tracking-[-0.01em]">{itinerary.title}</h3>
+          <p className="text-[0.88rem] leading-relaxed text-moss">{itinerary.summary}</p>
+        </div>
+        <ol className="flex flex-col gap-3 border-t border-ink/10 pt-4">
+          {itinerary.plan.map((day, i) => (
+            <li key={i} className="flex gap-3">
+              <span className="grid size-8 shrink-0 place-items-center rounded-full bg-river font-mono text-[0.72rem] font-semibold text-jade">D{i + 1}</span>
+              <span className="flex min-w-0 flex-col">
+                <span className="text-[0.92rem] font-semibold">{day.title}</span>
+                <span className="text-[0.82rem] text-moss">{day.places.join(" · ")}</span>
+              </span>
             </li>
           ))}
         </ol>
-        <p className="line-clamp-1 text-[0.85rem] text-moss">{stops.join(" › ")}</p>
-        <div className="mt-auto flex items-end justify-between gap-3 border-t border-ink/10 pt-4">
-          <span className="text-[0.85rem] text-moss">{listing.durationLabel}</span>
-          <span className="flex flex-col items-end">
-            <span className="font-mono font-semibold tabular-nums">{formatInr(listing.price.from)}</span>
-            <span className="text-[0.7rem] text-moss">{listing.price.unit}</span>
-          </span>
-        </div>
       </div>
     </article>
   );

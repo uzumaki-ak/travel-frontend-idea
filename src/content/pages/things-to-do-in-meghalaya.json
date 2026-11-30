@@ -1,0 +1,1925 @@
+{
+  "url": "/things-to-do-in-meghalaya/",
+  "key": "things-to-do-in-meghalaya",
+  "template": "default",
+  "seo": {
+    "title": "Things to do in Meghalaya 2026 | Kajaawa",
+    "description": "Discover top things to do in Meghalaya from root bridges, waterfalls, caves to Shillong's scenic hills. Plan your perfect trip today!",
+    "canonical": "/things-to-do-in-meghalaya/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  },
+  "hero": {
+    "src": "/media/home/meghalaya_mountains-1-kaga.jpg",
+    "alt": ""
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Things to Do in Meghalaya"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The Indian State of Meghalaya located in the northeastern region that borders Bangladesh to the south and southwest is an adorable state for everyone to visit atleast once in the lifetime. Shillong serves as the state’s capital and is located in the east-central Meghalaya. The whole state is covered in beautiful woods and there are a number of pines, sal and bamboo trees found here. Some other species which can be witnessed here include magnolia, oak, birch, and beech. The state is an abode to a wide variety of animals, including elephants, tigers, leopards, deer, wild pigs, gaurs (wild bison), mithan (or gayals, the domesticated variant of the gaur), wolves, anteaters, monkeys, and apes, as well as squirrels, snakes, hares, and sambar deer. Peacocks, partridges, pigeons, hornbills, jungle fowls, mynas, and parrots are some of the birds found in Meghalaya."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The majority of people that live in Meghalaya are Tibeto-Burman (Garos) or Mon-Khmer (Khasis) natives, and these people speak languages and dialects that are related to them. The only speakers of the Mon-Khmer language in India are the Khasis. Other languages spoken in the state include Pnar-Synteng, Nepali, and Haijong, as well as the plains languages of Bengali, Assamese, and Hindi. Khasi and Garo are the state’s official languages, along with Jaintia and English. There are three main religions that are practised here and they are Christianity, Hinduism, and Hinduism in its animistic manifestations. A tiny proportion of people also identify as Muslims, while even smaller groups do so as Buddhists and Sikhs. There aren’t many towns in the state, and most of the population lives in rural areas. Shillong is the major town; the other urban areas are Tura, Mawlai, Nongthymmai, and Jowai, listed in decreasing order of population."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Popular Meghalaya Packages"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Meghalaya Tour Package with Dawki",
+          "href": "/tours/meghalaya-tour-package-with-dawki/",
+          "images": [
+            "/media/tours/Dawki-River-2.jpg"
+          ],
+          "duration": "3 Days/2 Nights",
+          "price": "₹10,000",
+          "lines": []
+        },
+        {
+          "title": "9 Days Meghalaya Assam Arunachal Tour Package",
+          "href": "/tours/9-days-meghalaya-assam-arunachal-tour-package/",
+          "images": [
+            "/media/pages/Gorichen-Peak-1-kaga.jpg"
+          ],
+          "duration": "9 Days/8 Nights",
+          "price": "₹29,100",
+          "lines": []
+        },
+        {
+          "title": "Splendid Meghalaya Day Trip from Guwahati",
+          "href": "/tours/splendid-meghalaya-day-trip-from-guwahati/",
+          "images": [
+            "/media/tours/Guwahati-to-Shillong-Road-kaga-scaled.jpg"
+          ],
+          "duration": "1 Day",
+          "price": "₹1,000",
+          "lines": []
+        },
+        {
+          "title": "Enchanting Meghalaya Tour",
+          "href": "/tours/enchanting-meghalaya-tour/",
+          "images": [
+            "/media/home/Umiam-Lake-7-kaga.jpg"
+          ],
+          "duration": "10 Days/9 Nights",
+          "price": "₹37,100",
+          "lines": []
+        },
+        {
+          "title": "10 Days Mesmerizing Assam Tour",
+          "href": "/tours/10-days-mesmerizing-assam-tour/",
+          "images": [
+            "/media/home/Kaziranga-national-park-4-kaga.jpg"
+          ],
+          "duration": "10 Days/9 Nights",
+          "price": "₹7,499",
+          "lines": []
+        },
+        {
+          "title": "Majestic 10 Days Meghalaya Tour",
+          "href": "/tours/majestic-10-days-meghalaya-tour/",
+          "images": [
+            "/media/home/wei-sawdong-falls-2-kaga.jpg"
+          ],
+          "duration": "10 Days/9 Nights",
+          "price": "₹37,000",
+          "lines": []
+        },
+        {
+          "title": "Amazing Meghalaya Tour",
+          "href": "/tours/amazing-meghalaya-tour/",
+          "images": [
+            "/media/home/dawki-river-5-kaga.jpg"
+          ],
+          "duration": "9 Days/8 Nights",
+          "price": "₹33,100",
+          "lines": []
+        },
+        {
+          "title": "9 Days Meghalaya Assam Arunachal Tour Package",
+          "href": "/tours/9-days-meghalaya-assam-arunachal-tour-package/",
+          "images": [
+            "/media/home/Seven-Sisters-Falls-3-kaga.jpg"
+          ],
+          "duration": "9 Days/8 Nights",
+          "price": "₹29,100",
+          "lines": []
+        },
+        {
+          "title": "8 Days Tour of Meghalaya and Arunachal Pradesh",
+          "href": "/tours/8-days-tour-of-meghalaya-and-arunachal-pradesh/",
+          "images": [
+            "/media/home/Seven-Sisters-Falls-4-kaga.jpg"
+          ],
+          "duration": "8 Days/7 Nights",
+          "price": "₹25,700",
+          "lines": []
+        },
+        {
+          "title": "8 Days Meghalaya Holiday Tour",
+          "href": "/tours/8-days-meghalaya-holiday-tour/",
+          "images": [
+            "/media/home/Umiam-lake-1-kaga.jpg"
+          ],
+          "duration": "8 Days/7 Nights",
+          "price": "₹29,250",
+          "lines": []
+        },
+        {
+          "title": "Guwahati Shillong Cherrapunji Tour Package",
+          "href": "/tours/guwahati-shillong-cherrapunji-tour-package/",
+          "images": [
+            "/media/home/umiam-lake-26-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,420",
+          "lines": []
+        },
+        {
+          "title": "Awesome Shillong Tour",
+          "href": "/tours/awesome-shillong-tour/",
+          "images": [
+            "/media/home/Shnongpdeng-1-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,300",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Things to Do in Meghalaya"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Visit Nohkalikai Falls"
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/Nohkalikai-Falls-3-kaga.jpg",
+      "alt": "Nohkalikai Falls"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "This is a fascinating fall of Meghalaya, located 5 km from Cherrapunji, allows you to make your vacation a one to remember. One of the best things to do in Meghalaya is to visit Nohkalikai Falls to take in the surrounding splendour. With its height of 1115 feet, this attraction offers a picturesque scenery of the surrounding that you just cannot miss. Here, you can have a picnic with your loved ones. With its tree root bridges and abundance of flora, this lovely waterfall is twice as much fun. It is one of India’s tallest waterfalls and gets a lot of rain. And one of Meghalaya’s top locations to visit."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Trek To Bewildering Living Root Bridge"
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/double-decker-living-root-bridge-1-kaga.jpg",
+      "alt": "Double Decker Living Root Bridge"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "These root bridges in Meghalaya are one of the world’s most breathtaking, beautiful and enigmatic wonders. Your breath will be taken away by taking a trip to this impressive Double Decker Living Root Bridge, also referred to as the Living Root Bridge in Cherrapunji. One of the many activities in Cherrapunji is trekking. You will be in awe of this natural marvel, which is one of the most popular exotic natural destinations among tourists. Trekking through the tangled, verdant jungles on the route to the amazing location is as thrilling."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Living Root Bridges Tours and Activities"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Adventurous Living Root Bridge Trekking Tour",
+          "href": "/tours/adventurous-living-root-bridge-trekking-tour/",
+          "images": [
+            "/media/tours/Double-Decker-4-kaga.jpg"
+          ],
+          "duration": "3 Days/2 Nights",
+          "price": "₹9,800",
+          "lines": []
+        },
+        {
+          "title": "Double Decker Root Bridge Trek with David Scott Trail",
+          "href": "/tours/double-decker-root-bridge-trek-with-david-scott-trail/",
+          "images": [
+            "/media/tours/david-scott-trail-1-kaga.jpg"
+          ],
+          "duration": "4 Days/3 Nights",
+          "price": "₹13,900",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Witness the charm of Umiam Lake"
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/Umiam-Lake-6-kaga.jpeg",
+      "alt": "Umiam Lake"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "This lake is yet another stunning location in Meghalaya that has evolved into the state’s playground. There are magnificent houseboats in the lake, peaceful surroundings, joyful bird sounds, a cool breeze, and all of these things. Without a doubt, this is among the nicest picnic spots in Meghalaya. You can enjoy your holiday by enjoying such scenic beauty at this place. From boating to camping, this scenic beauty around makes your tour worth remebering. In this place you can enjoy thrilling-packed activities like zip-lining, joomering, rock climbing, rappelling, and many more. You can witness the trees that lived the history and lush green spectacular beauty."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Featured Meghalaya Tours"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Guwahati Shillong Cherrapunji Tour Package",
+          "href": "/tours/guwahati-shillong-cherrapunji-tour-package/",
+          "images": [
+            "/media/home/umiam-lake-26-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,420",
+          "lines": []
+        },
+        {
+          "title": "8 Days Tour of Meghalaya and Arunachal Pradesh",
+          "href": "/tours/8-days-tour-of-meghalaya-and-arunachal-pradesh/",
+          "images": [
+            "/media/home/Seven-Sisters-Falls-4-kaga.jpg"
+          ],
+          "duration": "8 Days/7 Nights",
+          "price": "₹25,700",
+          "lines": []
+        },
+        {
+          "title": "9 Days Meghalaya Assam Arunachal Tour Package",
+          "href": "/tours/9-days-meghalaya-assam-arunachal-tour-package/",
+          "images": [
+            "/media/home/Seven-Sisters-Falls-3-kaga.jpg"
+          ],
+          "duration": "9 Days/8 Nights",
+          "price": "₹29,100",
+          "lines": []
+        },
+        {
+          "title": "5 Days Meghalaya Offbeat Tour",
+          "href": "/tours/meghalaya-offbeat-tour/",
+          "images": [
+            "/media/home/mawphlang-sacred-forest-kaga-1.jpg"
+          ],
+          "duration": "5 Days/4 Nights",
+          "price": "₹17,520",
+          "lines": []
+        },
+        {
+          "title": "Majestic 10 Days Meghalaya Tour",
+          "href": "/tours/majestic-10-days-meghalaya-tour/",
+          "images": [
+            "/media/home/wei-sawdong-falls-2-kaga.jpg"
+          ],
+          "duration": "10 Days/9 Nights",
+          "price": "₹37,000",
+          "lines": []
+        },
+        {
+          "title": "6 Days Meghalaya Tour with Cherrapunji",
+          "href": "/tours/meghalaya-tour-with-cherrapunji/",
+          "images": [
+            "/media/tours/Shillong-Golf-Course-1-kaga.jpg"
+          ],
+          "duration": "6 Days/5 Nights",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Awesome Shillong Tour",
+          "href": "/tours/awesome-shillong-tour/",
+          "images": [
+            "/media/home/Shnongpdeng-1-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,300",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Explore Mawphlang Sacred Forest"
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/Mawphlang-Sacred-Forest-2-kaga.jpg",
+      "alt": "Mawphlang Sacred Forest"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Mawphlang Sacred Forest, a tropical rainforest tucked away in Meghalaya’s Nongrum district, is home to a diverse array of plants and animals. These t all trees, which are believed to be a 1000 years old, covers this area. This forest’s attractive vegetation portrays the magnificence of Meghalaya’s natural beauty. The woodland is revered by the locals since it also has mythological significance to them. Unquestionably, the forest is one of the most popular tourist destinations in Meghalaya and provides a breathtaking sight for nature enthusiast."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Mawphlang Tours and Activities"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Meghalaya Tour with Mawphlang",
+          "href": "/tours/meghalaya-tour-with-mawphlang/",
+          "images": [
+            "/media/tours/Nartiang-Monoliths-1-kaga.jpg"
+          ],
+          "duration": "3 Days/2 Nights",
+          "price": "₹9,900",
+          "lines": []
+        },
+        {
+          "title": "Amazing Meghalaya Tour",
+          "href": "/tours/amazing-meghalaya-tour/",
+          "images": [
+            "/media/home/dawki-river-5-kaga.jpg"
+          ],
+          "duration": "9 Days/8 Nights",
+          "price": "₹33,100",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "5. Visit Mawsynram"
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/Mawsynram-3-kaga.jpg",
+      "alt": "Mawsynram"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Mawsynram is the rainiest region among all the tourist destinations in Meghalaya. This community, which is surrounded by hills covered in beautiful greenery, receives enormous amounts of rainfall every year. The community is surrounded by gorgeous scenery, low-flying clouds, foggy conditions, and cool waterfalls. Mawsynram is one of the most remarkable tourist destinations in Meghalaya due to its average annual rainfall of about 11,872 millimetres."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Mawsynram Tours and Activities"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Lakefront Nature Camping in Mawsynram, Meghalaya",
+          "href": "/tours/lakefront-nature-camping-in-mawsynram-meghalaya/",
+          "images": [
+            "/media/tours/Lakefront-Nature-Camping-in-Mawsynram-1-kaga.jpg"
+          ],
+          "duration": "2 Days/1 Night",
+          "price": "₹500",
+          "lines": []
+        },
+        {
+          "title": "Amazing Shillong Tour with Mawphlang Village",
+          "href": "/tours/amazing-shillong-mawphlang-village-tour/",
+          "images": [
+            "/media/home/scenic-mountains-meghalaya-1-kaga.jpg"
+          ],
+          "duration": "6 Days/5 Nights",
+          "price": "₹21,450",
+          "lines": []
+        },
+        {
+          "title": "8 Days Meghalaya Holiday Tour",
+          "href": "/tours/8-days-meghalaya-holiday-tour/",
+          "images": [
+            "/media/home/Umiam-lake-1-kaga.jpg"
+          ],
+          "duration": "8 Days/7 Nights",
+          "price": "₹29,250",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "6. Discover the Rainy Paradise of Cherrapunji"
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/Dainthlen-Falls-3-kaga.jpg",
+      "alt": "Dainthlen Falls"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "As the most annual rainfall is predicted, Cherrapunji is one of the wettest places on earth. The Dain-Thlen, Kynrem, and Nohkalikai waterfalls, which are referred to be the well-known waterfalls of Cherrapunji, draw visitors from all over the world. The town is home to some of Meghalaya’s best waterfalls."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cherrapunji Tours and Activities"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Magical Shillong and Cherrapunji Tour",
+          "href": "/tours/magical-shillong-and-cherrapunji-tour/",
+          "images": [
+            "/media/home/Nohkalikai-Falls-1-kaga.jpg"
+          ],
+          "duration": "4 Days/3 Nights",
+          "price": "₹13,600",
+          "lines": []
+        },
+        {
+          "title": "6 Days Meghalaya Tour with Cherrapunji",
+          "href": "/tours/meghalaya-tour-with-cherrapunji/",
+          "images": [
+            "/media/tours/Shillong-Golf-Course-1-kaga.jpg"
+          ],
+          "duration": "6 Days/5 Nights",
+          "price": "",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "7. Take Jowai Tour"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Jowai, another beautiful and known tourist destination in Meghalaya, is situated in the Garo Hills. The region is renowned for its unique blend of heritage and culture. Discover the local way of life and culture of town residents. Its lakes are what make this town one of Meghalaya’s most breathtaking tourist destinations. Spend some time at Thadlaskein Lake admiring the peaceful surroundings."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "8. Delve into Agriculture"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The state’s primary economic sector is agriculture. About 80% of the people in Meghalaya depend wholly on agriculture for their livelihood, making it a largely agricultural dependent state. Rice, millet, corn (maize), potatoes, pepper, chilies, cotton, ginger, jute, betel nuts, fruits (such as oranges and mangoes), and vegetables are the principal crops farmed in Meghalaya. The soil has been degraded by jhum (shifting agriculture), a prevalent practise of communal land ownership. Visitors can also participate in agriculture, learn about the methods used to plant the crops, and become familiar with the many crops that are grown here."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Popular Meghalaya Honeymoon Tour Packages"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Enchanting Meghalaya Tour",
+          "href": "/tours/enchanting-meghalaya-tour/",
+          "images": [
+            "/media/home/Umiam-Lake-7-kaga.jpg"
+          ],
+          "duration": "10 Days/9 Nights",
+          "price": "₹37,100",
+          "lines": []
+        },
+        {
+          "title": "8 Days Meghalaya Holiday Tour",
+          "href": "/tours/8-days-meghalaya-holiday-tour/",
+          "images": [
+            "/media/home/Umiam-lake-1-kaga.jpg"
+          ],
+          "duration": "8 Days/7 Nights",
+          "price": "₹29,250",
+          "lines": []
+        },
+        {
+          "title": "Mesmerizing Assam and Meghalaya Tour",
+          "href": "/tours/mesmerizing-assam-and-meghalaya-tour/",
+          "images": [
+            "/media/home/dawki-river-6-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Mesmerising 7 Days Assam Meghalaya Tour",
+          "href": "/tours/mesmerising-7-days-assam-meghalaya-tour/",
+          "images": [
+            "/media/home/scenic-mountains-meghalaya-1-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,380",
+          "lines": []
+        },
+        {
+          "title": "Romantic Meghalaya Tour",
+          "href": "/tours/romantic-meghalaya-tour/",
+          "images": [
+            "/media/home/Umngot-River-1-kaga.jpg"
+          ],
+          "duration": "6 Days/5 Nights",
+          "price": "₹19,650",
+          "lines": []
+        },
+        {
+          "title": "Splendid Shillong Cherrapunji Tour",
+          "href": "/tours/splendid-shillong-cherrapunji-tour/",
+          "images": [
+            "/media/home/dawki-river-4-kaga.jpg"
+          ],
+          "duration": "6 Days/5 Nights",
+          "price": "₹21,800",
+          "lines": []
+        },
+        {
+          "title": "Romantic Shillong Cherrapunji Tour",
+          "href": "/tours/romantic-shillong-cherrapunji-tour/",
+          "images": [
+            "/media/home/wei-sawdong-falls-3-kaga.jpg"
+          ],
+          "duration": "6 Days/5 Nights",
+          "price": "₹21,430",
+          "lines": []
+        },
+        {
+          "title": "Shillong Cherrapunji Honeymoon Tour",
+          "href": "/tours/shillong-cherrapunji-honeymoon-tour/",
+          "images": [
+            "/media/home/Wei-Sawdong-Falls-4-kaga.jpg"
+          ],
+          "duration": "5 Days/4 Nights",
+          "price": "₹17,600",
+          "lines": []
+        },
+        {
+          "title": "Meghalaya Adventure Honeymoon Tour",
+          "href": "/tours/meghalaya-adventure-honeymoon-tour/",
+          "images": [
+            "/media/home/Double-Decker-5-kaga.jpg"
+          ],
+          "duration": "5 Days/4 Nights",
+          "price": "₹17,500",
+          "lines": []
+        },
+        {
+          "title": "5 Days Meghalaya Offbeat Tour",
+          "href": "/tours/meghalaya-offbeat-tour/",
+          "images": [
+            "/media/home/mawphlang-sacred-forest-kaga-1.jpg"
+          ],
+          "duration": "5 Days/4 Nights",
+          "price": "₹17,520",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "9. Venture into the Mawsmai Cave"
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/Mawsmai-Cave-2-kaga.jpg",
+      "alt": "Mawsmai Cave"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Meghalaya’s Mawsmai Cave is one of the top tourist destinations close to Shillong and is highly liked, visited and enjpyed by the visitors. These amazing caves provide for an exciting journey in Meghalaya. The caves are dark, deep and quite tight. The caves are extremely tough to navigate because there is only one entry point and one exit point amid a hostile landscape. Tourists frequently find this titillating encounter a little frightening, yet they nonetheless participate because of the intense sensation it provides. Tourists go to this adventure because of the impressive, exquisite stalagmite and stalactite formations in the cave, the shocking sensation, and the adrenaline rush it provides. One of the greatest December activities in Meghalaya is this."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "10. Witness the Elephant Falls"
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/Elephant-Falls-1-kaga.jpg",
+      "alt": "Elephant Falls"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "This mesmerising and stunning waterfall, which is close to Shillong Peak, lets you admire the beauty of nature. This is a lovely place to spend some time and photograph the breathtaking scenery. This waterfall has entrancing natural beauty and appears to be the size of a large elephant. You can take a cool break in the lush forest there, where you’ll be treated to a beautiful scene that you’ll treasure forever. You may enjoy a quick hike to the top of this three-step waterfall. One of the best things to do in Meghalaya is to enjoy short treks and photography. Every step you take on your journey gives you something special. The first fall is wide and hidden by forests, while the second fall provides you with some picturesque surroundings. However, the third one is the tallest and most well-known one, allowing you to see all the splendour with your own eyes. The local Khasi people referred to the magnificent Elephant Falls as “Ka Kshaid Lai Patang Khohsiew,” which means “The Three Step Waterfalls,” since they are composed of three magnificent falls that proceed one after the other. The first of the three waterfalls are wide and concealed by tall trees. Due to the decreasing water levels, the succeeding fall diminishes to thin strands of water and is essentially negligible in the winter. The third waterfall is the tallest and most easily seen with the unaided eye. In the background, clean water can be seen gushing like a sheet of milk and slamming against rocks. One of the most popular sites to visit close to Shillong is this waterfall because of its spectacular surroundings and picturesque vistas."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Elephant Falls Tours and Activities"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Awesome Shillong Tour",
+          "href": "/tours/awesome-shillong-tour/",
+          "images": [
+            "/media/home/Shnongpdeng-1-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,300",
+          "lines": []
+        },
+        {
+          "title": "Best of Shillong Tour",
+          "href": "/tours/best-of-shillong-tour/",
+          "images": [
+            "/media/tours/Rainbow-Falls-2-kaga.jpg"
+          ],
+          "duration": "5 Days/4 Nights",
+          "price": "₹17,550",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "11. Journey through Balpakram National Park"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Rethink what it means to have fun and enjoy yourself in Balpakram National Park’s wilderness. For lovers of wildlife, this park in Meghalaya is among the best places to visit. Witnessing the amazing biodiversity will heighten the excitement of the trip and make the experience of your trip even better. This park offers you a fantastic opportunity to see the best animals and is spread out over a sizable 352 sq km area. Numerous animal species, including the Tiger, Deer, Leopard, Wild Cow, Marbled Cat, Red Panda, Wild Buffalo, Elephant, and many others, can be seen."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Meghalaya Adventure Tour Packages"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Amazing Meghalaya Tour",
+          "href": "/tours/amazing-meghalaya-tour/",
+          "images": [
+            "/media/home/dawki-river-5-kaga.jpg"
+          ],
+          "duration": "9 Days/8 Nights",
+          "price": "₹33,100",
+          "lines": []
+        },
+        {
+          "title": "Adventurous Meghalaya Tour",
+          "href": "/tours/adventurous-meghalaya-tour/",
+          "images": [
+            "/media/tours/Umiam-lake-2-kaga.jpg"
+          ],
+          "duration": "6 Days/5 Nights",
+          "price": "₹21,520",
+          "lines": []
+        },
+        {
+          "title": "Majestic 10 Days Meghalaya Tour",
+          "href": "/tours/majestic-10-days-meghalaya-tour/",
+          "images": [
+            "/media/home/wei-sawdong-falls-2-kaga.jpg"
+          ],
+          "duration": "10 Days/9 Nights",
+          "price": "₹37,000",
+          "lines": []
+        },
+        {
+          "title": "6 Days Meghalaya Tour with Cherrapunji",
+          "href": "/tours/meghalaya-tour-with-cherrapunji/",
+          "images": [
+            "/media/tours/Shillong-Golf-Course-1-kaga.jpg"
+          ],
+          "duration": "6 Days/5 Nights",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Wildlife Tour of Kaziranga with Meghalaya",
+          "href": "/tours/wildlife-tour-of-kaziranga-with-meghalaya/",
+          "images": [
+            "/media/home/Dainthlen-Falls-1-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,350",
+          "lines": []
+        },
+        {
+          "title": "Majestic Kaziranga and Meghalaya Tour",
+          "href": "/tours/majestic-kaziranga-and-meghalaya-tour/",
+          "images": [
+            "/media/home/Kaziranga-National-Park-1-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,550",
+          "lines": []
+        },
+        {
+          "title": "Mesmerising 7 Days Assam Meghalaya Tour",
+          "href": "/tours/mesmerising-7-days-assam-meghalaya-tour/",
+          "images": [
+            "/media/home/scenic-mountains-meghalaya-1-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,380",
+          "lines": []
+        },
+        {
+          "title": "Majestic Cherrapunji Dawki Mawlynnong Tour",
+          "href": "/tours/majestic-cherrapunji-dawki-mawlynnong-tour/",
+          "images": [
+            "/media/tours/Seven-sister-falls-1-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,320",
+          "lines": []
+        },
+        {
+          "title": "Guwahati Kaziranga Shillong Cherrapunji Tour Package",
+          "href": "/tours/guwahati-kaziranga-shillong-cherrapunji-tour-package/",
+          "images": [
+            "/media/home/Kaziranga-national-park-4-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,330",
+          "lines": []
+        },
+        {
+          "title": "Awesome Shillong Tour",
+          "href": "/tours/awesome-shillong-tour/",
+          "images": [
+            "/media/home/Shnongpdeng-1-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,300",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "12. Explore Siju Cave"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "One of the first naturally lit cave in the nation is at Siju. One of the states of Meghalaya’s breathtaking natural wonders are these century-old lime formations. Due to the abundance of flying bats inside, these are often referred to as “bat caves.” These magnificent caves are unparalleled in their originality, according to tourists and archaeologists. a great location for travellers to discover Siju Cave’s amazing mysteries."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "13. Stroll Around Ward’s Lake"
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/Wards-lake-1-kaga.jpg",
+      "alt": "Wards Lake"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Definitely ward’s lake is the paradise in Meghalaya. The finest thing about its captivating natural beauty is that weekends may be spent here. You must definitely visit Ward’s lake if you’re travelling with your significant other to go on your honeymoon or to mark your anniversary. You may get to a number of cafeterias and get refreshments and drinks by walking. A lovely garden with flowerbeds and cobblestone walkways surrounds the lake. Additionally, there is a breathtakingly beautiful fountain, allowing you to take in the area’s supreme natural beauty while strolling."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ward's Lake Tours and Activities"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Shillong One Day Tour - Outskirts",
+          "href": "/tours/shillong-one-day-tour/",
+          "images": [
+            "/media/tours/Laitlum-Canyons-3-kaga.jpg"
+          ],
+          "duration": "1 Day",
+          "price": "₹1,000",
+          "lines": []
+        },
+        {
+          "title": "Shillong Sightseeing Tour",
+          "href": "/tours/shillong-sightseeing-tour/",
+          "images": [
+            "/media/tours/meghalaya-mountains-2-kaga.jpg"
+          ],
+          "duration": "1 Day",
+          "price": "1,000",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "14. Hiking at Laitlum Canyons"
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/Laitlum-Canyons-kaga.jpeg",
+      "alt": "Laitlum Canyons"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The Meghalayan hills’ Laitlum Canyons makes for an amazing trekking route. Probably one of the best journeys for trekking in the entire north east is this one. Despite being small, this journey isn’t among the easiest because of the challenging terrain and surroundings. The hike is filled with breathtakingly beautiful vistas, but the ones from the peak are particularly stunning and immensely satisfying. Tourists adore this adventure because the walk only takes 4 to 5 hours to complete. This wonderful walk offers breath-taking views of the sundown and daybreak."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Laitlum Canyons Tours and Activities"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Laitlum Shillong Tour Package",
+          "href": "/tours/laitlum-shillong-tour-package/",
+          "images": [
+            "/media/tours/Laitlum-Canyons1-kaga.jpg"
+          ],
+          "duration": "4 Days/3 Nights",
+          "price": "₹13,700",
+          "lines": []
+        },
+        {
+          "title": "Meghalaya Sightseeing Tour With Laitlum",
+          "href": "/tours/meghalaya-sightseeing-tour-with-laitlum/",
+          "images": [
+            "/media/tours/nokhalikai_falls2-kaga.jpg"
+          ],
+          "duration": "5 Days/4 Nights",
+          "price": "17,520",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "15. Swing into Nature at Shillong Golf Course"
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/Shillong-Golf-Course-1-kaga.jpg",
+      "alt": "Shillong Golf Course"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "One of the highest, biggest, oldest, and cutest natural golf courses in the world is the Shillong Golf Course. This gorgeous golf course is located in a picturesque valley and is encircled by oak and tall pine trees. Because of its breathtaking celestial beauty and lush green surroundings, this gorgeous, extraterrestrial golf course is often known as the “Gleneagles of the East.”"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "16. Tour the Mawphanlur village"
+    },
+    {
+      "type": "image",
+      "src": "/media/pages/mawphanlur-village-14-kaga.jpg",
+      "alt": "Mawphanlur Village"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Mawphanlur village in Meghalaya is an absolutely lovable community filled with heavenly natural beauty and extremely kind locals. Before arriving in the traveler’s nest, you must first reach Mawphlang, where you will tour the sacred groves. To appreciate the breathtaking surroundings, you will enjoy wandering through Lum Symper, Mawten, Lum Kyllang, Lum Nohkrek, Rambrai, and Mawdoh. One of the best places to relax while surrounded by beautiful surroundings, a clear sky, and the sweet residents of the town. You may participate in the community market, enjoy an amazing hot cup of tea, buy for local artwork and crafts, play with children, and soak up some sun in this environment, which is bursting with beautiful colours. This location also provides some amazing adventure sports. It is one of the most visited tourist spots in Meghalaya because there is so much to do there."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "17. Witness the Kyllang Rock"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The spectacular Kyllang Stone, a gigantic red stone rock located in Meghalaya’s West Khasi Hills, is around 78 kilometres from Shillong. The Rock is a massive square of granite stone that is 5400 feet above sea level and has a width of almost 1000 feet. It is a piece of Khasi folklore and has a magnificent shape. A trek to Kyllang Rock’s highest point gives you the chance to take in the breathtaking view of the surrounding area. Kyllang Rock is allegedly surrounded by ancient Red Rhododendrons and has an unusually lovely field. The southern half of the gigantic dome is closed off, but the northern side is covered in rhododendrons and other vegetation."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "18. Walk through the Double Decker Living Root Bridge"
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/double-decker-living-root-bridge-1-kaga.jpg",
+      "alt": "Double Decker Living Root Bridge"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "It is one of the liked and known tourist spot in North East India. A double-decker live root bridge formed of the roots of an Indian rubber tree is noteworthy for being located at Cherrapunji, Meghalaya. The bridge spans a distance of 3 kilometres and rises 2400 feet. The Umshiang river flowing beneath the bridge while you are crossing it makes for the most beautiful scene. Only 50 people can cross it at once, despite the fact that it is the oldest natural bridge and dates back almost 200 years. You must visit this bridge if you have a sense of adventure. Additionally, enter the Tyrna village if you enjoy the true flavour of excitement. You will reach the Double Decker Living Root Bridge once you have crossed the river. It is a walk that requires 3,000 steps, which is difficult to complete in a single day. To get there quickly, however, you can cross the river."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Explore our Tour Packages for Meghalaya"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Jowai Tour Packages",
+          "href": "/jowai-tour-packages/",
+          "images": [
+            "/media/home/krang-suri-falls-10-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Mawsynram Tour Packages",
+          "href": "/mawsynram-tour-packages/",
+          "images": [
+            "/media/home/Mawsynram-1-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Cherrapunji Tour Packages",
+          "href": "/cherrapunji-tour-packages/",
+          "images": [
+            "/media/home/Nohkalikai-Falls-1-.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Dawki Tour Packages",
+          "href": "/dawki-tour-packages/",
+          "images": [
+            "/media/home/dawki-river-4-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Meghalaya Tour Packages",
+          "href": "/meghalaya-tour-packages/",
+          "images": [
+            "/media/pages/Seven-Sisters-Fall-5-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Shillong Tour Packages",
+          "href": "/shillong-tour-packages/",
+          "images": [
+            "/media/tours/umiam-lake-28-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "19. Shop at Bara Bazar"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The wonderful vibrant markets of Shillong, the capital of Meghalaya, also help to explain why it is sometimes referred to as the “Scotland of the east.” The Bara Bazaar in Shillong is one such market. The market, which is surrounded by hills and pine trees, is rich with Meghalaya textile artwork, local artwork, handicrafts, and souvenirs that you may purchase. No other venue will satisfy you as much as this lively market."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "20. Explore Emangre"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The settlement of Emangre is located in the South Garo Hills. One of the 172 settlements in the Baghmara Block is this one. The majority of locals are illiterate. Within the traditional tribal grounds of the Garo communities, the Rewak-Emangre Corridor is situated in the southern Garo Hills. 60% of the 1,800 Asian elephants that inhabit the highland areas of Meghalaya live in these hills. Agriculture is the main industry in the area. Jhumming, or traditional slash-and-burn farming, is practised here. In these formerly heavily wooded areas, the productivity of the jhummed fields has declined over time, and other problems like soil erosion and water scarcity have emerged."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "21. Witness Views at Shillong Peak"
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/Shillong-Peak-1-kaga.jpg",
+      "alt": "Shillong Peak"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong Viewpoint should be on every traveler’s list. Shillong View Point offers you the nicest views of Shillong city, as you may already be aware if you’ve been to Meghalaya before. This location provides visitors with a panoramic view of the city. Bhutan and Bangladesh are the closest neighbours. Travelers, if you’re travelling to Meghalaya to photograph its natural beauty, please come to this location."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Meghalaya Day Tours"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Scuba Diving in Meghalaya",
+          "href": "/tours/scuba-diving-in-meghalaya/",
+          "images": [],
+          "duration": "",
+          "price": "₹3,200",
+          "lines": [
+            "45 min"
+          ]
+        },
+        {
+          "title": "Paragliding in Nongjrong",
+          "href": "/tours/paragliding-in-nongjrong/",
+          "images": [
+            "/media/home/Paragliding-Unsplash-1-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": [
+            "30 Mins"
+          ]
+        },
+        {
+          "title": "Bungee Jumping in Meghalaya",
+          "href": "/tours/bungee-jumping-in-meghalaya/",
+          "images": [
+            "/media/home/Bungee-Jumping-in-Meghalaya.jpg"
+          ],
+          "duration": "",
+          "price": "₹3,000",
+          "lines": [
+            "30 Mins"
+          ]
+        },
+        {
+          "title": "Cliff Jumping in Dawki, Shnongpdeng",
+          "href": "/tours/cliff-jumping-in-dawki-shnongpdeng/",
+          "images": [
+            "/media/home/dawki-river-3-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "₹400",
+          "lines": [
+            "20 min"
+          ]
+        },
+        {
+          "title": "Zip Lining in Dawki, Meghalaya",
+          "href": "/tours/zip-lining-in-dawki-meghalaya/",
+          "images": [
+            "/media/home/Shnongpdeng-1-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "₹500",
+          "lines": [
+            "15 min"
+          ]
+        },
+        {
+          "title": "Kayaking in Dawki, Shnongpdeng Meghalaya",
+          "href": "/tours/kayaking-in-dawki-shnongpdeng-meghalaya/",
+          "images": [
+            "/media/home/Shnongpdeng-Kayaking-1-kaga.jpg"
+          ],
+          "duration": "1 hour",
+          "price": "₹500",
+          "lines": []
+        },
+        {
+          "title": "Snorkeling in Dawki, Shnongpdeng Meghalaya",
+          "href": "/tours/snorkeling-in-dawki-shnongpdeng-meghalaya/",
+          "images": [],
+          "duration": "1 hour",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Safari Booking at Kaziranga National Park",
+          "href": "/tours/elephant-and-jeep-safari-at-kaziranga-national-park/",
+          "images": [
+            "/media/home/Kaziranga-national-park-4-kaga.jpg"
+          ],
+          "duration": "1-2 hours",
+          "price": "₹1,000",
+          "lines": []
+        },
+        {
+          "title": "Jeep Safari at Kaziranga National Park",
+          "href": "/tours/jeep-safari-at-kaziranga-national-park/",
+          "images": [
+            "/media/home/Kaziranga-national-park-5-kaga.jpg"
+          ],
+          "duration": "1-2 hours",
+          "price": "₹1,000",
+          "lines": []
+        },
+        {
+          "title": "Elephant Safari Booking at Kaziranga National Park",
+          "href": "/tours/elephant-safari-at-kaziranga-national-park/",
+          "images": [
+            "/media/home/Kaziranga-National-Park-1-kaga.jpg"
+          ],
+          "duration": "1-2 hours",
+          "price": "₹1,500",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "22. Explore Baghmara"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The Baghmara Reserve Forest, which is only 4 km from the town of Baghmara and is home to elephants, birds, and langurs, should be visited by everyone who enjoys nature. The Siju Caverns, the third-longest underground system in the Indian subcontinent, offer limitless chambers and labyrinths for those who enjoy them. The “Princess Di’s Chamber,” a gorgeous arrangement of limestone rocks inside the caverns, is particularly amazing. As if this weren’t enough, the Siju Bird Sanctuary offers to keep aficionados of avian life enthralled with the rarest species that migrate here during the winter."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "23. Wander through the Don Bosco Museum"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "In addition to housing objects related to the local culture, the Don Bosco Museum in Meghalaya also hosts exhibits. A research, publication, newsletter, and calendar of cultural events are all produced by this institution. Various cultures are discussed in the museum together with the local aristocracy. Take a day out and take in the contests hosted here for musicians, authors, and lyricists if you wish to learn about the native culture of North East India. A seven-story building, the museum is situated in Mawlai. Additionally, Shillong, Meghalaya, is proud of the building’s design. To raise public understanding of the North East Indian region’s distinctive culture, the museum was founded. One significant cultural hub, not only in Meghalaya but in the entire north east, is the ancient Don Bosco Museum. This hexagonal-shaped museum is one of the greatest in the region’s north east. The seven floors of the museum correspond to the seven north-eastern states. You can get a peek of the seven north-eastern Indian states’ rich culture, history, art, and heritage at this museum. The museum is home to a wonderful collection of artwork, sculptures, and artefacts. The museum also has a meeting room, a media room, and a sizable cultural library. This is the ideal location to learn about the seven northern sister states."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "24. Step into Asia’s Cleanest Mawlynnong Village"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "In addition to promoting eco-tourism, the village of Mawlynnong is referred to be the “cleanest village in Asia,” setting the bar for other Indian towns and cities. There are numerous benefits to visiting this village and taking in its greeneries adventures because it is also known as God’s Own Garden and has a 100% literacy rate. Make sure you visit soon and get to know the people there by talking to them or checking out their tribal way of life. To refresh yourself, you could also decide to visit Meghalaya’s greatest valleys and experience its untamed landscape. Along with providing you with the best views of Meghalaya’s ethereal beauty, the state of Meghalaya is home to several incredible resorts that will ensure your comfort during your visit."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Mawlynnong Tours and Activities"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "6 Days Majestic Meghalaya Tour",
+          "href": "/tours/6-days-majestic-meghalaya-tour/",
+          "images": [
+            "/media/home/Nohkalikai-Falls-1-.jpg"
+          ],
+          "duration": "6 Days/5 Nights",
+          "price": "₹21,420",
+          "lines": []
+        },
+        {
+          "title": "Exotic Meghalaya Rural Tour",
+          "href": "/tours/exotic-meghalaya-rural-tour/",
+          "images": [
+            "/media/tours/Dawki-River-6.jpg"
+          ],
+          "duration": "5 Days/4 Nights",
+          "price": "17,850",
+          "lines": []
+        },
+        {
+          "title": "Bungee Jumping in Meghalaya",
+          "href": "/tours/mesmerising-tour-of-shillong-cherrapunji-dawki/",
+          "images": [
+            "/media/tours/Lady-Hydari-Park-1-kaga.jpg"
+          ],
+          "duration": "6 Days/5 Nights",
+          "price": "₹21,400",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "25. Glide on the Dawki River"
+    },
+    {
+      "type": "image",
+      "src": "/media/home/Umngot-River-1-kaga.jpg",
+      "alt": "Umngot River"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Meghalaya takes pride in having some of the cleanest water bodies in the world, with the Dawki River being just one example. It is also home to the cleanest village in all of Asia. One of the best things to do in Meghalaya is to row across one of the cleanest rivers in India, where you can see the bottom as you do so via the water’s perfect clarity. Your mind and soul will be captured by the emerald-green waves."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Dawki Tours and Activities"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Majestic Cherrapunji Dawki Mawlynnong Tour",
+          "href": "/tours/majestic-cherrapunji-dawki-mawlynnong-tour/",
+          "images": [
+            "/media/tours/Seven-sister-falls-1-kaga.jpg"
+          ],
+          "duration": "7 Days/5 Nights",
+          "price": "₹25,320",
+          "lines": []
+        },
+        {
+          "title": "4 Days Adventure Trip to Meghalaya",
+          "href": "/tours/4-days-adventure-trip-to-meghalaya/",
+          "images": [
+            "/media/tours/double-decker-living-root-bridge-1-kaga.jpg"
+          ],
+          "duration": "4 Days/3 Nights",
+          "price": "13,600",
+          "lines": []
+        },
+        {
+          "title": "Adventurous Meghalaya Tour",
+          "href": "/tours/adventurous-meghalaya-tour/",
+          "images": [
+            "/media/tours/Umiam-lake-2-kaga.jpg"
+          ],
+          "duration": "6 Days/5 Nights",
+          "price": "₹21,520",
+          "lines": []
+        },
+        {
+          "title": "Thrilling 3 Days Meghalaya Trip",
+          "href": "/tours/thrilling-3-days-meghalaya-trip/",
+          "images": [
+            "/media/home/Shnongpdeng-Kayaking-1-kaga.jpg"
+          ],
+          "duration": "3 Days/2 Nights",
+          "price": "₹10,000",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "26. See the Snake Stone"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The snake stone, located in Mahendraganj near the international border, is a truly extraordinary stone formation since it is an elongated reproduction of a snake that archaeologists unearthed in the village of Kawegre. The stone has a 20-foot snake-like shape. When building a road into their hamlet, the Kawegre inhabitants unintentionally dug on this snake stone. Stone idols and earthen pots were also found there by the people during the excavation. Nothing substantial regarding the history of this location can be said until it has been thoroughly excavated. Since this archaeological site in the South West Garo Hills is thought to have been a significant religious centre expelled from the powerful Brahmaputra in the fourth century AD, history has been completely rewritten. Only a small number of pilgrims, tourists, and students visit this location because it hasn’t been effectively promoted. It demands immediate awareness, acclaim, publicity, and investigation."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "27. Enjoy the Local Cuisine"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Meghalaya is known for its unique cuisine, which may be broadly categorised under the Garo, Khasi, and Jaintia types of cooking. Meghalaya is known for its outstanding regional cuisine, which includes rice, stewed vegetables, curries, bamboo shoots, and meat. Meghalaya is known for its many delectable foods, some of which include Jadoh, Doh-Khlieh, Nakham Bitchi, Doh-Neiiong, Tungrymbai, Pudoh, and others."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "28. Explore Chikong Naka"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "It is 120 kilometres away from Williamnagar. In the centre of the Ildek River in Badaka village, there is a large rock with large hollows. The East Garo Hills’ most priceless rock is that one. It is a common folktale that this large rock is home to an abundance of fish, and that if somebody unintentionally touches the large rock that contains the fish, all of the fish in the river will vanish. People enjoy having picnics there and swimming in the lake. People can step from one boulder to the next because the area is completely filled with them. The locals come here to have fun and play around."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "29. Bike Riding at Sohliya Village"
+    },
+    {
+      "type": "image",
+      "src": "/media/pages/Sohliya-Village-2-kaga.jpg",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "One of the best things to do in Meghalaya is to engage in the thrilling activity of mountain biking, which will also provide you the opportunity to see the breath-taking scenery of the Sohliya town. Enjoy yourself in the serenity of this small community, ride through the forested pathways, country trails, and lush green excursions, and discover more about the Khasi tribe as you savour a mouth-watering traditional meal amidst the surreal splendour of this sleepy town."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "30. Wander the Nokrek Biosphere Reserve"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "On the Tura Range, in the northeast of India, is where you’ll find the Nokrek Biosphere Reserve. With a height of 1,412 metres, Nokrek is the Garo hills’ highest mountain. While the south of the reserve is characterised by steep slopes, the north contains sloping hills. Major rivers and streams that make up a year-round catchment system are found within the biosphere reserve. Rivers like the Ganol, Dareng, and Simsang are part of it. The Simsang is the longest and largest of them and originates in the Biosphere Reserve’s northern region. The Brahamputra River, which provides water to several communities, receives the Ganol as it travels west from the southern hills where the Dareng originates. The highest peak in the West Garo Hills, Nokrek, is home to an abundance of unusual plants and wildlife. A highly rare kind of citrus known as Memang Narang can be found on Nokrek Hill. Its literal meaning is “orange of the spirits.” The Memang Narang is regarded as the earliest and source of all other citrus plant species in existence. The first gene sanctuary in the world has been established here in an effort to protect this endangered variety of citrus indica. The park is around 47 sq km in size and is recognised as a Biosphere Reserve by UNESCO. The park is home to a variety of animals, including herds of wild elephants, as well as rare orchids, pythons, pangolins, hornbills, and leopards. This is where the remaining few red pandas reside. Here, it’s also possible to see bird species including hornbills, peacocks, and pheasants. The Simsang River Game Reserve, the Ronbang Dare Waterfalls, and the Nokrek Peak are further notable attractions."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "31. Experience the Enthralling Krang Suri Falls"
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/krang-suri-falls-7-kaga.jpg",
+      "alt": "Krang Suri Falls"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "One of the most stunning and mysterious waterfalls that one may see in their lifetime. It takes some time to travel there from Shillong because it is in the Jaintia hills. Krang Suri boasts a rare blend of sunlight and captivating blue waters. It is definitely a wonderful pool in nature’s splendour. Krang Suri, a quirky location hidden in the Jaintia Hills’ mountains, is well-known for its unusually beautiful landscapes. The naturally coloured stones present in the area were used to create the cobbled walk that leads to the waterfalls. The Jaintia Hills’ lush greenery is traversed by the trail. The Krang Suri Waterfalls are among the best locations for filming because they have appeared in numerous Bollywood films. This is just additional justification for visitors to check out the waterfalls. The ideal way to enjoy the Krang Suri waterfalls is to sit on the rocks behind the falls and take in the sight of the cascading water in front of you. For a restorative bath, one can also plunge into the chilly water. Before leaping, one must be informed of the areas that are off-limits to swimming."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Northeast Tour Packages"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Magical Meghalaya Tour",
+          "href": "/tours/magical-meghalaya-tour/",
+          "images": [
+            "/media/home/Umiam-Lake-10-kaga.jpg"
+          ],
+          "duration": "8 Days/7 Nights",
+          "price": "₹29,200",
+          "lines": []
+        },
+        {
+          "title": "Mesmerizing Assam and Meghalaya Tour",
+          "href": "/tours/mesmerizing-assam-and-meghalaya-tour/",
+          "images": [
+            "/media/home/dawki-river-6-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "9 Days Meghalaya Assam Arunachal Tour Package",
+          "href": "/tours/9-days-meghalaya-assam-arunachal-tour-package/",
+          "images": [
+            "/media/home/Seven-Sisters-Falls-3-kaga.jpg"
+          ],
+          "duration": "9 Days/8 Nights",
+          "price": "₹29,100",
+          "lines": []
+        },
+        {
+          "title": "Amazing Meghalaya Tour",
+          "href": "/tours/amazing-meghalaya-tour/",
+          "images": [
+            "/media/home/dawki-river-5-kaga.jpg"
+          ],
+          "duration": "9 Days/8 Nights",
+          "price": "₹33,100",
+          "lines": []
+        },
+        {
+          "title": "Amazing Meghalaya Assam and Arunachal Pradesh Tour",
+          "href": "/tours/amazing-meghalaya-assam-and-arunachal-pradesh-tour/",
+          "images": [
+            "/media/home/Laitlum-Canyons-5-kaga.jpg"
+          ],
+          "duration": "13 Days/12 Nights",
+          "price": "₹33,000",
+          "lines": []
+        },
+        {
+          "title": "Majestic 10 Days Meghalaya Tour",
+          "href": "/tours/majestic-10-days-meghalaya-tour/",
+          "images": [
+            "/media/home/wei-sawdong-falls-2-kaga.jpg"
+          ],
+          "duration": "10 Days/9 Nights",
+          "price": "₹37,000",
+          "lines": []
+        },
+        {
+          "title": "Enchanting Meghalaya Tour",
+          "href": "/tours/enchanting-meghalaya-tour/",
+          "images": [
+            "/media/home/Umiam-Lake-7-kaga.jpg"
+          ],
+          "duration": "10 Days/9 Nights",
+          "price": "₹37,100",
+          "lines": []
+        },
+        {
+          "title": "10 Days Mesmerizing Assam Tour",
+          "href": "/tours/10-days-mesmerizing-assam-tour/",
+          "images": [
+            "/media/home/Kaziranga-national-park-4-kaga.jpg"
+          ],
+          "duration": "10 Days/9 Nights",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "8 Days Tour of Meghalaya and Arunachal Pradesh",
+          "href": "/tours/8-days-tour-of-meghalaya-and-arunachal-pradesh/",
+          "images": [
+            "/media/home/Seven-Sisters-Falls-4-kaga.jpg"
+          ],
+          "duration": "8 Days/7 Nights",
+          "price": "₹25,700",
+          "lines": []
+        },
+        {
+          "title": "8 Days Meghalaya Holiday Tour",
+          "href": "/tours/8-days-meghalaya-holiday-tour/",
+          "images": [
+            "/media/home/Umiam-lake-1-kaga.jpg"
+          ],
+          "duration": "8 Days/7 Nights",
+          "price": "₹29,250",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Travel Guides"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Things to do in Shillong",
+          "href": "/things-to-do-in-shillong/",
+          "images": [
+            "/media/home/Umiam-Lake-7-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Guwahati To Shillong- A Complete Travel Guide",
+          "href": "/guwahati-to-shillong/",
+          "images": [
+            "/media/home/krang-suri-falls-10-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Shillong Tourism",
+          "href": "/shillong-tourism/",
+          "images": [
+            "/media/tours/Police-Bazar-2-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Places to Visit in Shillong",
+          "href": "/places-to-visit-in-shillong/",
+          "images": [
+            "/media/tours/Shillong-Sunset-View-1-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Hear from Our Happy Travellers"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Ayshwarya Ashok"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "★★★★★"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "We were 5 friends and travels were able to accommodate our itinerary per our stay. It was really a great experience. The driver was able to cover most of the places."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Socrates"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "★★★★★"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Choosing Kajawaa Travels for our Meghalaya vacation turned out to be a great decision. From the beginning, they carefully refined our itinerary, which helped us make the most of our trip without any unnecessary hassle. They assigned us an experienced and well-behaved driver for all five days, and his safe driving and local knowledge made our journey comfortable from start to finish..."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shahid Hussain"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "★★★★★"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "I had a wonderful experience with Kajawaa Travels during my Meghalaya trip. They carefully reviewed and optimized my itinerary, which made our journey much smoother, convenient, and enjoyable. They provided us with a highly skilled, experienced, and well-mannered driver for all five days, who ensured we reached every destination safely and comfortably..."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Anjali Nair"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "★★★★★"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "We had a superlative experience travelling with Kajaawa tours. Our itinerary was curated very carefully to suit our requirements by Ms. Sonia, since we traveled with our pets (2 dogs and 1 kitten). Sonia helped us throughout the trip as well ensuring that we were comfortable. We booked an Innova Crysta and our driver Mr. John Lamare was an extremely safe driver and a considerate person. He ensured that our pets..."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Saurabh Gupta"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "★★★★★"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "We recently concluded our 5 day Meghalaya trip with Kajaawa Cabs. We loved the taxi service provided by Kajaawa. Right from planning our itinerary, they were always helpful and accommodated all our small requests. They checked for regular feedbacks throughout our trip..."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Tapas Kundu"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "★★★★★"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Our 7-day Meghalaya and Guwahati trip with Kajaawa Tours was absolutely wonderful and memorable. From the very beginning, their team guided us patiently and helped us plan the entire trip perfectly. Their professionalism, attention to detail, and constant support made our journey smooth and stress-free..."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently Asked Questions on Things to do in Meghalaya"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "1. What are some unique things to do in Meghalaya?",
+          "answer": [
+            {
+              "text": "Meghalaya offers its visitors the most amazing experience. There are a lot of unique things to do in Meghalaya which includes the following: ➤Explore the living root bridges of Cherrapunji & Mawlynnong ➤Engage in boating on the crystal-clear Dawki River ➤Trek to Nongriat village & Double Decker Living Root Bridge ➤Visit mesmerising waterfalls like Nohkalikai Falls, Elephant Falls & Seven Sisters Falls ➤Try caving adventure at Mawsmai and Siju Caves ➤Discover culture at Mawphlang Sacred Forest & Khasi villages"
+            }
+          ]
+        },
+        {
+          "question": "2. What are the adventurous things to do in Meghalaya?",
+          "answer": [
+            {
+              "text": "Meghalaya has many fun and exciting activities for adventure lovers. Some of the top activities are listed below: ➤Trekking ➤Camping ➤Boating ➤Scuba Diving ➤Zip Lining ➤River Canyoning ➤Snorkeling"
+            }
+          ]
+        },
+        {
+          "question": "3. How many days are required for a trip to Meghalaya?",
+          "answer": [
+            {
+              "text": "A journey to Meghalaya should last 5 days if you want to see all of the state’s top sights. Shillong can be visited for two days, Cherrapunji for one, Mawlynnong (Asia’s cleanest village), and Dawki for another. If you plan well, you can cut your journey to Meghalaya down to 3 to 4 days, but it will be rushed."
+            }
+          ]
+        },
+        {
+          "question": "4. What is the best time to visit Meghalaya?",
+          "answer": [
+            {
+              "text": "From November to February is considered to be the ideal season and the best time to visit Meghalaya. These are the months with the most pleasant weather because there are neither harsh winters nor a lot of rain. You will be able to fully take part in all the events and experiences."
+            }
+          ]
+        },
+        {
+          "question": "5. How can one plan a budget-friendly trip to Meghalaya?",
+          "answer": [
+            {
+              "text": "Meghalaya is a land of waterfalls, valleys, spanning flora and rich cultural heritage. In order to explore major Meghalaya tourist attractions, atleast 5-6 days are required or you can shorten your trip to 3-4 days. Explore our budget-friendly packages like "
+            },
+            {
+              "text": "Meghalaya tour with Mawphlang",
+              "href": "/tours/meghalaya-tour-with-mawphlang/"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "5 Days Meghalaya Offbeat Tour",
+              "href": "/tours/meghalaya-offbeat-tour/"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Thrilling 3 Days Meghalaya Trip",
+              "href": "/tours/thrilling-3-days-meghalaya-trip/"
+            },
+            {
+              "text": ", and many more."
+            }
+          ]
+        },
+        {
+          "question": "6. What are the offbeat or hidden places to visit in Meghalaya?",
+          "answer": [
+            {
+              "text": "There are a number of less-visited spots in and around the outskirts of Meghalaya, which includes: ➤Tyrshi Falls ➤Butterfly Museum ➤Syntung ➤Phe Phe Falls ➤Wahkaba Falls ➤Spread Eagle Falls ➤Arwah Cave, Sohra ➤Rynji Falls"
+            }
+          ]
+        },
+        {
+          "question": "7. What are the top 5 places to visit in Meghalaya?",
+          "answer": [
+            {
+              "text": "Meghalaya is an abode for various amazing places. Yet some of top places of interest in Meghalaya are: ➤Cherrapunji (Sohra) ➤Shillong ➤Dawki ➤Mawlynnong ➤Mawphlang Sacred Forest"
+            }
+          ]
+        },
+        {
+          "question": "8. Are there any options for Zip-lining in Meghalaya?",
+          "answer": [
+            {
+              "text": "Zip-lining is an amazing adventure available in the following places in Meghalaya: ➤Shnongpdeng located at a distance of approximate 8 km from Dawki ➤Mawkdok Dympep valley in Cherrapunjee"
+            }
+          ]
+        },
+        {
+          "question": "9. What is Meghalaya’s most well-known dish?",
+          "answer": [
+            {
+              "text": "Meghalaya is known for its rice, fish, and meat dishes. Ki Kpu, Jadoh, Bamboo Shoots, Tung rymbai, Doh khlieh, Nakham Bitchi, Pumaloi, and Momo are a few of the widely consumed local dishes. The Meghalayan Khasi people love the meal called “Jadoh.” Red rice is used to make jadoh, which is also cooked with a lot of pork. It is occasionally also prepared with chicken or fish."
+            }
+          ]
+        },
+        {
+          "question": "10. What can one purchase in Meghalaya?",
+          "answer": [
+            {
+              "text": "Meghalaya is well known for its bamboo handicrafts. Shillong offers a multitude of shops where you will find artisan things. Shawls and stoles can also be purchased. Meghalaya produces a wide range of organic goods that you may purchase, including tea, honey, and spices."
+            }
+          ]
+        },
+        {
+          "question": "11. What are the best things to do in Meghalaya for couples?",
+          "answer": [
+            {
+              "text": "There are various unique things to do in Meghalaya that makes it one of the most enchanting tourist attractions for couples in Northeast India. ➤Take a romantic boat ride on the crystal-clear Dawki River ➤Enjoy sunset views at Umiam Lake in Shillong ➤Enjoy delicious food of Meghalaya in some amazing cafe's. ➤Walk hand-in-hand across the living root bridges of Cherrapunji ➤Explore the serene beauty of Asia’s cleanest village, Mawlynnong ➤Spend leisure moments at some enchanting waterfalls like Nohkalikai Falls and Elephant Falls ➤Explore local markets of Meghalaya together."
+            }
+          ]
+        },
+        {
+          "question": "12. Which are famous places for wildlife safari in Meghalaya?",
+          "answer": [
+            {
+              "text": "One of the most amazing adventure to experience in Meghalaya is wildlife safari. Some famous spots for the same includes: ➤Balpakram National Park ➤Kaziranga National Park ➤Baghmara Reserve Forest ➤Nongkhyllem Wildlife Sanctuary"
+            }
+          ]
+        },
+        {
+          "question": "13. What are the things to do in Meghalaya in December?",
+          "answer": [
+            {
+              "text": "Some of the things to do in Meghalaya in December includes the following: ➤Boating in Dawki ➤Taking Caving Experience ➤Waterfall trekking ➤Sightseeing and Shopping"
+            }
+          ]
+        },
+        {
+          "question": "14. Is it safe to visit Meghalaya?",
+          "answer": [
+            {
+              "text": "It is one of the questions widely asked by people of the country as well as people visiting from other countries. In India, it is undoubtedly among the safest locations to travel. The people of Meghalaya are incredibly kind and readily offer any aid that is needed. Travelers who identify as women might also unwind about their security."
+            }
+          ]
+        },
+        {
+          "question": "15. How can one reach Meghalaya?",
+          "answer": [
+            {
+              "text": "Guwahati serves as the main entry point into Meghalaya, as it does for other northeastern states. Shillong, the state’s capital, is where most trips to Meghalaya begin. Shillong has a domestic airport with flights from Kolkata, Guwahati, and New Delhi, but the best way to reach is via Guwahati. Guwahati is the nearest railway junction. From Paltan Bazar near the railway station, you can find shared jeeps and taxis. Buses are also available from the ASTC Bus Stand near the station and the ISBT at Beltola. Road travel is recommended from Guwahati to Shillong. Shillong is about 100 km from Guwahati, with a scenic, hilly drive through lush greenery."
+            }
+          ]
+        },
+        {
+          "question": "16. Is Meghalaya worth visiting?",
+          "answer": [
+            {
+              "text": "Northeastern India’s Meghalaya is a picturesque rural hilly state that has long been undiscovered by tourists. This place of clouds is a living paradise with incomparable natural beauty and breathtaking tourist attractions. Meghalaya is a delightful state that is home to ravishing hills with glistening lakes, thunderous valleys, baffling caverns, and unmatched waterfalls. Meghalaya is undoubtedly worth a trip, whether you want to kayak on the cleanest river in India or explore the cleanest village in Asia."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

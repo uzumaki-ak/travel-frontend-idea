@@ -20,7 +20,6 @@ import { EnquiryDialog } from "@/features/enquiry/enquiry-dialog";
 import { EnquirySection } from "@/features/enquiry/enquiry-section";
 import { TagGroups } from "@/features/experiences/tag-groups";
 import { SiteShell } from "@/features/site-chrome/site-shell";
-import { taxiTagGroup } from "@/features/site-chrome/taxi-tags";
 import { JsonLd } from "@/ui/json-ld";
 import { Rail } from "@/ui/rail";
 
@@ -75,15 +74,12 @@ export default async function DestinationPage({ params }: PageProps<"/destinatio
     { label: `${name} tours`, count: listings.length, unit: "packages, a day to a week", href: toursHref, image: destination.hero.images[0]! },
     ...(experiences.length ? [{ label: "Things to do", count: experiences.length, unit: "day experiences", href: destinationSectionPath(destination.slug, "experiences"), image: experiences[0]!.images[0]! }] : []),
     ...(attractions.length ? [{ label: "Attractions", count: attractions.length, unit: "places to see", href: destinationSectionPath(destination.slug, "attractions"), image: attractions[0]!.image }] : []),
-    ...(cabs.length ? [{ label: "Cabs", count: cabs.length, unit: "routes with drivers", href: "/cars/", image: cabs[0]!.image }] : []),
+    ...(cabs.length ? [{ label: "Cabs", count: cabs.length, unit: "routes with drivers", href: destinationSectionPath(destination.slug, "cabs"), image: cabs[0]!.image }] : []),
   ];
 
   const seeAll = (href: string, label: string) => (
-    <Link href={href} className="group inline-flex items-center gap-2 font-display font-semibold underline decoration-mandarin decoration-2 underline-offset-[6px]">
+    <Link href={href} className="inline-flex shrink-0 items-center font-display font-semibold whitespace-nowrap underline decoration-mandarin decoration-2 underline-offset-[6px]">
       {label}
-      <span aria-hidden="true" className="transition-transform duration-500 ease-out-expo group-hover:translate-x-1">
-        →
-      </span>
     </Link>
   );
 
@@ -107,7 +103,7 @@ export default async function DestinationPage({ params }: PageProps<"/destinatio
         </section>
       ) : null}
 
-      <PlacesToVisit name={name} attractions={attractions} themes={[]} action={seeAll(destinationSectionPath(destination.slug, "attractions"), "See all")} />
+      <PlacesToVisit name={name} slug={destination.slug} attractions={attractions} themes={[]} action={seeAll(destinationSectionPath(destination.slug, "attractions"), "See all")} />
 
       <ThingsToDo name={name} experiences={experiences} themes={[]} action={seeAll(destinationSectionPath(destination.slug, "experiences"), "See all")} />
 
@@ -130,7 +126,7 @@ export default async function DestinationPage({ params }: PageProps<"/destinatio
         <section id="cabs" aria-labelledby="cabs-title" className="flex scroll-mt-28 flex-col gap-8 py-24 md:scroll-mt-36 md:py-32">
           <ThemedList
             rail
-            heading={{ id: "cabs-title", title: `Cabs in ${name}`, action: seeAll("/cars/", "All cab routes") }}
+            heading={{ id: "cabs-title", title: `Cabs in ${name}`, action: seeAll(destinationSectionPath(destination.slug, "cabs"), "See all") }}
             label={`Cabs in ${name}`}
             themes={destination.cabThemes}
             itemClassName={RAIL_ITEM}
@@ -149,7 +145,7 @@ export default async function DestinationPage({ params }: PageProps<"/destinatio
 
       {tagGroups.length ? (
         <div className="wrap py-20 md:py-24">
-          <TagGroups groups={[...tagGroups, taxiTagGroup()]} title={`Explore ${name}`} />
+          <TagGroups groups={tagGroups} title={`Explore ${name}`} />
         </div>
       ) : null}
 

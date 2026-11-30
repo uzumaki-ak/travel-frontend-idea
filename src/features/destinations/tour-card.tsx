@@ -44,11 +44,11 @@ export function TourCard({ listing, gallery = false, summary = false, rowOnPhone
   const row = rowOnPhone;
 
   return (
-    <article className={`group/card relative flex h-full ${row ? "gap-4 sm:flex-col" : "flex-col gap-4"} ${className}`} style={style}>
+    <article className={`group/card relative flex h-full ${row ? "gap-3.5 sm:flex-col sm:gap-4" : "flex-col gap-4"} ${className}`} style={style}>
       <div
         className={`relative overflow-hidden bg-cloud ${
           row
-            ? "aspect-square w-[31%] shrink-0 self-start rounded-lg sm:w-auto sm:self-stretch sm:rounded-xl"
+            ? "aspect-[4/3] w-[44%] shrink-0 self-start rounded-lg sm:aspect-square sm:w-auto sm:self-stretch sm:rounded-xl"
             : "aspect-square rounded-xl"
         }`}
       >
@@ -78,7 +78,7 @@ export function TourCard({ listing, gallery = false, summary = false, rowOnPhone
         {/* Soft fade so the pills stay legible on bright photos. */}
         <span aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 z-[7] h-1/3 bg-gradient-to-t from-river-deep/45 to-transparent" />
 
-        {listing.badge ? <span className={`pointer-events-none absolute z-10 rounded-full bg-mandarin label text-ink ${row ? "top-2.5 left-2.5 px-2 py-0.5 sm:top-4 sm:left-4 sm:px-3 sm:py-1" : "top-4 left-4 px-3 py-1"}`}>{listing.badge}</span> : null}
+        {listing.badge ? <span className={`pointer-events-none absolute z-10 rounded-full bg-mandarin label text-ink ${row ? "top-2 left-2 px-2 py-0.5 text-[0.62rem] sm:top-4 sm:left-4 sm:px-3 sm:py-1 sm:text-[0.72rem]" : "top-4 left-4 px-3 py-1"}`}>{listing.badge}</span> : null}
         {saving ? <span className={`pointer-events-none absolute top-4 right-4 z-10 rounded-full bg-jade px-2.5 py-1 label text-river-deep ${row ? "hidden sm:block" : ""}`}>{saving}% off</span> : null}
 
         {photos.length > 1 ? (
@@ -109,8 +109,41 @@ export function TourCard({ listing, gallery = false, summary = false, rowOnPhone
         ) : null}
       </div>
 
-      <div className={`flex min-w-0 flex-1 flex-col ${row ? "gap-1.5 sm:gap-2" : "gap-2"}`}>
-        <h3 className={`font-display leading-snug font-semibold tracking-[-0.01em] ${row ? "line-clamp-3 text-[1rem] sm:line-clamp-none sm:text-[1rem]" : "text-[1rem]"}`}>
+      {row ? (
+        // Phones: rating and place on top, title, duration, then "from" price.
+        <div className="flex min-w-0 flex-1 flex-col gap-1 sm:hidden">
+          <span className="flex min-w-0 items-center gap-1 text-[0.8rem]">
+            {listing.rating.count ? (
+              <>
+                <StarIcon className="shrink-0 text-mandarin" />
+                <span className="font-semibold tabular-nums">{listing.rating.average.toFixed(1)}</span>
+                <span className="text-moss tabular-nums">({listing.rating.count})</span>
+              </>
+            ) : null}
+            {listing.route[0] ? <span className="truncate text-moss">{listing.rating.count ? " · " : ""}{listing.route[0]}</span> : null}
+          </span>
+          <h3 className="line-clamp-2 font-display text-[0.98rem] leading-snug font-semibold tracking-[-0.01em]">
+            <Link href={href} className="after:absolute after:inset-0 after:z-[5] focus-visible:outline-none group-has-focus-visible/card:underline">
+              {listing.title}
+            </Link>
+          </h3>
+          <span className="inline-flex items-center gap-1.5 text-[0.8rem] text-moss">
+            <ClockIcon />
+            {listing.durationLabel}
+          </span>
+          <span className="mt-auto flex flex-col pt-1">
+            <span className="text-[0.72rem] text-moss">
+              from {price.compareAt && saving ? <s className="font-mono tabular-nums">{formatInr(price.compareAt)}</s> : null}
+            </span>
+            <span className="font-mono text-[0.98rem] font-semibold tabular-nums">
+              {formatInr(price.from)} <span className="font-sans text-[0.7rem] font-normal text-moss">{price.unit}</span>
+            </span>
+          </span>
+        </div>
+      ) : null}
+
+      <div className={`min-w-0 flex-1 flex-col ${row ? "hidden gap-2 sm:flex" : "flex gap-2"}`}>
+        <h3 className={`font-display leading-snug font-semibold tracking-[-0.01em] text-[1rem]`}>
           <Link
             href={href}
             // The link covers the whole card; the photo strip (z-6) and gallery controls (z-20) sit above it.

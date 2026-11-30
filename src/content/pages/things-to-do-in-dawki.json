@@ -1,0 +1,891 @@
+{
+  "url": "/things-to-do-in-dawki/",
+  "key": "things-to-do-in-dawki",
+  "template": "default",
+  "seo": {
+    "title": "Things to do in Dawki | Kajaawa",
+    "description": "The Umngot River in Dawki is spectacular with its crystal clear water, which allows one can see the rock bed beneath.",
+    "canonical": "/things-to-do-in-dawki/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  },
+  "hero": {
+    "src": "/media/home/Dawki-River-5.jpg",
+    "alt": ""
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Things to Do in Dawki"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Dawki, a border town in southern Meghalaya that serves as a wonderful base for exploring adjacent Shnongpdeng and Darrang, two well-known riverside camps. As the highlands of Northern Bangladesh dissolve into the plains, you will see a melting pot of cultures and a shifting landscape. Some of the evening view here is breathtaking as you watch the lights flare over the neighboring plains over the quiet, black river. Shnongpdeng Village is located 8 kilometers north of Dawki on the meandering Umngot River. During the peak pre-monsoon, fall, and winter seasons, the Umngot River’s waters are so pure that you can gaze into the bottom and count the stones."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Whether you wish to take a quiet boat ride through a woodland stretch or dive down the river in diving gear, the activities in Shnongpdeng will keep you busy for days. Aside from its natural beauty, it is also minerally gifted. It features a coal mine and limestone reserves, making it an international trade center for India and Bangladesh. Dawki, on the other hand, boasts of having a road that connects it straight to the opposite side of Bangladesh. The Umngot River in Dawki is spectacular with its crystal clear water, which allows one can see the rock bed beneath. Furthermore, the river acts as a fishing area for both countries. The Dawki Suspension Bridge, erected by the British in 1932 and suspended over the river, begs to be photographed. To get to the major river point, one must cross the bridge. Dawki is also the meeting place of two important hills, the Jaintia Hills and the Khasi Hills. Apart from being a natural paradise, Dawki has a lot more to offer to people who look for activities. Here are a few among them that you should not miss at all."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Popular Dawki Packages"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Amazing Meghalaya Assam and Arunachal Pradesh Tour",
+          "href": "/tours/amazing-meghalaya-assam-and-arunachal-pradesh-tour/",
+          "images": [
+            "/media/home/Laitlum-Canyons-5-kaga.jpg"
+          ],
+          "duration": "13 Days/12 Nights",
+          "price": "₹33,000",
+          "lines": []
+        },
+        {
+          "title": "Enchanting Meghalaya Tour",
+          "href": "/tours/enchanting-meghalaya-tour/",
+          "images": [
+            "/media/home/Umiam-Lake-7-kaga.jpg"
+          ],
+          "duration": "10 Days/9 Nights",
+          "price": "₹37,100",
+          "lines": []
+        },
+        {
+          "title": "10 Days Mesmerizing Assam Tour",
+          "href": "/tours/10-days-mesmerizing-assam-tour/",
+          "images": [
+            "/media/home/Kaziranga-national-park-4-kaga.jpg"
+          ],
+          "duration": "10 Days/9 Nights",
+          "price": "₹7,499",
+          "lines": []
+        },
+        {
+          "title": "Majestic 10 Days Meghalaya Tour",
+          "href": "/tours/majestic-10-days-meghalaya-tour/",
+          "images": [
+            "/media/home/wei-sawdong-falls-2-kaga.jpg"
+          ],
+          "duration": "10 Days/9 Nights",
+          "price": "₹37,000",
+          "lines": []
+        },
+        {
+          "title": "Amazing Meghalaya Tour",
+          "href": "/tours/amazing-meghalaya-tour/",
+          "images": [
+            "/media/home/dawki-river-5-kaga.jpg"
+          ],
+          "duration": "9 Days/8 Nights",
+          "price": "₹33,100",
+          "lines": []
+        },
+        {
+          "title": "9 Days Meghalaya Assam Arunachal Tour Package",
+          "href": "/tours/9-days-meghalaya-assam-arunachal-tour-package/",
+          "images": [
+            "/media/home/Seven-Sisters-Falls-3-kaga.jpg"
+          ],
+          "duration": "9 Days/8 Nights",
+          "price": "₹29,100",
+          "lines": []
+        },
+        {
+          "title": "Guwahati Kaziranga Shillong Cherrapunji Tour Package",
+          "href": "/tours/guwahati-kaziranga-shillong-cherrapunji-tour-package/",
+          "images": [
+            "/media/home/umiam-lake-26-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,330",
+          "lines": []
+        },
+        {
+          "title": "8 Days Tour of Meghalaya and Arunachal Pradesh",
+          "href": "/tours/8-days-tour-of-meghalaya-and-arunachal-pradesh/",
+          "images": [
+            "/media/home/Seven-Sisters-Falls-4-kaga.jpg"
+          ],
+          "duration": "8 Days/7 Nights",
+          "price": "₹25,700",
+          "lines": []
+        },
+        {
+          "title": "8 Days Meghalaya Holiday Tour",
+          "href": "/tours/8-days-meghalaya-holiday-tour/",
+          "images": [
+            "/media/home/Umiam-lake-1-kaga.jpg"
+          ],
+          "duration": "8 Days/7 Nights",
+          "price": "₹29,250",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Things to Do in Dawki"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Enjoy at Dawki River"
+    },
+    {
+      "type": "image",
+      "src": "/media/pages/dawki-river-1-kaga.jpg",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The famed river Umngot flows through the little border town of Dawki in the West Jaintia Hills and is a popular tourist attraction in Meghalaya. Dawki is located between India and Bangladesh and serves as a cross-border trading centre. This little town is especially known for the Umngot River and a lovely bridge. People come to the city to take a boat trip along the Umngot River and see the attractions. Tourist activities are prevalent throughout the spring season. A boat riding competition is taking place. It is worth a visit because of the chilly water, gorgeous suspension brides, and surrounding flora."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Dawki Tours and Activities"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Kayaking in Dawki, Shnongpdeng Meghalaya",
+          "href": "/tours/kayaking-in-dawki-shnongpdeng-meghalaya/",
+          "images": [],
+          "duration": "1 hour",
+          "price": "₹500",
+          "lines": []
+        },
+        {
+          "title": "Cliff Jumping in Dawki, Shnongpdeng",
+          "href": "/tours/cliff-jumping-in-dawki-shnongpdeng/",
+          "images": [],
+          "duration": "",
+          "price": "₹400",
+          "lines": [
+            "20 Minutes"
+          ]
+        },
+        {
+          "title": "Snorkeling in Dawki, Shnongpdeng Meghalaya",
+          "href": "/tours/snorkeling-in-dawki-shnongpdeng-meghalaya/",
+          "images": [],
+          "duration": "1 Hour",
+          "price": "",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Explore the Crystal Clear Umngot River"
+    },
+    {
+      "type": "image",
+      "src": "/media/home/Umngot-River-1-kaga.jpg",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The Umngot River, also known as the Dawki Stream, is a small stream that runs through Dawki in the East Jaintia Hills. It is a fully clear waterway, which is unique in India; one can see the entire image of the watercraft, giving the sense that the vessel is flying. The stream comes to an end in the global outskirts of India and Bangladesh. The Umngot River, in a sense, frames Dawki’s distinctive splendour. Dawki’s stream is also a popular fishing area. This waterway offers watercraft rides that may last up to 30 to 40 minutes and are quite enjoyable. The river connects Ri Pnar in the Jaintia Hills to Hima Khyrim in the Khasi Hills through a single-traverse suspension bridge. It serves as a gateway to Bangladesh."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Camping In Dawki"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Get away from the hectic life of the city and camp near to the waterway side to experience the satisfaction of flying animals peeping, the melodies of the rushing stream water, and the mash of the leaves all in the same spot. Outdoors in Dawki is a fantastic Meghalaya participation. The beauty of this place will keep you here, and you will want to stay in Dawki. The warm sand beneath your feet as you walk out of camp early in the morning leads you to feel rejuvenated and unwind. The riverfront stays in Dawki can only be enjoyed outside. Rest and relaxation in the midst of nature are unmistakable signs that you have arrived in Incredible India."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Snorkelling In Dawki"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Swimming in the Umgnot River is an entirely different experience from swimming in any other body of water, owing to the river’s distinct water. Snorkeling in Dawki is available for you even if you don’t know how to swim. The captivating and memorable experience will be the reasonable vistas under the water and the submerged images. This water brandish is not difficult to perform and does not pose any danger. It is an excellent option for a simple light experience near to Kolkata and North East India. You will be given a life jacket and other safety equipment."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "5. Borhill Falls"
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/Borhill-Falls-2-kaga.jpg",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Borhill falls, also known as bophill falls or Pangtumai falls, is located on the outskirts of Dawki, India and Bangladesh. Its universal quality attracts visitors. It is known as pangtumai waterfalls in Bangladesh. Pangtumai is a charming town in the Sylhet area. It is set up in north-east India. To begin, you must go to Shillong from anywhere in India. At that point, you may take a taxi to Borhill Falls. Then there’s the benefit of transportation from Shillong to Dawki, and then to Borhill Falls. It is not difficult to get there from Bangladesh. You must travel to the tamabil outskirts of Sylhet from anywhere in Bangladesh. Following the intersection edge, you will travel to Dawki, from where you may take a save taxi to Borhill Falls."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "6. Jaflong Zero Point"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The view of the stream crossing the international border between India and Bangladesh is worth viewing at Dawki. With this wonderful views of the Umngot River, the confined town gives spectacular viewpoints all through closures here. At 0 point, there would be Indian outskirt guards who would keep an eye out for any unexpected situations, ensuring the security of the periphery and guests. You could see Bangladesh from here, and others on the other side were enjoying the view as well. Jaflong is well-known for its stone formations and is home to the Khasi clan. Jaflong is one of the most appealing tourist destinations in the Sylhet division. It is around 60 kilometres from Sylhet town and takes about two hours to get there."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "7. Zipline In Dawki"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Dawki, which borders Bangladesh, is a champion among the most well-known undertaking sites in the north-east. Furthermore, provides experiences such as kayaking, mountain climbing, waterway boating, shake climbing, scuba diving, hiking, zip line, and outdoors. The goal is to keep individuals focused for a few days. Participate in the many effort practises on offer. Zip Line in Dawki is a business darlings distraction that gathers people groups from all over the world. This experience zone is managed by the Pioneer Adventure pack from Jarman Villa, Lower Lachumiere in Shillong, Meghalaya’s capital. A pulley strung on a link is used in zipping, also known as a zip wire, flying fox, ethereal rope slide, and airborne runway. It was intended to allow a client pulled by gravity to fly out from the top to the bottom of the inclined connection, which was typically composed of stainless steel. By gripping or attaching to the freely moving pulley. In addition, a security line was visibly added. Zip Line in Dawki is an adventure for thrill seekers."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "8. Dawki Suspension Bridge"
+    },
+    {
+      "type": "image",
+      "src": "/media/pages/Dawki-Shnongpdeng-Camping-1-kaga.jpg",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The Dawki Bridge is the main attraction here, other from the incredible common grandeur and calm. It is a suspension bridge across the Umngot River that also serves as a location from where all voyagers may appreciate some spectacular all-around viewpoints. The emerald hue of the Dawki stream is the primary appeal of the location, and Dawki tourism has flourished in recent years. On the Dawki/Umngot canal, the Dawki hanging span is being expanded. It is a suspension bridge built by the British in 1931. The Umngot canal, on which this scaffold is built, is well-known for its clean and pure water. This is work along the India-Bangladesh border and provides access to Dawki town. Under the scaffold, sailing in the clean Umngot river."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "9. Mawshun Cave"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The Cave is approximately 680 m east of the gathering at Lelad, but 100 m lower. It is a dendritic ace stream give in that serves as an authority for several channels and depletes the zone east of Lelad. The uninviting path in the centre of the stones leads to a 5 m pot that descends into a nice, clean-washed stream section, prompting a 24 m profound pitch. Both upstream and downstream, the stream portion grows in size, with the downstream entrance being 12 m by 10 m. The offer contains a couple very all-around enhanced abnormal state components. It is a magnificent buckle arrangement measuring 3339 m in length."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "10. Dainthlen Falls"
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/Dainthlen-Falls-3-kaga.jpg",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "A roadway to one side just before reaching Sohra leads to the falls, which are 5 kilometres distant. The waterfall was named for a Thlen, or enormous snake, that remained in submission. According to legend, the general populace smashed the serpent in order to be free of its dreadful dominion. The Dain-thlen Waterfalls are located near where the Thlen was murdered. Guests are drawn to the depiction of the Thlen, the image of ravenousness, corruption, and shrewdness, in normal shake carvings of the episode. Water runs between the two boulders and the tumbling waterfall, creating a stunning scene in the midst of a heavy thunderstorm."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "11. Rappelling In Dawki"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The mountains surrounding the Umgnot River provide an ideal setting for adventurous activities like as shake climbing and rappelling. The uncharted objective Dawki isn’t famed for its obvious splendour, yet it does provide such an experience. The steep slopes and vibrations make it a great location for rappelling down the stream’s banks. Look down to see the statures and press your breaking points to defeat those stones. It is said to be the most visited and visited place in the district. You may come here to see your relatives, friends, and family members."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Dawki Day Tours"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Scuba Diving in Meghalaya",
+          "href": "/tours/scuba-diving-in-meghalaya/",
+          "images": [],
+          "duration": "",
+          "price": "₹3,200",
+          "lines": [
+            "45 min"
+          ]
+        },
+        {
+          "title": "Paragliding in Nongjrong",
+          "href": "/tours/paragliding-in-nongjrong/",
+          "images": [
+            "/media/home/Paragliding-Unsplash-1-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": [
+            "30 Mins"
+          ]
+        },
+        {
+          "title": "Bungee Jumping in Meghalaya",
+          "href": "/tours/bungee-jumping-in-meghalaya/",
+          "images": [
+            "/media/home/Bungee-Jumping-in-Meghalaya.jpg"
+          ],
+          "duration": "",
+          "price": "₹3,000",
+          "lines": [
+            "30 Mins"
+          ]
+        },
+        {
+          "title": "Cliff Jumping in Dawki, Shnongpdeng",
+          "href": "/tours/cliff-jumping-in-dawki-shnongpdeng/",
+          "images": [
+            "/media/home/dawki-river-3-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "₹400",
+          "lines": [
+            "20 min"
+          ]
+        },
+        {
+          "title": "Zip Lining in Dawki, Meghalaya",
+          "href": "/tours/zip-lining-in-dawki-meghalaya/",
+          "images": [
+            "/media/home/Shnongpdeng-1-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "₹500",
+          "lines": [
+            "15 min"
+          ]
+        },
+        {
+          "title": "Kayaking in Dawki, Shnongpdeng Meghalaya",
+          "href": "/tours/kayaking-in-dawki-shnongpdeng-meghalaya/",
+          "images": [
+            "/media/home/Shnongpdeng-Kayaking-1-kaga.jpg"
+          ],
+          "duration": "1 hour",
+          "price": "₹500",
+          "lines": []
+        },
+        {
+          "title": "Snorkeling in Dawki, Shnongpdeng Meghalaya",
+          "href": "/tours/snorkeling-in-dawki-shnongpdeng-meghalaya/",
+          "images": [],
+          "duration": "1 hour",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Safari Booking at Kaziranga National Park",
+          "href": "/tours/elephant-and-jeep-safari-at-kaziranga-national-park/",
+          "images": [
+            "/media/home/Kaziranga-national-park-4-kaga.jpg"
+          ],
+          "duration": "1-2 hours",
+          "price": "₹1,000",
+          "lines": []
+        },
+        {
+          "title": "Jeep Safari at Kaziranga National Park",
+          "href": "/tours/jeep-safari-at-kaziranga-national-park/",
+          "images": [
+            "/media/home/Kaziranga-national-park-5-kaga.jpg"
+          ],
+          "duration": "1-2 hours",
+          "price": "₹1,000",
+          "lines": []
+        },
+        {
+          "title": "Elephant Safari Booking at Kaziranga National Park",
+          "href": "/tours/elephant-safari-at-kaziranga-national-park/",
+          "images": [
+            "/media/home/Kaziranga-National-Park-1-kaga.jpg"
+          ],
+          "duration": "1-2 hours",
+          "price": "₹1,500",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "12. Boating On Umngot River"
+    },
+    {
+      "type": "image",
+      "src": "/media/home/dawki-river-5-kaga.jpg",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The Umngot River boat trip is an unforgettable experience. The stream winds through the surrounding mountains, and the clear water creates an illusion of the pontoon soaring all about. You must experience the joys of neighbouring vessel journeys with local anglers surrounded by breathtaking natural perfection and pleasant stable of the canal stream. In any event, the excursion was still worthwhile with all the greenery around, the waterway itself, the little waterfalls augmenting the stream, and the suspension bridge to cap it all off. A ride on the watercraft with your feet dangling out into the water adds to the experience."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "13. Kayaking In Umgnot River"
+    },
+    {
+      "type": "image",
+      "src": "/media/home/Shnongpdeng-Kayaking-1-kaga.jpg",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Characteristic greatness necessitates experience, and Dawki possesses this challenging recreational outdoors movement. Kayaking is another exciting Umgnot River sport. Despite the fact that the water here is more calmer and the kayaking has a lower level of difficulty. This location is perfect for learners since it provides a safe environment as well as an engaging experience. Kayaking is the only way to enjoy Dawki’s riverfront. Rejuvenation and relaxation in the midst of nature are unmistakable signs that you have arrived in Incredible India. By gripping or attaching to the freely moving pulley. In addition, a security line was visibly added."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "14. Visit Mawlynnong"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Mawlynnong, Asia’s cleanest hamlet, is also located in this area. Despite human settlement, the place’s nooks and crannies only convey the essence of Nature and cleanliness. You can feel the scene as soon as you go inside. Before entering the town, there is a checkpoint where the locals themselves offer a ticket because they are in charge of the upkeep. As a result, the money collected from tourists goes directly to the village’s development fund. Inside, there are several restaurants and stores. If you want to bring a memento home with you, this market for local handcrafted items is the place to be. And don’t forget to haggle."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "15. Visit Bangladesh Border"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Visit the international boundary between India and Bangladesh, which is only a few metres from the Umngot River. You do not need authorization to visit the border. It is utterly devoid of everything."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "16. Visit the Famous Living Root Bridge in Mawlynnong"
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/Living-Root-Bridge-1-Mawlynnong-kaga.jpg",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Another natural marvel here is the Living root bridge, which is about 500 years old. The suspension bridge is made entirely of natural materials. When it comes to Mother Nature, the locals are extremely careful. To get to the bridge, one must trek down an uneven and steep trail. It is advised that if you have any respiratory difficulties, you should avoid the downward walk. There are additional wonders waiting on the list if you have time. The trek to the Double-decker bridge and the Mawsmai limestone cave are not to be missed. If the live root bridge in Mawlynnong confuses you, the Double decker root bridge and, especially, the Rainbow Falls will. The double-decker root bridge trip is best done in the winter; otherwise, the journey might be dangerous due to the slick surface and toxic insects during storms. You must hire a guide for INR 600 for round-trip transportation. It is quite dangerous to explore alone without assistance because there are no signs for instructions, which may cause confusion in the deep forest. It’s better to take a guide than to get lost."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "17. Rock Climbing"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Seekers might completely satisfy their need for adrenaline by experiencing it. Rappelling down boulders to reach the stream’s banks are ideal activities for the steep slopes and unsteady terrain. The exhilaration of rock climbing compels one to conquer mountains and explore what lies beneath them. Dawki rock climbing is not tough because there are various fissures on the outside that may be exploited to help in climbing. The scenery is breathtaking and full of natural beauty, which adds to the whole experience. Every morning, shared transportation is provided from Shillong’s Barabazar to the border gate in Dawki. There is also a bus service from Shillong, which is around seventy kilometres and takes forty-three minutes. In terms of the exercise, competent trainers are on hand to offer the required directions and assure everyone’s safety. Don’t be concerned if this is your first time participating in a rock climbing activity; simply follow the guidelines and have fun. The minimum age for this sport is eleven years old. Furthermore, the adventurer’s maximum weight should be ninety kilos and should not be exceeded. One safety line should be linked to the harness of the specific activity and should last for roughly twenty to twenty-five minutes."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Popular Dawki Honeymoon Tour Packages"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Enchanting Meghalaya Tour",
+          "href": "/tours/enchanting-meghalaya-tour/",
+          "images": [
+            "/media/home/Umiam-Lake-7-kaga.jpg"
+          ],
+          "duration": "10 Days/9 Nights",
+          "price": "₹37,100",
+          "lines": []
+        },
+        {
+          "title": "8 Days Meghalaya Holiday Tour",
+          "href": "/tours/8-days-meghalaya-holiday-tour/",
+          "images": [
+            "/media/home/Umiam-lake-1-kaga.jpg"
+          ],
+          "duration": "8 Days/7 Nights",
+          "price": "₹29,250",
+          "lines": []
+        },
+        {
+          "title": "Mesmerizing Assam and Meghalaya Tour",
+          "href": "/tours/mesmerizing-assam-and-meghalaya-tour/",
+          "images": [
+            "/media/home/dawki-river-6-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Mesmerising 7 Days Assam Meghalaya Tour",
+          "href": "/tours/mesmerising-7-days-assam-meghalaya-tour/",
+          "images": [
+            "/media/home/scenic-mountains-meghalaya-1-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,380",
+          "lines": []
+        },
+        {
+          "title": "Romantic Meghalaya Tour",
+          "href": "/tours/romantic-meghalaya-tour/",
+          "images": [
+            "/media/home/Umngot-River-1-kaga.jpg"
+          ],
+          "duration": "6 Days/5 Nights",
+          "price": "₹19,650",
+          "lines": []
+        },
+        {
+          "title": "Splendid Shillong Cherrapunji Tour",
+          "href": "/tours/splendid-shillong-cherrapunji-tour/",
+          "images": [
+            "/media/home/dawki-river-4-kaga.jpg"
+          ],
+          "duration": "6 Days/5 Nights",
+          "price": "₹21,800",
+          "lines": []
+        },
+        {
+          "title": "Romantic Shillong Cherrapunji Tour",
+          "href": "/tours/romantic-shillong-cherrapunji-tour/",
+          "images": [
+            "/media/home/wei-sawdong-falls-3-kaga.jpg"
+          ],
+          "duration": "6 Days/5 Nights",
+          "price": "₹21,430",
+          "lines": []
+        },
+        {
+          "title": "Shillong Cherrapunji Honeymoon Tour",
+          "href": "/tours/shillong-cherrapunji-honeymoon-tour/",
+          "images": [
+            "/media/home/Wei-Sawdong-Falls-4-kaga.jpg"
+          ],
+          "duration": "5 Days/4 Nights",
+          "price": "₹17,600",
+          "lines": []
+        },
+        {
+          "title": "Meghalaya Adventure Honeymoon Tour",
+          "href": "/tours/meghalaya-adventure-honeymoon-tour/",
+          "images": [
+            "/media/home/Double-Decker-5-kaga.jpg"
+          ],
+          "duration": "5 Days/4 Nights",
+          "price": "₹17,500",
+          "lines": []
+        },
+        {
+          "title": "5 Days Meghalaya Offbeat Tour",
+          "href": "/tours/meghalaya-offbeat-tour/",
+          "images": [
+            "/media/home/mawphlang-sacred-forest-kaga-1.jpg"
+          ],
+          "duration": "5 Days/4 Nights",
+          "price": "₹17,520",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "18. Zip Lining Activity"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "With this sport, you may have one of the best times of your life while zip lining over the Umngot River and taking in some of the most spectacular vistas of the Jaintia Hills. The seabed will also be palpable. During the ten to twelve minute exercise, a sequence of highly strong wires or zip lines connected by a harness and pulley will be dropped. Roll the wire down 300 feet above the river’s level. The excursion, with its surrounding natural beauty and 560-metre wire, will definitely give you shivers. These activities will be supervised by experts and trainers with vast expertise, ensuring that participants have a fear-free, secure, and pleasurable time flying downhill. Every morning, public and private transportation of various types is provided from Shillong’s Barabazar to the border post at Dawki. Only anyone above the age of eleven and weighing a maximum of ninety kilos are authorised to engage in this sport. Close to the action point, there are four trial or changing rooms."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "19. Photography"
+    },
+    {
+      "type": "image",
+      "src": "/media/pages/meghalaya-mountains-1-kaga.jpg",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Before you reach to Dawki and start down the steps, you’ll have a breathtaking overview of all you’ll be experiencing. Make a photograph of the moment to save it as an eternal memory. If your camera is water proof, don’t forget to take spectacular underwater shots of the Dawki River. The water of the Dawki River is so clean that you can see through it. The sole reason most tourists come to Dawki River is to photograph its stunning purity.A connecting bridge across the Dawki River must be climbed. This is a fantastic view location for individuals who do not have access to a drone camera. Visitors are not required to pay an entry fee to photograph from the air from this connecting bridge. Dawki River provides it for free."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "20. Experience the beautiful Sunset Period"
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/Shillong-Sunset-View-1-kaga.jpg",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Witness the spectacular sunset views, which are worthy of being immortalised in beautiful images. Visitors may obtain airborne images of the gorgeous woods and indigenous settlements visible from this vantage point. The roads that lead to Dawki provide a clear picture of this naturalist’s haven. Tourists may appreciate this breathtaking vista and, of course, photograph this great experience to cherish at any time. A location where the sky will change colour, similar to what one may see at a beach. Yellow to orange, then orange turns maroon, and finally the sun sets. Imagine all of this being time-lapsed. The film, which was captured during a thirty-five minute time lapse, defies explanation."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "21. Interconnect with Locals"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Experiment with novel foods, new settings, unexpected delays, and language issues when travelling to go out of your comfort zone. Meeting new people is another way to push oneself when travelling. Meeting locals is the only practical way to completely immerse yourself in a new language and culture when travelling. Chatting with realistic people will educate you more than reading a handbook or even utilising the internet. Building friendships while on the road is a great way to gain possibilities. This is especially important if you are travelling alone in order to have a more unique, individual adventure. Most people understand that you may not be aware of them, but making the effort to investigate social stigmas before travelling to another country can help you avoid difficulty. You can uncover chances for yourself by getting out and meeting new acquaintances that you would not have discovered if you had kept your mouth shut. Get over your fear and start talking."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "22. Fishing at Dawki River"
+    },
+    {
+      "type": "image",
+      "src": "/media/pages/Dawki-River-7-kaga.jpg",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Because there are fish in the river, tourists are allowed to take anything they like. That is something that many of the locals do. Fishing is another pastime you might want to try while you’re there, especially if you’re patient or just love it. The most successful way of catching a fish is with locally made fishing poles made of bamboo and thread. Because the water is so clear and the fish are so visible, anyone can catch fish here. It is an experience that not everyone will be able to have. The primary economic drivers for the inhabitants are fishing and tourism.It is probable that the fish caught in the Dawki River is so delicious and easily accessible because there is no pollution. Each evening, native ladies, children, teens, and elderly relax on the river with fishing poles in their hands. indulging in a profitable pastime A stunning sight to behold and a memory to cherish, the olive green sea filled with fishing boats lasts a lifetime."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "23. Cliff Skipping in Umngot River"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Boating on this river is inadequate. When the water is this pure and gorgeous, anyone would want to swim. In any case, you will be given a life jacket to wear while on the watercraft. There are several towering cliffs surrounding the river. Simply come to a halt on either side of the boat, mount the bluff, and then plunge into the water. This will be one of your most daring deeds along the journey, making it the most satisfying adventure. One of the things travellers are encouraged to verify is the quality of the life vests. Additionally, keep the vest in place when jumping.Fearing that the impact would cause the vest to separate from the body. Also, go to the suitable cliff jump spot. Hop and dive from eight, fourteen, and twenty-two feet in crystal clear water. The agent will accompany the participant to the place of the activity as soon as they arrive on Shnongpdeng island. Before entering the water, specialists will provide instruction and provide all essential equipment. If that is not enough, those who cannot swim are also offered the option to participate in the sport while keeping serious safety considerations in mind. The underwater dive into the shimmering sea will be part of this experience. Because it is apart from the city, it provides an exciting recollection.This activity is only open to persons who are at least eleven years old."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Travel Guides"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Things to do in Shillong",
+          "href": "/things-to-do-in-shillong/",
+          "images": [
+            "/media/home/Umiam-Lake-7-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Guwahati To Shillong- A Complete Travel Guide",
+          "href": "/guwahati-to-shillong/",
+          "images": [
+            "/media/home/krang-suri-falls-10-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Shillong Tourism",
+          "href": "/shillong-tourism/",
+          "images": [
+            "/media/tours/Police-Bazar-2-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Places to Visit in Shillong",
+          "href": "/places-to-visit-in-shillong/",
+          "images": [
+            "/media/tours/Shillong-Sunset-View-1-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently Asked Questions on Things to do in Dawki"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "1. What Makes Dawki So Famous?",
+          "answer": [
+            {
+              "text": "Aside from the natural beauty, it is also minerally gifted. It features a coal mine and limestone reserves, making it an international trade center for India and Bangladesh. Dawki, on the other hand, boasts of having a road that connects it straight to the opposite side of Bangladesh. The Umngot River in Dawki is spectacular with its crystal clear water, which allows one can see the rock bed beneath. Furthermore, the river acts as a fishing area for both countries. The Dawki Suspension Bridge, erected by the British in 1932 and suspended over the river, begs to be photographed. To get to the major river point, one must cross the bridge."
+            }
+          ]
+        },
+        {
+          "question": "2. What is the best season to visit Dawki?",
+          "answer": [
+            {
+              "text": "Dawki may be visited all year, however the winter and summer seasons from November to May are the finest times to discover its great natural beauty. This is the time of year when the weather is most nice and suitable for sightseeing. Monsoon brings severe rain to Dawki, and it is best to avoid visiting during the peak monsoon season since heavy rain can cause landslides and road bottlenecks."
+            }
+          ]
+        },
+        {
+          "question": "3. What are the top 3 destinations to visit in Dawki?",
+          "answer": [
+            {
+              "text": "➤Umngot River ➤Jaflong Zero Point ➤Burhill Falls There are various more "
+            },
+            {
+              "text": "places to visit in Dawki",
+              "href": "/places-to-visit-in-dawki/"
+            },
+            {
+              "text": " for tourists to explore and enjoy."
+            }
+          ]
+        },
+        {
+          "question": "4. What are some adventurous activities to do in Dawki?",
+          "answer": [
+            {
+              "text": "There are various activities tourists can take up while on their Dawki trip. Some of the must-do activities are: ➤"
+            },
+            {
+              "text": "Snorkelling",
+              "href": "/tours/snorkeling-in-dawki-shnongpdeng-meghalaya/"
+            },
+            {
+              "text": " ➤"
+            },
+            {
+              "text": "Kayaking",
+              "href": "/tours/kayaking-in-dawki-shnongpdeng-meghalaya/"
+            },
+            {
+              "text": " ➤"
+            },
+            {
+              "text": "Cliff Jumping",
+              "href": "/tours/cliff-jumping-in-dawki-shnongpdeng/"
+            }
+          ]
+        },
+        {
+          "question": "5. How many days are enough to explore Dawki?",
+          "answer": [
+            {
+              "text": "In order to explore Dawki completely, visitors atleast require 3-4 days to completely get soaked in the charm of Dawki and explore various thrilling activities. Visitors can explore our various "
+            },
+            {
+              "text": "Dawki tour packages ",
+              "href": "/dawki-tour-packages/"
+            },
+            {
+              "text": "which are curated considering the comfort of the travellers."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

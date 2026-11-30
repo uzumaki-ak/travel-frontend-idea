@@ -1,0 +1,75 @@
+{
+  "url": "/contact-us/",
+  "key": "contact-us",
+  "template": "default",
+  "seo": {
+    "title": "Contact Us - Kajaawa",
+    "description": "Kajaawa is an online platform for shared taxi and cabs booking along with planning for tour packages.",
+    "canonical": "/contact-us/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  },
+  "hero": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Contact Us"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "For your bookings or any query related to our service, feel free to contact us at:"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Name",
+          "bold": true
+        },
+        {
+          "text": ": Kajaawa Tours and Cabs"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Sales/Support: ",
+          "bold": true
+        },
+        {
+          "text": " 6033114867"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Email: ",
+          "bold": true
+        },
+        {
+          "text": "info@kajaawa.com"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Address:",
+          "bold": true
+        },
+        {
+          "text": " Lumdiengjri Road, Garikhana, Shillong, Meghalaya 793002"
+        }
+      ]
+    }
+  ]
+}

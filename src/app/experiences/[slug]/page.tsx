@@ -21,7 +21,6 @@ import { SectionNav, type SectionLink } from "@/features/experiences/section-nav
 import { StickyTicket } from "@/features/experiences/sticky-ticket";
 import { TagGroups } from "@/features/experiences/tag-groups";
 import { SiteShell } from "@/features/site-chrome/site-shell";
-import { taxiTagGroup } from "@/features/site-chrome/taxi-tags";
 import { JsonLd } from "@/ui/json-ld";
 import { Rail } from "@/ui/rail";
 
@@ -113,7 +112,7 @@ export default async function ExperiencePage({ params }: PageProps<"/experiences
 
       {tagGroups.length ? (
         <div className="wrap py-20 md:py-24">
-          <TagGroups groups={[...tagGroups, taxiTagGroup()]} />
+          <TagGroups groups={tagGroups} />
         </div>
       ) : null}
 

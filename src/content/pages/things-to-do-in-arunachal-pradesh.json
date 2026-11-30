@@ -1,0 +1,633 @@
+{
+  "url": "/things-to-do-in-arunachal-pradesh/",
+  "key": "things-to-do-in-arunachal-pradesh",
+  "template": "multi-template",
+  "seo": {
+    "title": "Things to do in Arunachal Pradesh | Kajaawa",
+    "description": "Arunachal Pradesh is widely known for its adventure tourism, pilgrimage tourism, heritage tourism and wildlife tourism.",
+    "canonical": "/things-to-do-in-arunachal-pradesh/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  },
+  "hero": {
+    "src": "/media/pages/arunachal-pradesh-unsplash-1-cvimg.jpg",
+    "alt": "arunachal pradesh"
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Things to do in Arunachal Pradesh"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Things to do in Arunachal Pradesh"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Arunachal Pradesh is also known as “the Paradise of the Botanists”. It became a state on February 20, 1987. The state touches the border of Assam and Nagaland. It is the 14th largest state with an area of 83,743 sq Km/- and 27th by population. The capital city is Itanagar and the largest city is also Itanagar. Total no. of the population of Arunachal Pradesh is 13, 82,611. Until 1972, it was the Northeast Frontier Agency (NEFA). On January 20, 1972, it became a Union Territory and was named Arunachal Pradesh. The first general election of the congregation was held in February 1978. provinces are divided into 16 districts. The provincial capital is Itanagar in the Papum Pala district. Itanagar is named after Ita Fort, which means a brick fortress built in the 14th century. And you all will be astonished to know that Arunachal Pradesh is mentioned in the Kalika Purana and Mahabharata texts. This place is the Prabhu Mountains of Purana. Also, Here the sage Parashuram atoned for his sins, the sage Vyasa meditated, King Vismaka established his kingdom, and Lord Krishna married his wife Rukmini. Archaeological sites scattered throughout Arunachal Pradesh testify to its rich cultural heritage."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Popular Arunachal Pradesh Packages"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Amazing Meghalaya Assam and Arunachal Pradesh Tour",
+          "href": "/tours/amazing-meghalaya-assam-and-arunachal-pradesh-tour/",
+          "images": [
+            "/media/home/Laitlum-Canyons-5-kaga.jpg"
+          ],
+          "duration": "13D/12N",
+          "price": "33,000",
+          "lines": []
+        },
+        {
+          "title": "Enchanting Meghalaya Tour",
+          "href": "/tours/enchanting-meghalaya-tour/",
+          "images": [
+            "/media/home/Umiam-Lake-7-kaga.jpg"
+          ],
+          "duration": "10D/9N",
+          "price": "37,100",
+          "lines": []
+        },
+        {
+          "title": "10 Days Mesmerizing Assam Tour",
+          "href": "/tours/10-days-mesmerizing-assam-tour/",
+          "images": [
+            "/media/home/Kaziranga-national-park-4-kaga.jpg"
+          ],
+          "duration": "10D/9N",
+          "price": "38,750",
+          "lines": []
+        },
+        {
+          "title": "Majestic 10 Days Meghalaya Tour",
+          "href": "/tours/majestic-10-days-meghalaya-tour/",
+          "images": [
+            "/media/home/wei-sawdong-falls-2-kaga.jpg"
+          ],
+          "duration": "10D/9N",
+          "price": "37,000",
+          "lines": []
+        },
+        {
+          "title": "Amazing Meghalaya Tour",
+          "href": "/tours/amazing-meghalaya-tour/",
+          "images": [
+            "/media/home/dawki-river-5-kaga.jpg"
+          ],
+          "duration": "9D/8N",
+          "price": "33,100",
+          "lines": []
+        },
+        {
+          "title": "9 Days Meghalaya Assam Arunachal Tour Package",
+          "href": "/tours/9-days-meghalaya-assam-arunachal-tour-package/",
+          "images": [
+            "/media/home/Seven-Sisters-Falls-3-kaga.jpg"
+          ],
+          "duration": "9D/8N",
+          "price": "29,100",
+          "lines": []
+        },
+        {
+          "title": "8 Days Tour of Meghalaya and Arunachal Pradesh",
+          "href": "/tours/8-days-tour-of-meghalaya-and-arunachal-pradesh/",
+          "images": [
+            "/media/home/Seven-Sisters-Falls-4-kaga.jpg"
+          ],
+          "duration": "8D/7N",
+          "price": "25,700",
+          "lines": []
+        },
+        {
+          "title": "8 Days Meghalaya Holiday Tour",
+          "href": "/tours/8-days-meghalaya-holiday-tour/",
+          "images": [
+            "/media/home/Umiam-lake-1-kaga.jpg"
+          ],
+          "duration": "8D/7N",
+          "price": "29,250",
+          "lines": []
+        },
+        {
+          "title": "Mesmerising 7 Days Assam Meghalaya Tour",
+          "href": "/tours/mesmerising-7-days-assam-meghalaya-tour/",
+          "images": [
+            "/media/home/scenic-mountains-meghalaya-1-kaga.jpg"
+          ],
+          "duration": "7D/6N",
+          "price": "25,380",
+          "lines": []
+        },
+        {
+          "title": "Guwahati Kaziranga Shillong Cherrapunji Tour Package",
+          "href": "/tours/guwahati-kaziranga-shillong-cherrapunji-tour-package/",
+          "images": [
+            "/media/home/Kaziranga-national-park-4-kaga.jpg"
+          ],
+          "duration": "7D/6N",
+          "price": "25,330",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Travel Guides"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Places to Visit in Shillong",
+          "href": "/places-to-visit-in-shillong/",
+          "images": [
+            "/media/home/Laitlum-Canyons-1-kaga.jpeg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Things to do in Shillong",
+          "href": "/things-to-do-in-shillong/",
+          "images": [
+            "/media/home/Umiam-Lake-7-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Guwahati To Shillong- A Complete Travel Guide",
+          "href": "/guwahati-to-shillong/",
+          "images": [
+            "/media/home/krang-suri-falls-10-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Shillong Tourism",
+          "href": "/shillong-tourism/",
+          "images": [
+            "/media/tours/Police-Bazar-2-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Things to do in Arunachal Pradesh"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "THE GOLDEN PAGODA"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The Golden Pagoda of Arunachal Pradesh is located on a 20-hectare site in the Namsai district of Arunachal Pradesh. The pagoda is also called Kom Kham, a word in the Khamti language. This Burmese style Buddhist temple opened in 2010. Chonamain, a former Arunachal Pradesh official, said he spent nearly 3 lakhs rupees to build the pagoda on land provided by the Arunachal state government. Kongmu Kham is in the process of opening an attractive international center in India in Tripinak. The World Treasury Fund is working to make this a reality. If you want to experience the quintessential, He Golden Pagoda, you must visit it during the Katina Festival. It is the biggest annual festival and is famous for Golden Pagoda. Every year many Thai Buddhist monks participate in the sacred festival. When you visit the pagoda, you will see a Buddha statue. It was kept in the Bovonniwet Vihara temple and was later given to the pagoda by order of Bhumibol Adulyadej. Thai monks also created a money tree to access the Golden Pagoda. Enter the temple and fill your life with holy feelings."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "WORLD WAR 2 CEMETERY"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Located in Chanlan district of Arunachal Pradesh, World War II Cemetery is also commonly known as Jayranpur Cemetery. The cemetery is located on Ledo Road, about 25 km from Pansau Pass on the Indian Myanmar border. Jayranpur Cemetery or World War II Cemetery in Arunachal Pradesh is a burial place for around 1,000 soldiers killed in World War II between 1942 and 1945. It is the largest military cemetery in Northeast India. The tombs belong to Chinese, Kachin, Indian, British and American soldiers. The cemetery also contains the graves of soldiers who died from terrible diseases that were common during the war. The dead who were being treated at the hospital are also buried here. Here are the tombs of the warriors Adi (Abor), Mishmi and Jaintiya. The cemetery covers an area of ​​3 hectares and is located about 25 km from the Pansau Pass on the border of India and Myanmar (Burma) and the road to Ledo in Assam."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "MIAO CITY"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Miao is a beautiful city in Changlan District with beautiful hills, valleys and dense forests. These forests are heavily exploited by smugglers, making the area an important target for the plywood industry. Miao is a growing city with excellent schools, universities, government offices and several businesses. Miao is a great place for trekking and hiking through dense forests and fishing on the Noa Dehing River. The Miao and surrounding areas are mainly inhabited by the Tangxa, Xingfo and Lisu ethnic groups. The city is home to a significant number of Tibetan refugees. Some converted Christians live here. This makes Miao a cosmopolitan city with diverse cultural and religious talents. The main languages ​​spoken here are Tansa, Singpo, Assamese, Hindi and some English."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "TAWANG TOURISM"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Tawang, a beautiful land of the Monpa people, is located in the western part of the state of Arunachal Pradesh, on the border with China and Bhutan. Nestled entirely in the majestic Himalayan Mountains, the region features deep valleys and rugged terrain ranging from 3,500 to 22,500 feet. Snow-capped mountains, pleasant lakes, pleasant climate and hospitable and hospitable people always attract tourists. This magical land evokes images of breathtaking mountain scenery, secluded villages, quaint and quiet villages, magical gompa, serene lakes and enchanting mountains. The name Tawang is believed to come from the magnificent Tawang Monastery at the end of a ridge that runs along the western side of Tawang Township. “Ta” means horse and “van” means chosen horse. Legend has it that the present location of the monastery was chosen by the horse of Melag Lama Rodre Gyatso, who was looking for a suitable place to build the monastery but could not find a suitable one. So, he finally decided to instill leadership. When he finished his prayer and opened his eyes, he found words missing. So exhausted he went to find his horse and found it at the top of a hill known as Tana Mandegan where the palace of King Cala Wampo once stood. Mela Lama Rodre Gyatso considered this a good sign and started building the monastery with the help of the people. According to other sources the place came to be known as Tavan because the great treasurer Padmarinpa made tantric initiations like Kagyad and Tamdring. Ta means Tamdring and Van means beginning."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "SOAK IN THE LOCAL CULTURE AND TRADITION OF ZIRO VALLEY"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Dotted with lush rice fields and picturesque landscapes, Jiro is one of the must-see places in Arunachal Pradesh. Located at an altitude of more than 1500 m above sea level, the valley has a series of pine hills and playful streams. Jiro is also home to the unique Apatani tribe of Arunachal Pradesh. The cultural customs of these tribes not only give you an idea of ​​the country’s diversity, but you are also fascinated by the rich culture of our country. For example, a woman in this tribe practices the custom of tattooing her face, and all members of the tribe do permanent farming in the swamps of the mountainous region. One of the biggest advantages of the Giro is its four-season climate. You can plan a trip any time of year, but the most popular choice for people is in September thanks to the famous Giro music festival. Indie, fusion, funk and rock lovers flock to Jiro for one of India’s most famous music festivals. The festival aims to develop tourism in northeast India. Other popular Jiro attractions include Tallinn Fish Farm, Tully Valley Wildlife Sanctuary, Meghna Cave Temple and Siddeshwanath Temple."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ADMIRE THE BEAUTY OF THE UNIQUE MONESTERIES"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Arunachal Pradesh is considered part of Tibet. Arunachal Pradesh is home to many Tibetan monasteries and attracts visitors from all over the world. These structures showcase the rich heritage of the country as well as the mix of Indian and Tibetan cultures. Of all the monasteries in the province, the most famous ones are Tawang, Bomdira and Urgering. Tawang Monastery, the largest in India and the second largest in Asia, is a must-see for spiritual seekers. Built in 1860, it is also known as Galden Namgai Latse which means “clear night paradise”. The monastery is situated at an altitude of around 3000m which offers an impressive view of the Tawang Chu Valley. Another interesting monastery in the state is the Bomdila Monastery. Built around 1965, this temple is believed to be a replica of a southern Tibetan temple. Locals refer to this monastery as Sad Ghentse, Rabgiel Ling, where people practice Mahayana Buddhism. Urgeling Monastery is located just 5 km south of Tawang and is considered the birthplace of the 6th Dalai Lama. Visit these monasteries to learn more about their culture and religion as well as experience peace and tranquility."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ENJOY THE ADVENTURE OF TREKING"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Dilan is a charming village in the West Kamen district of Arunachal Pradesh, famous for its hot springs and apple orchards. As you walk through this picturesque city, you’ll see old houses, wildlife and bridges adorned with Himalayan flags and prayer wheels. Any nature lover will be amazed by Dylan’s captivating beauty, but the city will also appeal to all who love trekking and adventure. Interestingly, this city is often regarded as a stopover by travelers wishing to visit Tawang. But if you’re looking for a surreal hiking experience, Dylan is definitely worth exploring. One of the most popular trekking routes is the route to the Sangti Valley. You can also explore the road from Dirang Dzong to Napdey village. A view of vast fields dotted with wildflowers is what you’ll see after a successful hike. Other trekking routes popular with the adventurous are the Tari Valley Trek, Ziro Path, Bondira-Seppa Path and Pasigat-Marian Path."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "GET FLIRTED BY THE SNOW OF SELA PASS"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Situated on the border of the Tawang and West Kamen regions of Arunachal Pradesh, the Sela Pass is an elevated mountain pass characterized by stunning natural beauty. The pass is located at an altitude of about 4170 m above sea level and is covered with milky white snow all year round. The pass is not only a popular tourist attraction due to its geographical importance, but also a holy place for Buddhists. The pass is surrounded by 101 lakes, adding charm to this natural wonder. Travel smoothly along the way and enjoy the beauty of the world around you. One of the most popular attractions on this pass is Serra Lake. Also known as Paradise Lake, this natural wonder turns into a frozen spectacle of ice duri of the snowy passes. A trip to Arunachal wouldn’t be complete without seeing the art of Sng the cold winter months. The serenity offered by this lake complements the elegance and beautyela Paz."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ENJOY THE LOCAL FESTIVALS OF THE ORCHID STATE"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "One of the most interesting features that distinguishes Arunachal Pradesh from other states is the unique culture and traditions practiced by the various tribes here. Each tribe has its own way of celebrating the holiday, but song and dance are the common elements that bring them together. And don’t forget the unique delicacies you can taste at this festival. The best of it can only be found in Arunachala. Enjoying tukpa and rice beer at Pasigat’s Solung festival is a unique experience. The Solung festival is celebrated by his Adi tribe in the first week of September to pray for the tribe’s prosperity and good harvest. Losar Mechuki Festival is also a unique festival in the state. Celebrated by the people of Monpa, this festival drives away evil spirits and welcomes the new year with happiness and prosperity. If you love getting to know the traditions of other cultures and learning more about your tribe, be sure to visit these local festivals when visiting Arunachal."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "VISIT THE BEST NURANANG FALLS"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Nuranang Waterfall is another scenic spot in Arunachala, offering an opportunity to explore this breathtaking natural wonder. The silvery waters of the waterfall plunge as high as 100 meters above the ground, creating a stunning contrast with the lush greenery. Yung and Bon Bon waterfalls, also known as Bon Bon waterfalls. Spending time in the tranquil nature of this waterfall is undoubtedly one of the best things to do in Arunachal Pradesh. June to November is the best time to visit this spectacular waterfall. It is close to the Tawang area and there are regular buses running between the two destinations. From nature lovers to photography enthusiasts and tranquility seekers, Nuranang Falls will not disappoint."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "SPOT SOME UNIQUE CREATURE AT NAMDAPHA NATIONAL PARK"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Namdapha National Park covers an area of ​​1985 km2 and is the third largest national park in India. Recognized as the largest reserve in the eastern Himalayas, the park is undoubtedly a hotbed of biodiversity. From rich flora and fauna to unique species like the lesser panda, Namdapha National Park has a lot to offer. Interestingly, the lesser panda is the only surviving member of the panda family and is found in only 20 of the country’s reserves. With towering mountains and fun jungle waters, Namdapa National Park offers camping, trekking and even boating. The park is located in Chanlan district of Arunachal Pradesh state and is open to the public from 8:00 to 17:00 daily. October to March is considered the perfect time to experience all the park has to offer."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "UNWIND WITH THE BEAUTIFUL SUNSET"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Sometimes we crave a break from the chaos of our hectic lives. A visit to Arunachala will not only help you explore the world away from the cacophony of city life, but it will also allow you to better connect with your spirits and experience the natural charms around you. One of them is watching the beautiful sunsets of Roing. Located near the Diwan River, Rowing is a cool and breezy place to enjoy the sunset palette. Besides admiring the colorful sunset, you can also take a boat trip through the lush forests of Loing and enjoy the natural wonders. Bhismaknagar Fort, Sally Lake, Mayudiya, Rukmini Nati, Mehao Wildlife Sanctuary and Nijubashi are some of the most popular attractions in Roing. For culture vultures and nature lovers, Roing is a treasure trove of wonderful surprises."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Popular Arunachal Pradesh Honeymoon Tour Packages"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Enchanting Meghalaya Tour",
+          "href": "/tours/enchanting-meghalaya-tour/",
+          "images": [
+            "/media/home/Umiam-Lake-7-kaga.jpg"
+          ],
+          "duration": "10D/9N",
+          "price": "37,100",
+          "lines": []
+        },
+        {
+          "title": "8 Days Meghalaya Holiday Tour",
+          "href": "/tours/8-days-meghalaya-holiday-tour/",
+          "images": [
+            "/media/home/Umiam-lake-1-kaga.jpg"
+          ],
+          "duration": "8D/7N",
+          "price": "29,250",
+          "lines": []
+        },
+        {
+          "title": "Mesmerizing Assam and Meghalaya Tour",
+          "href": "/tours/mesmerizing-assam-and-meghalaya-tour/",
+          "images": [
+            "/media/home/dawki-river-6-kaga.jpg"
+          ],
+          "duration": "7D/6N",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Mesmerising 7 Days Assam Meghalaya Tour",
+          "href": "/tours/mesmerising-7-days-assam-meghalaya-tour/",
+          "images": [
+            "/media/home/scenic-mountains-meghalaya-1-kaga.jpg"
+          ],
+          "duration": "7D/6N",
+          "price": "25,380",
+          "lines": []
+        },
+        {
+          "title": "Romantic Meghalaya Tour",
+          "href": "/tours/romantic-meghalaya-tour/",
+          "images": [
+            "/media/home/Umngot-River-1-kaga.jpg"
+          ],
+          "duration": "6D/5N",
+          "price": "19,650",
+          "lines": []
+        },
+        {
+          "title": "Splendid Shillong Cherrapunji Tour",
+          "href": "/tours/splendid-shillong-cherrapunji-tour/",
+          "images": [
+            "/media/home/dawki-river-4-kaga.jpg"
+          ],
+          "duration": "6D/5N",
+          "price": "21,800",
+          "lines": []
+        },
+        {
+          "title": "Romantic Shillong Cherrapunji Tour",
+          "href": "/tours/romantic-shillong-cherrapunji-tour/",
+          "images": [
+            "/media/home/wei-sawdong-falls-3-kaga.jpg"
+          ],
+          "duration": "6D/5N",
+          "price": "21,430",
+          "lines": []
+        },
+        {
+          "title": "Shillong Cherrapunji Honeymoon Tour",
+          "href": "/tours/shillong-cherrapunji-honeymoon-tour/",
+          "images": [
+            "/media/home/Wei-Sawdong-Falls-4-kaga.jpg"
+          ],
+          "duration": "5D/4N",
+          "price": "17,600",
+          "lines": []
+        },
+        {
+          "title": "Romantic Shillong Honeymoon Tour",
+          "href": "/tours/romantic-shillong-honeymoon-tour/",
+          "images": [
+            "/media/home/Seven-Sisters-Falls-4-kaga.jpg"
+          ],
+          "duration": "5D/4N",
+          "price": "17,650",
+          "lines": []
+        },
+        {
+          "title": "Meghalaya Adventure Honeymoon Tour",
+          "href": "/tours/meghalaya-adventure-honeymoon-tour/",
+          "images": [
+            "/media/home/Double-Decker-5-kaga.jpg"
+          ],
+          "duration": "5D/4N",
+          "price": "17,500",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Arunachal Pradesh Day Tours"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Scuba Diving in Meghalaya",
+          "href": "/tours/scuba-diving-in-meghalaya/",
+          "images": [],
+          "duration": "",
+          "price": "3500",
+          "lines": [
+            "45 min"
+          ]
+        },
+        {
+          "title": "Paragliding in Nongjrong",
+          "href": "/tours/paragliding-in-nongjrong/",
+          "images": [
+            "/media/home/Paragliding-Unsplash-1-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": [
+            "30 Mins"
+          ]
+        },
+        {
+          "title": "Bungee Jumping in Meghalaya",
+          "href": "/tours/bungee-jumping-in-meghalaya/",
+          "images": [
+            "/media/home/Bungee-Jumping-in-Meghalaya.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": [
+            "30 min",
+            "3500/-"
+          ]
+        },
+        {
+          "title": "Cliff Jumping in Dawki, Shnongpdeng",
+          "href": "/tours/cliff-jumping-in-dawki-shnongpdeng/",
+          "images": [
+            "/media/home/dawki-river-3-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "400",
+          "lines": [
+            "20 min"
+          ]
+        },
+        {
+          "title": "Zip Lining in Dawki, Meghalaya",
+          "href": "/tours/zip-lining-in-dawki-meghalaya/",
+          "images": [
+            "/media/home/Shnongpdeng-1-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "500",
+          "lines": [
+            "15 min"
+          ]
+        },
+        {
+          "title": "Safari Booking at Kaziranga National Park",
+          "href": "/tours/elephant-and-jeep-safari-at-kaziranga-national-park/",
+          "images": [
+            "/media/home/Kaziranga-national-park-4-kaga.jpg"
+          ],
+          "duration": "1-2 hr",
+          "price": "1000",
+          "lines": []
+        },
+        {
+          "title": "Jeep Safari at Kaziranga National Park",
+          "href": "/tours/jeep-safari-at-kaziranga-national-park/",
+          "images": [
+            "/media/home/Kaziranga-national-park-5-kaga.jpg"
+          ],
+          "duration": "1-2 hr",
+          "price": "1,000",
+          "lines": []
+        },
+        {
+          "title": "Elephant Safari Booking at Kaziranga National Park",
+          "href": "/tours/elephant-safari-at-kaziranga-national-park/",
+          "images": [
+            "/media/home/Kaziranga-National-Park-1-kaga.jpg"
+          ],
+          "duration": "1-2 hr",
+          "price": "1,500",
+          "lines": []
+        },
+        {
+          "title": "Kayaking in Dawki, Shnongpdeng Meghalaya",
+          "href": "/tours/kayaking-in-dawki-shnongpdeng-meghalaya/",
+          "images": [
+            "/media/home/Shnongpdeng-Kayaking-1-kaga.jpg"
+          ],
+          "duration": "1 hr",
+          "price": "500",
+          "lines": []
+        },
+        {
+          "title": "Snorkeling in Dawki, Shnongpdeng Meghalaya",
+          "href": "/tours/snorkeling-in-dawki-shnongpdeng-meghalaya/",
+          "images": [],
+          "duration": "1 hr",
+          "price": "",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently Asked Questions on Things to do in Arunachal Pradesh"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "1. Why Arunachal Pradesh is Famous for Tourism?",
+          "answer": [
+            {
+              "text": "Arunachal Pradesh is widely known for its adventure tourism, pilgrimage tourism, heritage tourism and wildlife tourism. Arunachal Pradesh’s way of life is primarily concerned with agriculture and wetland cultivation. It is also famous for its handicraft traditions such as bamboo and cane processing, weaving and basket weaving."
+            }
+          ]
+        },
+        {
+          "question": "2. What is the culture of Arunachal Pradesh?",
+          "answer": [
+            {
+              "text": "Arunachal Pradesh is home to many indigenous peoples. They are divided into three cultural groups, Monpa, who follow the Mahayana Buddhist tradition, Sherdukpeng in Tawang, and He in West Kameng District. These people are well versed in traditional crafts and are skilled in carpet making, wood carving, pottery making, jewelry making, and weaving."
+            }
+          ]
+        },
+        {
+          "question": "3. What are the famous products of Arunachal Pradesh?",
+          "answer": [
+            {
+              "text": "Bamboo shoots, luktel, pika-pila and pehak are the most famous dishes in Arunachal Pradesh.Bamboo shoots are eaten in many northeastern states, but lukter and pehak are special side dishes eaten with Arunachari’s staple meat and rice.One of Arunachala’s most famous traditional drinks is Apon or simply rice beer.This traditional home-brewed, chemical-free beer is an important part of Arunachal cuisine."
+            }
+          ]
+        },
+        {
+          "question": "4. How many days is enough for Arunachal Pradesh?",
+          "answer": [
+            {
+              "text": "If you plan to visit most of the state’s famous sights, about 8-10 days is enough to experience the beauty of Arunachal Pradesh. Your trip may be longer or shorter depending on the itinerary you choose and the activities you include in the itinerary."
+            }
+          ]
+        },
+        {
+          "question": "5. Is Arunachal Pradesh safe?",
+          "answer": [
+            {
+              "text": "Yes, Arunachal Pradesh is considered one of the safest cities in Northeast India.So you can explore everything without worrying about accidents."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

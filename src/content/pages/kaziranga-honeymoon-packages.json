@@ -1,0 +1,461 @@
+{
+  "url": "/kaziranga-honeymoon-packages/",
+  "key": "kaziranga-honeymoon-packages",
+  "template": "tour-page-template",
+  "seo": {
+    "title": "Kaziranga Honeymoon Tour Packages- 2026 | Kajaawa",
+    "description": "Visit the well-known Kaziranga National Park with one of our Kaziranga Honeymoon Tour Packages to see a variety of plant and animal species.",
+    "canonical": "/kaziranga-honeymoon-packages/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  },
+  "hero": {
+    "src": "/media/home/Kaziranga-national-park-5-kaga.jpg",
+    "alt": ""
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Kaziranga Honeymoon Tour Packages"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "One of India’s national treasures in terms of flora and fauna, Kaziranga National Park is home to the world’s biggest population of one-horned rhinos. It is situated in the Assam state of northeastern India and occupies a total area that is shared by the districts of Nagaon, Golaghat, and Karbi Anglong. Kaziranga National Park, which is about five hours’ drive from Guwahati, is the pinnacle of India’s successful animal conservation. It received the title of World Heritage Site from UNESCO in 1985. One of Assam’s most well-known tourist destinations is Kaziranga National Park, which has a total area of 430 sq. km. The one-horned rhinoceros’ natural home is the Kaziranga National Park, which has been recognised as a world heritage site."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Kaziranga Weekend Tour Package",
+          "href": "/tours/kaziranga-weekend-tour-package/",
+          "images": [
+            "/media/home/Kaziranga-national-park-4-kaga.jpg",
+            "/media/home/Kaziranga-national-park-5-kaga.jpg",
+            "/media/home/Kaziranga-National-Park-1-kaga.jpg",
+            "/media/tours/Kaziranga-National-Park-3-kaga.jpg"
+          ],
+          "duration": "2D/1N",
+          "price": "",
+          "lines": [
+            "Kaziranga",
+            "Kaziranga(1N)",
+            "The northeast region of India also referred to as the country's seven sisters are considered among the most gorgeous, endearing, and wondrous places across the globe. In addition to being the only floating national park in the world, Northeast India is also known for having the cleanest hamlet in Asia and the wettest spot on the planet. This weekend, plan a trip around the beautiful and astounding park of Kaziranga and get a glimpse of the beautiful flora and fauna that belong to this native.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing",
+            "Activities"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Meghalaya Assam Tour",
+          "href": "/tours/meghalaya-assam-tour/",
+          "images": [
+            "/media/tours/Umiam-Lake-13-kaga.jpg",
+            "/media/tours/meghalaya-road-kaga-1.jpg",
+            "/media/tours/Wards-Lake-3-kaga.jpg",
+            "/media/tours/Mawkdok-Dympep-Valley-3-kaga.jpg",
+            "/media/home/Kaziranga-National-Park-1-kaga.jpg"
+          ],
+          "duration": "6D/5N",
+          "price": "Starting From 21,400per person on twin sharing basis",
+          "lines": [
+            "Kaziranga",
+            "Shillong(2N) Kaziranga(2N) Guwahati(1N)",
+            "Meghalaya Assam Tour will cover living root bridges, cosy rainforests, green mountains, clean rivers, and breath-taking scenery. Meghalaya has a treasure of least explored nature. The foggy hills, moss and orchid plants, root bridges, terraced slopes, valleys, clean lakes, tumbling waterfalls, forests, and fascinating caverns are all part of this wonderland.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Fascinating Assam Meghalaya Tour Package",
+          "href": "/tours/fascinating-assam-meghalaya-tour-package/",
+          "images": [
+            "/media/tours/Wards-lake-1-kaga.jpg",
+            "/media/home/dawki-river-4-kaga.jpg",
+            "/media/tours/Lady-Hydari-park-4-kaga.jpg",
+            "/media/tours/Nohkalikai-Falls-3-kaga.jpg",
+            "/media/tours/Seven-Sister-Falls-1.jpg",
+            "/media/tours/mawlynnong-1-kaga.jpg",
+            "/media/home/Kaziranga-National-Park-1-kaga.jpg",
+            "/media/home/Kaziranga-national-park-5-kaga.jpg"
+          ],
+          "duration": "6D/5N",
+          "price": "Starting From 23,950per person on twin sharing basis",
+          "lines": [
+            "Kaziranga",
+            "Shillong (2N) Shnongpdeng (1N) Kaziranga (2N)",
+            "The tour to these beautiful states of northeast India is the best part. Meghalaya also known as the abode of clouds offers a tremendous number of tourist sights to visit. Stretching from the huge lavish green mountains to the big waterfalls falling majestically from a certain height, every single phenomena here is breathtaking. Also the historic state of Assam is not less. Here you can find great institutes to visit and unique parks and world renowned Natural Wild Life Park Of Kaziranga, Assam endowed with nature and many more.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Camping",
+            "Sightseeing",
+            "Activities"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "7 Days Kaziranga Meghalaya Wildlife Trip",
+          "href": "/tours/kaziranga-meghalaya-wildlife-trip/",
+          "images": [
+            "/media/home/assam-unsplash-1-kaga.jpg",
+            "/media/tours/Shillong-Peak-1-kaga.jpg",
+            "/media/home/Kaziranga-national-park-5-kaga.jpg",
+            "/media/tours/Umiam-Lake-12-kaga.jpg",
+            "/media/tours/Dainthlen-Falls-3-kaga.jpg",
+            "/media/home/Kaziranga-National-Park-1-kaga.jpg",
+            "/media/home/Seven-Sisters-Falls-3-kaga.jpg"
+          ],
+          "duration": "7D/6N",
+          "price": "Starting From 25,300per person on twin sharing basis",
+          "lines": [
+            "Kaziranga",
+            "Shillong (3N) Kaziranga (2N) Guwahati (1N)",
+            "A honeymoon package designed specifically for couples looking to freshen up in the midst of nature while exploring India's farthest reaches. Northeast India, with its rolling hills and valleys, waterfalls, culture, traditions, and life celebrations, is an adventure hunt for explorers.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Majestic Kaziranga and Meghalaya Tour",
+          "href": "/tours/majestic-kaziranga-and-meghalaya-tour/",
+          "images": [
+            "/media/home/Kaziranga-National-Park-1-kaga.jpg",
+            "/media/tours/Kaziranga-National-Park-2-kaga.jpg",
+            "/media/tours/Kaziranga-National-Park-3-kaga.jpg",
+            "/media/tours/eco-park.jpg",
+            "/media/tours/Lady-Hydari-Park-1-kaga.jpg",
+            "/media/tours/Shillong-Golf-Course-1-kaga.jpg",
+            "/media/tours/Wards-Lake-2-kaga.jpg",
+            "/media/home/Nohkalikai-Falls-1-.jpg",
+            "/media/home/Seven-Sisters-Falls-4-kaga.jpg",
+            "/media/tours/umngot-river-2-kaga.jpg",
+            "/media/home/Camping-at-Shnongpdeng-Dawki-1-kaga.jpg",
+            "/media/tours/Dawki-Shnongpdeng-Private-Camping-2-kaga.jpg"
+          ],
+          "duration": "7D/6N",
+          "price": "Starting From 25,550per person on twin sharing basis",
+          "lines": [
+            "Kaziranga",
+            "Guwahati(1N) Kaziranga(2N) Shillong(1N) +2 More",
+            "Explore Elephant Safari and Jeep Safari in the famous Kaziranga National Park of Assam and head for an experiential tour to Shillong. witness the wettest landscapes and gorgeous waterfalls of Cherrapunji. Also, go for a village tour in Mawlynnong, which is the cleanest village in Asia followed by Dawki River and camping ovenight.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Camping",
+            "Sightseeing",
+            "Activities"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Mesmerising 7 Days Assam Meghalaya Tour",
+          "href": "/tours/mesmerising-7-days-assam-meghalaya-tour/",
+          "images": [
+            "/media/tours/meghalaya-mountains-3-kaga.jpg",
+            "/media/home/Kaziranga-National-Park-1-kaga.jpg",
+            "/media/home/scenic-mountains-meghalaya-1-kaga.jpg",
+            "/media/tours/Kaziranga-National-Park-3-kaga.jpg",
+            "/media/tours/Nohkalikai-Falls-3-kaga.jpg",
+            "/media/home/Seven-Sisters-Falls-5-kaga.jpg",
+            "/media/home/Dawki-River-5.jpg",
+            "/media/tours/Elephant-Falls-1-kaga.jpg",
+            "/media/tours/Lady-Hydari-Park-1-kaga.jpg",
+            "/media/tours/Wards-lake-1-kaga.jpg",
+            "/media/tours/eco-park.jpg",
+            "/media/tours/Shillong-Golf-Course-2-kaga.jpg"
+          ],
+          "duration": "7D/6N",
+          "price": "Starting From 25,380per person on twin sharing basis",
+          "lines": [
+            "Kaziranga",
+            "Kaziranga(2N) Shillong(2N) Cherrapunji(1N) +1 More",
+            "Northeast is also known as the seven sisters of India. North is recognised for numerous things like it has the only floating national park in the world, the wettest place on earth, the cleanest village in Asia and popularly famous for its pleasant weather. In this tour you will visit the best of the places in Meghalaya like the beautiful view of Umiam Lake and witness the amazing Double Decker Root Bridge along with a visit to the cleanest village in Asia, Mawlynnong.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Camping",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Guwahati Kaziranga Shillong Cherrapunji Tour Package",
+          "href": "/tours/guwahati-kaziranga-shillong-cherrapunji-tour-package/",
+          "images": [
+            "/media/tours/umiam-lake-28-kaga.jpg",
+            "/media/home/dawki-river-4-kaga.jpg",
+            "/media/tours/Mawkdok-Dympep-Valley-1-cvimg.jpg",
+            "/media/tours/jeep-safari-kaziranga-1-kaga.jpg",
+            "/media/tours/Kaziranga-National-Park-kaga.jpg",
+            "/media/tours/kaziranga-natioanl-park-4-kaga.jpg",
+            "/media/home/Kaziranga-national-park-4-kaga.jpg",
+            "/media/tours/Elephant-Falls-1-kaga.jpg",
+            "/media/tours/Nohkalikai-Falls-3-kaga.jpg",
+            "/media/tours/mawlynnong-1-kaga.jpg"
+          ],
+          "duration": "7D/6N",
+          "price": "Starting From 25,330per person on twin sharing basis",
+          "lines": [
+            "Kaziranga",
+            "Kaziranga (1N) Shillong(1N) Cherrapunji(2N) +1 More",
+            "The northeast region of India also referred to as the country's seven sisters are considered among the most gorgeous, endearing, and wondrous places across the globe. In addition to being the only floating national park in the world, Northeast India is also known for having the cleanest village in Asia and the wettest spot on the planet. This tour visit will take you around some of the most mesmerizing and fascinating places around Assam and Meghalaya as you visit the Kaziranga National Park and witness the beauty of Cherrapunji and Mawlynnong as you travel around Shillong.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing",
+            "Activities"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Guwahati Shillong Cherrapunji Tour Package",
+          "href": "/tours/guwahati-shillong-cherrapunji-tour-package/",
+          "images": [
+            "/media/tours/seven-sister-falls-8-kaga.jpg",
+            "/media/tours/umiam-lake-20-kaga.jpg",
+            "/media/home/Kaziranga-national-park-4-kaga.jpg",
+            "/media/home/Kaziranga-National-Park-1-kaga.jpg",
+            "/media/tours/Kaziranga-National-Park-2-kaga.jpg",
+            "/media/home/Nohkalikai-Falls-1-kaga.jpg"
+          ],
+          "duration": "7D/6N",
+          "price": "Starting From 25,420per person on twin sharing basis",
+          "lines": [
+            "Kaziranga",
+            "Guwahati(2N) Kaziranga (2N) Cherrapunji(2N)",
+            "The northeast region of India also referred to as the seven sisters of the country is considered to be the most endearing, and wondrous place across the globe. In addition to being the only floating national park in the world, Northeast India is also known for having the cleanest hamlet in Asia and the wettest spot on the planet. This tour visit will take you around some of the most mesmerizing and fascinating places around Assam and Meghalaya as you visit the Kaziranga National Park and witness the beauty of Cherrapunjii as you travel around Shillong.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing",
+            "Activities"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "8 Days Tour of Meghalaya and Arunachal Pradesh",
+          "href": "/tours/8-days-tour-of-meghalaya-and-arunachal-pradesh/",
+          "images": [
+            "/media/home/Seven-Sisters-Falls-4-kaga.jpg",
+            "/media/home/Seven-Sisters-Falls-3-kaga.jpg",
+            "/media/tours/Umiam-Lake-3-kaga.jpg",
+            "/media/tours/eco-park.jpg"
+          ],
+          "duration": "8D/7N",
+          "price": "Starting From 25,700per person on twin sharing basis",
+          "lines": [
+            "Kaziranga",
+            "Shillong(2N) Kaziranga(1N) Dirang(1N) +2 More",
+            "Meghalaya Arunachal Pradesh travel packages are quite popular since they allow you to see some of the most stunningly gorgeous places in northeast India. With a world heritage recognised national park, stunning waterfalls, rising mountains, and lush valleys, this wonderful destination offers something for everyone, whether it is nature lovers, animal enthusiasts, adrenaline junkies, or tranquillity seekers. In this 8 Days tour, you will be visiting the best locations of both Meghalaya and Arunachal Pradesh.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "9 Days Meghalaya Assam Arunachal Tour Package",
+          "href": "/tours/9-days-meghalaya-assam-arunachal-tour-package/",
+          "images": [
+            "/media/tours/Lady-Hydari-Park-3-kaga.jpg",
+            "/media/home/wei-sawdong-falls-3-kaga.jpg",
+            "/media/home/Nohkalikai-Falls-1-kaga.jpg",
+            "/media/home/Seven-Sisters-Falls-5-kaga.jpg"
+          ],
+          "duration": "9D/8N",
+          "price": "Starting From 29,100per person on twin sharing basis",
+          "lines": [
+            "Kaziranga",
+            "Shillong(3N) Kaziranga(1N) Dirang(1N) +2 More",
+            "Explore the lesser-known paradise of India's North East with Kajaawa’s unique 8-day Assam Meghalaya Arunachal Tour. Exploration and travel enthusiasts will like Assam, Meghalaya, and Arunachal Pradesh. The music of the enchanting Noh KaLikai Fall may be heard here, generating waves in the lush valley of Meghalaya. Witness the amazing Monastery of Arunachal Pradesh and a visit to the very famous Kaziranga National Park. Indeed, the North East is a treasure trove of natural and man-made beauties that you can only see and feel during your 9-day trip. This is a realm of incredible beauty where you may experience purely natural beauty and inner tranquilly. So, join Kajaawa in exploring this enchanted area; we guarantee it will be a once-in-a-lifetime adventure.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Amazing Meghalaya Assam and Arunachal Pradesh Tour",
+          "href": "/tours/amazing-meghalaya-assam-and-arunachal-pradesh-tour/",
+          "images": [
+            "/media/tours/Dainthlen-Falls-4-kaga.jpg",
+            "/media/home/Seven-Sisters-Falls-5-kaga.jpg",
+            "/media/tours/Balancing-Rock-1-kaga.jpg",
+            "/media/tours/Elephant-Falls-1-kaga.jpg",
+            "/media/tours/garden-of-caves-1-kaga.jpg",
+            "/media/home/Nohkalikai-Falls-1-kaga.jpg",
+            "/media/home/Laitlum-Canyons-5-kaga.jpg",
+            "/media/tours/Lady-hydari-park-2-kaga.jpg",
+            "/media/tours/jeep-safari-kaziranga-1-kaga.jpg",
+            "/media/tours/Kaziranga-National-Park-kaga.jpg",
+            "/media/tours/kaziranga-natioanl-park-4-kaga.jpg",
+            "/media/tours/Monastry-3-kaga.jpg",
+            "/media/tours/Sela-Pass-1-kaga.jpg",
+            "/media/tours/Tawang-Monastry-2-kaga.jpg"
+          ],
+          "duration": "13D/12N",
+          "price": "Starting From 33,000per person on twin sharing basis",
+          "lines": [
+            "Kaziranga",
+            "Shillong(3N) Cherrapunji(1N) Kaziranga(1N) +5 More",
+            "Explore the lush wonders of Northeast India on a spectacular road trip to satisfy your wanderlust with this 10 days tour package. It is the region of the rising sun and lighted mountains, with snowy foggy peaks, unknown routes, and stunning colourful gompas. Enjoy the moment with an expert driver/guide familiar with the area and have beautiful recollections. Witness the fascinating waterfall that creates a song with the fall in Meghalaya's lush valley. Visit the Beautiful Tawang Monastery, the world's oldest and second biggest monastery. Witness the amazing artificial Umiam Lake in Meghalaya and visit Cherrapunji which is the wettest place on Earth. Head to the border state of Assam and Meghalaya, Bhalukpong and enjoy the best sightseeing locations of Arunachal Pradesh.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Weather in Kaziranga"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Couples who love adventures can plan their honeymoon trip to Kaziranga national park as it allows them to witness some of the endangered and heaviest creatures like rhinos, asian elephants, tigers etc along with some rare species like wild cats, indian leopards, clouded leopards, capped langur etc. Inside kaziranga there are nearly four Zones known as Central Zone, Western Zone, Eastern Zone and Burapahar zone honeymoon couples can explore all the zones with its required two safaris namely Elephant Safari and Jeep Safari. The best time recommended from kajaawa for honeymoon couples to plan their honeymoon trip to Kaziranga is in the coldest season of the year because at this time the required number of animals are more or less same in all the zones and it makes it very appropriate for a particular person to witness them. During the summer season the animals of kaziranga keep themselves near water bodies to prevent themselves from dehydration and make it difficult for its visitors to observe them."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How to Reach Kaziranga"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "By Air:",
+          "bold": true
+        },
+        {
+          "text": " Couples travelling by air, the closest domestic airport to this famous biodiversity national park will be Jorhat airport and it is situated at a distance of 75 km from the park. Guwahati International Airport is next and even a good option for couples planning to visit Kaziranga and it is located at a distance of 192 km from the wildlife sanctuary park. After your arrival at the airports you can hire a taxi which will take you to your desired location with a comfortable ride. "
+        },
+        {
+          "text": "By Train:",
+          "bold": true
+        },
+        {
+          "text": " Couples visiting Kaziranga by train , the nearest railway station will be Jorhat railway station and the second option is Guwahati railway station. From these required railway stations couples can book a cab or hire a taxi to Kaziranga National Park. The total distance from Jorhat railway station is 133 km whereas the total distance from Guwahati to Kziranga is 190 km. "
+        },
+        {
+          "text": "By Road:",
+          "bold": true
+        },
+        {
+          "text": " Couples visiting Kaziranga by road are going to have a comfortable ride as the highways that connect Kaziranga to the other states of India are well-maintained. Couples can find the entrance gate for entering this wildlife-conservation park in a village named Kohara. NH37 passes through this small village town and connects it with various big cities like Guwahat, Tezpur, Jorhat etc. to it."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently Asked Questions on Kaziranga"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "1. Mention the location of Kaziranga National Park?",
+          "answer": [
+            {
+              "text": "Kaziranga National Park is situated in the state of Assam, India and it is considered as the last unmodified area within the north-eastern side of india. Its total area covers 42,966 ha."
+            }
+          ]
+        },
+        {
+          "question": "2. Which safari is suitable for honeymoon couples?",
+          "answer": [
+            {
+              "text": "Both elephants as well as jeep safari are good at kaziranga for honeymoon couples. It is also advised to honeymoon couples that they should try both the safaris to make their honeymoon trip to Kaziranga special and memorable."
+            }
+          ]
+        },
+        {
+          "question": "3. What makes Kaziranga National Park special?",
+          "answer": [
+            {
+              "text": "Kaziranga national park serves a huge population of one-horned rhinoceros in its lap and it makes nearly ⅔ of its total population in the entire world. Apart from it it is also home to many endangered species like tigers, leopards, large cats etc. these assets makes Kaziranga National park a special place for planning a honeymoon trip."
+            }
+          ]
+        },
+        {
+          "question": "4. What mementos can I buy from Kaziranga to make my honeymoon trip to Kaziranga memorable?",
+          "answer": [
+            {
+              "text": "You can buy different-different forest products at the entrance gate of the Kaziranga National Park. You can also buy various types of mementos from the Central zone (kohara) like wooden products and local handicrafts."
+            }
+          ]
+        },
+        {
+          "question": "5. As honeymoon couples, how many zoes can we explore at kaziranga?",
+          "answer": [
+            {
+              "text": "You can explore three zones of kaziranga with a jeep namely central zone (Kohara), western zone (Bagori), eastern zone (Agaratoli) and you can explore only two zones with an elephant namely Central zone and Western zone because of the speed of the elephant."
+            }
+          ]
+        },
+        {
+          "question": "6. What time is best to plan a honeymoon trip to kaziranga?",
+          "answer": [
+            {
+              "text": "Planning a honeymoon trip to Kaziranga within November to April is recommended from kajaawa because at this time you can find moderate temperatures neither too hot nor too cold. Assam receives a heavy rainfall from June to August therefore, at this time kaziranga remains closed because of the flood water."
+            }
+          ]
+        },
+        {
+          "question": "7. For how many months Kaziranga remains closed?",
+          "answer": [
+            {
+              "text": "Kaziranga remains closed for 4-6 months, most of the time it remains closed for only four months but sometimes due to heavy rainfall and flood water it increases its time."
+            }
+          ]
+        },
+        {
+          "question": "8. Can we find hotels and resorts inside the kaziranga?",
+          "answer": [
+            {
+              "text": "Yes, staying inside the Kaziranga National Park for honeymoon couples is possible because in Central Zone (Kohara) lodges, resorts and camps are built which belong to the government and some of them are private accommodations."
+            }
+          ]
+        },
+        {
+          "question": "9. Is visiting Kaziranga for honeymoon couples worthy?",
+          "answer": [
+            {
+              "text": "For honeymoon couples who love to spend their time with nature, Kaziranga is going to be the best place for their honeymoon trip. They can spend quality time with the peace of the jungle and the beautiful sounds of twittering and chirping of birds from every side."
+            }
+          ]
+        },
+        {
+          "question": "10. Is kaziranga safe for honeymoon couples?",
+          "answer": [
+            {
+              "text": "Yes, Kaziranga National Park is totally safe for couples to plan their honeymoon trip because in the past many years nothing scary happened that can create a fear in the minds of its visitors. When couples are inside the national park they have to follow some rules for their safety like not getting down from the jeep and elephant."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

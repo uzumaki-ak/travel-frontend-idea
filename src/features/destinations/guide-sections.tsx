@@ -14,6 +14,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Destination, DestinationListing } from "@/content/destinations/schema";
 import { resolveSitePath } from "@/content/routes";
+import { attractionPath } from "@/content/destinations/slugs";
 import { experiencePath } from "@/content/experiences/slugs";
 import { formatInr } from "@/features/experiences/format";
 import { ReadMore } from "@/features/experiences/read-more";
@@ -166,6 +167,7 @@ export function MustVisit({ destination }: { destination: Destination }) {
 /** Staggered portrait row: small tall cards, every other one sits lower. Theme chips on top. */
 export function PlacesToVisit({
   name,
+  slug,
   attractions,
   themes,
   action,
@@ -173,6 +175,7 @@ export function PlacesToVisit({
   grid = false,
 }: {
   name: string;
+  slug: string;
   attractions: Destination["attractions"];
   themes: Destination["attractionThemes"];
   action?: React.ReactNode;
@@ -185,13 +188,13 @@ export function PlacesToVisit({
     key: a.name,
     themes: a.themes,
     node: (
-      <>
+      <Link href={attractionPath(slug, a.slug)} className="contents">
         <div className="relative aspect-square overflow-hidden rounded-xl bg-cloud">
           <Image src={a.image.src} alt={a.image.alt} fill sizes="(min-width: 640px) 420px, 80vw" className="object-cover transition-[scale] duration-[1.2s] ease-out-expo group-hover:scale-[1.04]" />
         </div>
         <span className="font-display text-[0.98rem] leading-snug font-semibold tracking-[-0.01em]">{a.name}</span>
         <span className="line-clamp-2 text-[0.85rem] leading-relaxed text-moss">{a.text}</span>
-      </>
+      </Link>
     ),
   }));
   return (

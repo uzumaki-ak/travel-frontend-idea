@@ -8,6 +8,7 @@
  */
 import * as Dialog from "@radix-ui/react-dialog";
 import { useRef } from "react";
+import { useBackToClose } from "@/ui/use-back-to-close";
 import { ArrowLeftIcon, CrossIcon } from "@/ui/icons";
 
 type Props = {
@@ -25,6 +26,8 @@ type Props = {
 
 export function Drawer({ open, onOpenChange, title, back, tall = false, wide = false, children }: Props) {
   const ref = useRef<HTMLDivElement>(null);
+  // Phone Back closes the drawer instead of leaving the page.
+  useBackToClose(open, () => onOpenChange(false));
   return (
     <Dialog.Root open={open} onOpenChange={onOpenChange}>
       <Dialog.Portal>

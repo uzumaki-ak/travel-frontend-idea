@@ -9,7 +9,7 @@ export function TourArchiveView() {
   const { heading, cards, perPage, loadMoreLabel } = tourArchive;
 
   return (
-    <SiteShell section="/tours/">
+    <SiteShell section="/tours/" taxiLinks>
       <section className="wrap pt-[calc(var(--header-h)+3rem)] pb-24 md:pt-[calc(var(--header-h)+5rem)] md:pb-32">
         <div className="relative mb-14 md:mb-20">
           <div

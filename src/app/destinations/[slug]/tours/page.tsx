@@ -11,7 +11,7 @@ import { DestinationHero, type Crumb } from "@/features/destinations/destination
 import { DestinationTabs, tabCounts } from "@/features/destinations/destination-tabs";
 import { StickyTabs } from "@/features/destinations/sticky-tabs";
 import { HubBrowser } from "@/features/destinations/hub-browser";
-import { Attractions, FaqWithCallback, GuideCard, HubReviews, Nearby, RouteCard, SectionHead, WhyChoose } from "@/features/destinations/hub-sections";
+import { Attractions, FaqWithCallback, GuideCard, HubReviews, Nearby, ItineraryCard, SectionHead, WhyChoose } from "@/features/destinations/hub-sections";
 import { hubStats, RAIL_ITEM, RAIL_SIZES } from "@/features/destinations/hub-stats";
 import { TourCard } from "@/features/destinations/tour-card";
 import { TravelInfo } from "@/features/destinations/travel-info";
@@ -20,7 +20,6 @@ import { EnquirySection } from "@/features/enquiry/enquiry-section";
 import { SmoothAnchor } from "@/features/experiences/smooth-anchor";
 import { TagGroups } from "@/features/experiences/tag-groups";
 import { SiteShell } from "@/features/site-chrome/site-shell";
-import { taxiTagGroup } from "@/features/site-chrome/taxi-tags";
 import { JsonLd } from "@/ui/json-ld";
 import { Rail } from "@/ui/rail";
 
@@ -71,14 +70,11 @@ export default async function DestinationToursPage({ params }: PageProps<"/desti
   // Short outings (a day or less) are "experiences".
   const experiences = listings.filter((l) => l.days === 1);
   // Multi-day tours, shortest first, drawn as their route.
-  const itineraries = listings.filter((l) => l.days > 1).sort((a, b) => a.days - b.days || a.rank - b.rank);
+  const itineraries = destination.itineraries;
   const overview = destinationPath(destination.slug);
   const seeAll = (href: string, label: string) => (
-    <Link href={href} className="group inline-flex items-center gap-2 font-display font-semibold underline decoration-mandarin decoration-2 underline-offset-[6px]">
+    <Link href={href} className="inline-flex shrink-0 items-center font-display font-semibold whitespace-nowrap underline decoration-mandarin decoration-2 underline-offset-[6px]">
       {label}
-      <span aria-hidden="true" className="transition-transform duration-500 ease-out-expo group-hover:translate-x-1">
-        →
-      </span>
     </Link>
   );
   // Highest rated first, ties broken by how many people rated them.
@@ -125,11 +121,8 @@ export default async function DestinationToursPage({ params }: PageProps<"/desti
 
       {experiences.length ? (
         <section id="experiences" aria-labelledby="experiences-title" className="flex scroll-mt-28 md:scroll-mt-36 flex-col gap-10 pt-24 pb-20 md:pt-32 md:pb-28">
-          <Rail label={`Top ${name} experiences`} heading={{ id: "experiences-title", title: `Top ${name} experiences`, action: <SmoothAnchor href="#tours" className="group inline-flex items-center gap-2 font-display font-semibold underline decoration-mandarin decoration-2 underline-offset-[6px]">
+          <Rail label={`Top ${name} experiences`} heading={{ id: "experiences-title", title: `Top ${name} experiences`, action: <SmoothAnchor href="#tours" className="inline-flex shrink-0 items-center font-display font-semibold whitespace-nowrap underline decoration-mandarin decoration-2 underline-offset-[6px]">
                 See all
-                <span aria-hidden="true" className="transition-transform duration-500 ease-out-expo group-hover:translate-x-1">
-                  →
-                </span>
               </SmoothAnchor> }}>
             {experiences.map((l) => (
               <div key={l.id} className={RAIL_ITEM}>
@@ -140,7 +133,7 @@ export default async function DestinationToursPage({ params }: PageProps<"/desti
         </section>
       ) : null}
 
-      <Attractions name={name} attractions={destination.attractions} action={seeAll(destinationSectionPath(destination.slug, "attractions"), "See all")} />
+      <Attractions name={name} slug={destination.slug} attractions={destination.attractions} action={seeAll(destinationSectionPath(destination.slug, "attractions"), "See all")} />
 
       <HubReviews name={name} rating={stats.rating} reviewCount={stats.reviews} reviews={destination.reviews} />
 
@@ -158,9 +151,9 @@ export default async function DestinationToursPage({ params }: PageProps<"/desti
       {itineraries.length ? (
         <section aria-labelledby="itineraries-title" className="flex flex-col gap-10 pt-20 md:pt-28">
           <Rail label={`${name} travel itineraries`} heading={{ id: "itineraries-title", title: `${name} travel itineraries` }}>
-            {itineraries.map((l) => (
-              <div key={l.id} className="w-[72vw] max-w-[20rem] shrink-0 snap-start sm:w-[20rem]">
-                <RouteCard listing={l} />
+            {itineraries.map((it) => (
+              <div key={it.title} className="w-[80vw] max-w-[21rem] shrink-0 snap-start sm:w-[21rem]">
+                <ItineraryCard itinerary={it} />
               </div>
             ))}
           </Rail>
@@ -197,7 +190,7 @@ export default async function DestinationToursPage({ params }: PageProps<"/desti
 
       {tagGroups.length ? (
         <div className="wrap py-20 md:py-24">
-          <TagGroups groups={[...tagGroups, taxiTagGroup()]} title={`More from ${name}`} />
+          <TagGroups groups={tagGroups} title={`More from ${name}`} />
         </div>
       ) : null}
 

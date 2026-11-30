@@ -4,6 +4,7 @@ import { MotionDirector } from "@/motion/motion-director";
 import { ContactDock } from "./contact-dock";
 import { SiteFooter } from "./site-footer";
 import { SiteHeader } from "./site-header";
+import { TaxiLinks } from "./taxi-links";
 
 /**
  * Shared page frame: skip link, header, main, footer, contact dock and the motion island.
@@ -15,6 +16,7 @@ export function SiteShell({
   section = "/",
   dockAction,
   enquiry = true,
+  taxiLinks = false,
 }: {
   children: React.ReactNode;
   section?: string;
@@ -24,6 +26,8 @@ export function SiteShell({
    * Pages with their own popup (prefilled from the page) pass false.
    */
   enquiry?: boolean;
+  /** Pages carried over from the old site keep its "Our Taxi Service" links, just above the footer. */
+  taxiLinks?: boolean;
 }) {
   return (
     <>
@@ -35,6 +39,7 @@ export function SiteShell({
       </a>
       <SiteHeader section={section} />
       <main id="content">{children}</main>
+      {taxiLinks ? <TaxiLinks /> : null}
       <SiteFooter />
       <ContactDock primary={dockAction} />
       {enquiry ? (

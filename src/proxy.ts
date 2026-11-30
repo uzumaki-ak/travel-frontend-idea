@@ -1,16 +1,19 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { legacyUrl } from "@/config/site";
 import cabBooking from "@/content/cab-booking/data.json";
+import meghalaya from "@/content/destinations/data/meghalaya.json";
 import cabIndex from "@/content/cabs/index.json";
 import cabRedirects from "@/content/cabs/redirects.json";
 import { destinationSlugs, liveDestinationSections } from "@/content/destinations/slugs";
 import { experienceSlugs } from "@/content/experiences/slugs";
 import { isServedPath } from "@/content/served-paths";
 import tourArchive from "@/content/tour-archive.json";
+import mediaManifest from "@/content/media-manifest.json";
 import tourIndex from "@/content/tours/index.json";
+import wpIds from "@/content/wp-ids.json";
 
 /**
- * Runs only on /tours/*, /cars/*, /experiences/* and /destinations/*, before rendering:
+ * Runs only on /tours/*, /cars/*, /experiences/*, /destinations/*, /places/* and top-level pages, before rendering:
  *  - redirects that the live site performs (301), to the same targets;
  *  - a real 404 status for unknown slugs (prerendered pages stream their shell
  *    before a page could call notFound(), which would leave a 200).
@@ -21,11 +24,32 @@ const knownExperiences = new Set<string>(experienceSlugs);
 const knownDestinations = new Set<string>(destinationSlugs);
 const knownPackages = new Set<string>(cabBooking.packages.map((p) => p.slug));
 const liveSections = new Set<string>(liveDestinationSections);
+const knownPlaces = new Set<string>(meghalaya.attractions.map((a) => a.slug));
 const lastPagedUrl = tourArchive.lastPagedUrl;
 const redirects = new Map<string, string>(cabRedirects.map((r) => [r.from, r.to]));
 
+const media = mediaManifest as Record<string, string>;
+
+/**
+ * Old WordPress URLs that are not pages: photos (/wp-content/uploads/…, linked from
+ * Google Images and other sites) go to the same photo here; the cab archive's page 2,
+ * and the Yoast sitemaps go to their new equivalents. Returns a path, or null.
+ */
+function wordpressTarget(pathname: string): string | null {
+  const upload = pathname.match(/^\/wp-content\/uploads\/.*\/([^/]+)$/);
+  if (upload) {
+    const name = decodeURIComponent(upload[1]!);
+    return media[name] ?? media[name.replace(/-\d+x\d+(\.[a-z]+)$/i, "$1")] ?? media[name.replace(/-scaled(\.[a-z]+)$/i, "$1")] ?? null;
+  }
+  if (/^\/cars\/page\/\d+\/?$/.test(pathname)) return "/cars/";
+  if (/^\/(?:[a-z]+-)?sitemap(?:_index)?\.xml$/.test(pathname) && pathname !== "/sitemap.xml") return "/sitemap.xml";
+  return null;
+}
+
 /** Same redirects as the live site. Returns a site path, or null. */
 function redirectTarget(pathname: string): string | null {
+  const wp = wordpressTarget(pathname);
+  if (wp) return wp;
   const exact = redirects.get(pathname.endsWith("/") ? pathname : `${pathname}/`);
   if (exact) return exact;
   const paged = pathname.match(/^\/tours\/page\/(\d+)\/?$/);
@@ -50,6 +74,13 @@ function isKnown(pathname: string): boolean {
   if (experience) return knownExperiences.has(experience[1]);
   const pkg = pathname.match(/^\/taxi-packages\/([^/]+)\/?$/);
   if (pkg) return knownPackages.has(pkg[1]);
+  const place = pathname.match(/^\/destinations\/([^/]+)\/attractions\/([^/]+)\/?$/);
+  if (place) return knownDestinations.has(place[1]) && knownPlaces.has(place[2]);
+  // Top-level pages and /places/*: only the old site's pages (and this app's own routes) exist.
+  if (/^\/[^/.]+\/?$/.test(pathname) || /^\/(places|blog)\/[^/]+\/?$/.test(pathname)) {
+    const path = pathname.endsWith("/") ? pathname : `${pathname}/`;
+    return isServedPath(path) || path === "/feed/";
+  }
   const destination = pathname.match(/^\/destinations\/([^/]+)(?:\/([^/]+))?\/?$/);
   if (destination) return knownDestinations.has(destination[1]) && (!destination[2] || liveSections.has(destination[2]));
   return true;
@@ -64,12 +95,21 @@ function publicUrl(request: NextRequest, path: string): URL {
 }
 
 export function proxy(request: NextRequest) {
-  const { pathname } = request.nextUrl;
+  const { pathname, searchParams } = request.nextUrl;
+
+  // WordPress shortlinks (/?p=37, /?page_id=37) 301 to the page, as on the old site.
+  if (pathname === "/") {
+    const id = searchParams.get("p") ?? searchParams.get("page_id");
+    const path = id ? (wpIds as Record<string, string>)[id] : undefined;
+    if (path) return NextResponse.redirect(publicUrl(request, path), 301);
+    return NextResponse.next();
+  }
 
   const to = redirectTarget(pathname);
   if (to) {
     // Pages not rebuilt yet still live on WordPress; send visitors there instead of a 404.
-    const target = isServedPath(to) ? publicUrl(request, to) : new URL(legacyUrl(to));
+    // Files (photos, sitemap) and rebuilt pages are served here.
+    const target = isServedPath(to) || /\.[a-z0-9]+$/i.test(to) ? publicUrl(request, to) : new URL(legacyUrl(to));
     return NextResponse.redirect(target, 301);
   }
 
@@ -86,7 +126,8 @@ export function proxy(request: NextRequest) {
     // own not-found route on its own port — and never built from request input.
     const target = request.nextUrl.clone();
     target.protocol = "http:";
-    target.pathname = "/__not-found__/";
+    // Two segments: no route matches it (a single segment would hit app/[page]).
+    target.pathname = "/__not-found__/404/";
     target.search = "";
     return NextResponse.rewrite(target);
   }
@@ -94,5 +135,5 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/tours/:slug/", "/tours/page/:n/", "/cars/:slug/", "/experiences/:slug/", "/destinations/:slug/", "/destinations/:slug/tours/", "/taxi-packages/:slug/", "/destinations/:slug/experiences/", "/destinations/:slug/attractions/"],
+  matcher: ["/tours/:slug/", "/tours/page/:n/", "/cars/:slug/", "/experiences/:slug/", "/destinations/:slug/", "/destinations/:slug/tours/", "/taxi-packages/:slug/", "/destinations/:slug/experiences/", "/destinations/:slug/attractions/", "/destinations/:slug/cabs/", "/destinations/:slug/attractions/:place/", "/:page/", "/places/:slug/", "/blog/:slug/", "/", "/cars/page/:n/", "/wp-content/uploads/:path*", "/((?:[a-z]+-)?sitemap(?:_index)?\.xml)"],
 };

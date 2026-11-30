@@ -1,0 +1,660 @@
+{
+  "url": "/jowai-tour-packages/",
+  "key": "jowai-tour-packages",
+  "template": "tour-page-template",
+  "seo": {
+    "title": "Jowai Tour Packages- 2026 | Kajaawa",
+    "description": "Get the best deals on our Jowai Tour Packages and visit the best places of Jowai. We also provide customized holiday trips for Jowai.",
+    "canonical": "/jowai-tour-packages/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  },
+  "hero": {
+    "src": "/media/home/Krang-Suri-1-cvimg.jpg",
+    "alt": "Krang Suri"
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "5 Best Jowai Tour Packages"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Jowai Tour Packages"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Jowai is located in the district of Jaintia Hills which is almost 66 km from Shillong City. Jowai is located 1380 meters above sea level on a plateau. Because of its elevation, the weather is pleasant and calm. There are many coal mines around Jowai, and the Jaintia Hills are rich in minerals. As a result, coal mining is the main driver of the local economy. Jowai is famous for its breathtaking beauty and for its cultural heritage, most of the places in Meghalaya offer stunning waterfalls and Jowai is one of the best places where you can witness the stunning Krang Suri Falls. Similar to Cherrapunji, Jowai takes pride in being a popular destination for scenic drives and boasting of lakes, huge open valleys, and waterfalls. The Thadlaskein Lake and Lalong Park are well-known tourist attractions, while Syntu Ksiar, located on the banks of the Myntdu River, is also a well-known Tourist spot. The annual Behdeinkhlam, Chad Sukra, and Laho Dance festivals draw a sizable number of visitors from all around India. Jowai is a comprehensive package of tourist attractions with plenty of entertainment. Visit Ialong Park, Thadlaskein Lake, and Tyrshi Falls if you want to go on picnics, sightseeing, or fishing. The longest and deepest cave in the world, Umlawan, will add a dash of adventure to your schedule. Don’t forget to buy colorful handmade mementos for your loved ones as you prepare to end your trip!"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Meghalaya Tour with Mawphlang",
+          "href": "/tours/meghalaya-tour-with-mawphlang/",
+          "images": [
+            "/media/tours/mawphlang-sacred-forest-6-kaga.jpg",
+            "/media/tours/Nartiang-Monoliths-1-kaga.jpg",
+            "/media/tours/Krang-Suri-Falls-4.jpg",
+            "/media/tours/Umiam-lake-2-kaga.jpg",
+            "/media/tours/Krang-Suri-Falls-2-kaga.jpg",
+            "/media/home/mawphlang-sacred-forest-kaga-1.jpg"
+          ],
+          "duration": "3D/2N",
+          "price": "Starting From 9,900per person on twin sharing basis",
+          "lines": [
+            "Jowai",
+            "Shillong(2N)",
+            "The Sacred Forests and many magnificent sights will be seen as part of this Shillong Travel Package. You will visit Mawphlang Sacred Village as well as the Khasi Heritage Village, which displays the people's traditional and tribal manner. See the beautiful Krang Suri Falls in Nartiang Village. You may also engage in adventure sports of Meghalaya such as kayaking and swimming. In this Shillong trip, make the most of your time.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Meghalaya Tour with Mawryngkhang Trek",
+          "href": "/tours/meghalaya-tour-with-mawryngkhang-trek/",
+          "images": [
+            "/media/tours/Mawryngkhang-Trek-1-kaga.jpg",
+            "/media/tours/Mawryngkhang-Trek-4-kaga.jpg",
+            "/media/tours/Mawryngkhang-Trek-5-kaga.jpg",
+            "/media/home/Seven-Sisters-Falls-5-kaga.jpg",
+            "/media/home/Seven-Sisters-Falls-3-kaga.jpg",
+            "/media/tours/Double-Decker-Trekking-Path-1-kaga.jpg",
+            "/media/tours/Double-Decker-3-kaga.jpg",
+            "/media/home/Double-Decker-5-kaga.jpg",
+            "/media/tours/Krang-Suri-Falls-3.jpg",
+            "/media/tours/Umngot-River-5-kaga.png"
+          ],
+          "duration": "6D/5N",
+          "price": "Starting From 21,400per person on twin sharing basis",
+          "lines": [
+            "Jowai",
+            "Shillong(2N) Cherrapunji(2N) Shnongpdeng(1N)",
+            "Meghalaya Holiday Tour gets you away from the hustle and bustle of city life and allows you to see the highlights of this magnificent state. This excursion will take you to Cherrapunji, Asia's second wettest spot. You'll also see the cleanest river in the world, the \"Umngot,\" in Shnongdpeng, and the Krang Suri Waterfalls in Jowai.To witness the wonders of nature, walk down 3000 stairs to Double Decker Root Bridge. Also, trek to the famous Bamboo trek in Mawryngkhang which is about 4 to 5 hours trek. You will visit Krang Suri Waterfalls, India's magnificent waterfall hidden within the highlands of the Jaintia Hills.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Camping",
+            "Sightseeing",
+            "Activities"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "6 Days Captivating Meghalaya Tour",
+          "href": "/tours/captivating-meghalaya-tour/",
+          "images": [
+            "/media/tours/Shillong-Peak-1-kaga.jpg",
+            "/media/home/Seven-Sisters-Falls-4-kaga.jpg",
+            "/media/tours/Dawki-Shnongpdeng-Camping-2-kaga.jpg",
+            "/media/tours/Mawlynnong-Village-1-kaga.jpg",
+            "/media/tours/krang-suri-falls-7-kaga.jpg",
+            "/media/tours/Double-Decker-3-kaga.jpg"
+          ],
+          "duration": "6D/5N",
+          "price": "Starting From 21,450per person on twin sharing basis",
+          "lines": [
+            "Jowai",
+            "Shillong (2N) Cherrapunjee (2N) Shnongpdeng(1N)",
+            "Root bridges, cosy jungles for rare animals, and pitch dark caves are all found in Meghalaya, which is surrounded by lush mountains, purest rivers, and magnificent sceneries. Meghalaya represents a culture that is both natural and gifted. This paradise has it all panoramic views of the Himalayas, foggy hills, moss and orchid plants, root bridges, terraced slopes, valleys, many lakes, tumbling waterfalls, sacred forests, and dingy, exciting caverns. This tour wrap offers you the superficial display of Meghalaya with the appealing escapes of the lakes, hill tops, valleys, forests, amazing vegetation and fauna that is untrodden.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Camping",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Majestic Cherrapunji Dawki Mawlynnong Tour",
+          "href": "/tours/majestic-cherrapunji-dawki-mawlynnong-tour/",
+          "images": [
+            "/media/tours/Seven-sister-falls-1-kaga.jpg",
+            "/media/tours/Eco-Park-2-kaga.jpg",
+            "/media/home/Nohkalikai-Falls-1-.jpg",
+            "/media/home/wei-sawdong-falls-3-kaga.jpg",
+            "/media/home/Double-Decker-5-kaga.jpg",
+            "/media/tours/double-decker-living-root-bridge-1-kaga.jpg",
+            "/media/home/Dawki-River-5.jpg",
+            "/media/tours/Krang-Suri-Falls-1-kaga.jpg",
+            "/media/tours/Shnongpdeng-Camping-4-kaga.jpg",
+            "/media/tours/Umiam-Lake-9-kaga.jpg",
+            "/media/tours/Mawkdok_kaga_4-kaga.jpg"
+          ],
+          "duration": "7D/6N",
+          "price": "Starting From 25,320per person on twin sharing basis",
+          "lines": [
+            "Jowai",
+            "Shillong(2N) Cherrapunji(2N) Shnongpdeng(1N) +1 More",
+            "This 7-day Meghalaya tour is ideal for individuals who enjoy visiting new areas and natural wonders. Shillong, Meghalaya's capital, has numerous beautiful and magnificent tourist attractions, including Ward's Lake, Lady Hydari Park, Shillong Golf Course, and the Don Bosco Museum, which reflect the local culture. You'll be seeing Cherrapunji, the world's wettest spot, with its beautiful waterfalls and tunnels. Trek to Nongriat to view the amazing Double Decker Root Bridge and the lush nature surrounding it. In Dawki, see the Indo-Bangladesh Border and the Umngot River, where you may swim. Enjoy boating on the crystal clear water, which allows you to view the riverbed. Visit Mawlynnong, Asia's cleanest hamlet, and see the incredible Balancing Rock and Living Root Bridge. Visit Jowai, which is known for its gorgeous waterfalls such as Krang Suri Falls, Tyrshi Falls, and the Nartiang Monoliths Garden. Enjoy a boat cruise on the Brahmaputra River in Guwahati.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Camping",
+            "Sightseeing",
+            "Activities"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Mesmerizing Assam and Meghalaya Tour",
+          "href": "/tours/mesmerizing-assam-and-meghalaya-tour/",
+          "images": [
+            "/media/home/dawki-river-6-kaga.jpg",
+            "/media/tours/Wards-Lake-3-kaga.jpg",
+            "/media/tours/Lady-Hydari-Park-1-kaga.jpg",
+            "/media/tours/seven-sister-falls-8-kaga.jpg",
+            "/media/tours/Mawkdok-Dympep-Valley-1-cvimg.jpg",
+            "/media/tours/Nohkalikai-Falls-3-kaga.jpg",
+            "/media/tours/Mawlynnong-Village-3-kaga.jpg",
+            "/media/home/krang-suri-falls-8-kaga.jpg"
+          ],
+          "duration": "7D/6N",
+          "price": "",
+          "lines": [
+            "Jowai",
+            "Shillong (2N) Cherrapunji (1N) Guwahati (2N) +1 More",
+            "Wonderful package for wonderful people. This is the best opportunity to visit the two of the most popular states of Northeast together. Meghalaya being the abode of clouds literally keeps up to its name. Its mesmerizing scenic beauties are enough to prove why tourists love to visit this place. Assam on the other hand, is heritage wise considered to be one of the richest among all.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Camping",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Majestic 10 Days Meghalaya Tour",
+          "href": "/tours/majestic-10-days-meghalaya-tour/",
+          "images": [
+            "/media/tours/Krang-Suri-Falls-1-kaga.jpg",
+            "/media/home/wei-sawdong-falls-3-kaga.jpg",
+            "/media/tours/mawlynnong-1-kaga.jpg",
+            "/media/tours/Dawki-River-2.jpg",
+            "/media/home/Camping-at-Shnongpdeng-Dawki-1-kaga.jpg",
+            "/media/tours/Krang-Suri-Falls-3.jpg",
+            "/media/tours/Laitlum-Canyons-6-kaga.jpg",
+            "/media/home/Laitlum-Canyons-5-kaga.jpg",
+            "/media/tours/Mawryngkhang-Trek-4-kaga.jpg",
+            "/media/home/Seven-Sisters-Falls-4-kaga.jpg",
+            "/media/home/Double-Decker-5-kaga.jpg",
+            "/media/tours/Wards-lake-1-kaga.jpg",
+            "/media/tours/Lady-Hydari-Park-3-kaga.jpg",
+            "/media/tours/Shillong-Golf-Course-3-Kaga.jpg"
+          ],
+          "duration": "10D/9N",
+          "price": "Starting From 37,000per person on twin sharing basis",
+          "lines": [
+            "Jowai",
+            "Shillong(5N) Dawki(1N) Cherrapunji(2N) +1 More",
+            "Enjoy your 10 days holiday with this majestic tour package where you will be visiting almost all the famous sites and tourist spots of Meghalaya and Shillong. Meghalaya will mesmerise you with its hills, valleys, lakes, caves, and waterfalls, which, when coupled with the lovely clouds, give it a very tranquil, attractive appearance. Visit Asia's cleanest village and take a boat ride along with the crystal clear Umngot River, where riverbeds can be seen from the water's surface. Visit the stunning Krang Suri Falls in Jowai and take in the breathtaking views of the Liatlum Canyon. The fascinating Mawryngkhang Bamboo hike will turn up your daring side. Visit Cherrapunji's spectacular waterfalls and hike to the Double Decker Root Bridge. Visit the area of the Seven Lakes, Mawphanlur, and the Nongkhnum River Island. See the famous bee farming output in the old Kongthong Village. Finally, this itinerary includes a boat excursion on the enormous Brahmaputra River as well as visits to the top locations in Shillong.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Camping",
+            "Sightseeing",
+            "Activities"
+          ],
+          "cta": "View Details"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Weather in Jowai"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Jowai enjoys a comfortable climate all year round. Bangladesh borders it in the south, and the Myntdu River encircles it on three sides. Because Jowai is such a moist area, it has short summers, relatively long monsoons, and much longer winters. The best time to visit the area is during the moderate summers. Traveling through this area is exceedingly challenging during the monsoons, and the winters are bitterly cold with a minimum temperature of 4 degrees Celsius."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How to Reach"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Guwahati is the gateway for flights to Jowai. In Guwahati, there is an airport named Gopinath Bordoloi. You can take a taxi or a state bus from the airport to Jowai. The journey from Guwahati would take three hours in total. The Shillong airport is an alternative to Guwahati. The nearest railway station to Jowai is also in Guwahati. Trains travel to and from this location from all across the nation. Buses from the Meghalaya State Road Transport Corporation travel daily to Jowai. Jowai is connected by buses to nearby cities like Khanduli and Garampani."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently Asked Questions on Jowai"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "1. Best time to visit jowai for tourists?",
+          "answer": [
+            {
+              "text": "You can visit jowai at any season of the year but one of the best times to visit jowai is the monsoon season because at this time you can find moderate weather within its region. You can also see the waterfalls and landscapes of Jowai at their utmost level during monsoon season. So it is extremely recommended for tourists to visit it during monsoon season."
+            }
+          ]
+        },
+        {
+          "question": "2. List some must visit sites of jowai?",
+          "answer": [
+            {
+              "text": "Some must visit sites or spots of Jowai areThadlaskein Lake, Tyrshi Falls, Nartiang Monoliths, Krang Suri Falls, Ialong Park. Apart from all these places many more places are there to visit and to them please read our blog."
+            }
+          ]
+        },
+        {
+          "question": "3. Name some best adventure activities that we do in Jowai?",
+          "answer": [
+            {
+              "text": "You can perform a lot of adventure activities in Jowai and some of its famous activities are Camping, Trekking, Caving, Kayaking etc"
+            }
+          ]
+        },
+        {
+          "question": "4. Name some popular waterfalls and lakes to visit in jowai?",
+          "answer": [
+            {
+              "text": "In jowai you can find lots of astonishing or awe-inspiring quality waterfalls and lakes. Some of them which are really worth visiting are Tyrshi Falls, Krang Suri Falls and Thadlaskein Lake."
+            }
+          ]
+        },
+        {
+          "question": "5. Name some products that I can buy as mementos from Jowai?",
+          "answer": [
+            {
+              "text": "You can buy several mementos as a reminder of your tour at jowai like small-small handicrafts, handlooms, traditional cloths and hand made tools. You can also buy some local fruits and spices for yourself and your friends which are really rare to find in other parts of India."
+            }
+          ]
+        },
+        {
+          "question": "6. Name some important things to keep in mind before visiting Jowai?",
+          "answer": [
+            {
+              "text": "Jowai, Meghalaya is known as the wettest state in India and one can find rain here at any time or at any season. So, it is strongly recommended that you must add an umbrella, a raincoat, a set of warm clothes and a pair of good gripped shoes to your packed luggage."
+            }
+          ]
+        },
+        {
+          "question": "7. What is the required road condition for jowai?",
+          "answer": [
+            {
+              "text": "Road condition and transportation facilities are quite good in Meghalaya and the road which will lead you to jowai is extremely good. Checking and repairing of roads are done regularly or often so that visitors don’t face any problem."
+            }
+          ]
+        },
+        {
+          "question": "8. Is jowai safe for its visitors and travellers?",
+          "answer": [
+            {
+              "text": "Yes, Jowai, Meghalaya is one of the safest places in India to visit or explore due to its lowest crime rate. Even solo females can visit and travel from one place to another within its region without any hesitations."
+            }
+          ]
+        },
+        {
+          "question": "9. Why is jowai famous in India?",
+          "answer": [
+            {
+              "text": "Jowai, Meghalaya is popular because of its rich biodiversity; it is located in jaintia hills which are considered the heart of meghalaya. It is also famous because of its pleasing views like Krang Suri falls, Tyrshi Falls etc . Jowai is surrounded by a river called Myntdu from its three sides which attracts a lot of tourists towards it."
+            }
+          ]
+        },
+        {
+          "question": "10. Visiting jowai worth it?",
+          "answer": [
+            {
+              "text": "Jowai is now a major tourist site located in the West Jaintia Hills district of Meghalaya. Even after appearing as a remote town, Jowai is supplied with all the necessary items that one can desire. Jowai is also very much famous among the domestic tourists."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Tour Packages"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong Tour Packages",
+          "href": "/shillong-tour-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Meghalaya Tour Packages",
+          "href": "/meghalaya-tour-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Cherrapunjee Tour Packages",
+          "href": "/cherrapunji-tour-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Dawki Tour Packages",
+          "href": "/dawki-tour-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Mawsynram Tour Packages",
+          "href": "/mawsynram-tour-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Assam Tour Packages",
+          "href": "/assam-tour-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Guwahati Tour Packages",
+          "href": "/guwahati-tour-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Kaziranga Tour Packages",
+          "href": "/kaziranga-tour-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Majuli Tour Packages",
+          "href": "/majuli-tour-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Arunachal Pradesh Tour Packages",
+          "href": "/arunachal-pradesh-tour-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Tawang Tour Packages",
+          "href": "/tawang-tour-packages/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Honeymoon Tour Packages"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong Honeymoon Tour Packages",
+          "href": "/shillong-honeymoon-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Meghalaya Honeymoon Tour Packages",
+          "href": "/meghalaya-honeymoon-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Cherrapunjee Honeymoon Tour Packages",
+          "href": "/cherrapunji-honeymoon-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Dawki Honeymoon Tour Packages",
+          "href": "/dawki-honeymoon-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Assam Honeymoon Tour Packages",
+          "href": "/assam-honeymoon-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Guwahati Honeymoon Tour Packages",
+          "href": "/guwahati-honeymoon-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Kaziranga Honeymoon Tour Packages",
+          "href": "/kaziranga-honeymoon-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Majuli Honeymoon",
+          "href": "/majuli-honeymoon-packages/"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "Tour Packages",
+          "href": "/majuli-honeymoon-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Tawang Honeymoon Tour Packages",
+          "href": "/tawang-honeymoon-tour-packages/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Cab Services"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Guwahati to Shillong Cabs",
+          "href": "/guwahati-to-shillong-cabs/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Guwahati to Cherrapunji Cabs",
+          "href": "/cars/guwahati-to-cherrapunji-cabs/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Guwahati to Kaziranga Cabs",
+          "href": "/cars/guwahati-to-kaziranga-cabs/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong to Guwahati Cabs",
+          "href": "/cars/shillong-to-guwahati-cabs/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong to Guwahati Airport Cabs",
+          "href": "/cars/shillong-to-guwahati-airport-cabs/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong to Guwahati Shared Cabs",
+          "href": "/cars/shillong-to-guwahati-shared-cabs/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong to Cherrapunjee Cabs",
+          "href": "/cars/shillong-to-cherrapunji-cabs/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong to Dawki Cabs",
+          "href": "/cars/shillong-to-dawki-cabs/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong to Kaziranga Cabs",
+          "href": "/cars/shillong-to-kaziranga-cabs/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong Taxi",
+          "href": "/shillong-taxi/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong Sightseeing Taxi",
+          "href": "/shillong-sightseeing-taxi/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong Airport Taxi",
+          "href": "/shillong-airport-taxi/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Tempo Travellers Services"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Tempo Traveller in Guwahati",
+          "href": "/cars/tempo-traveller-in-guwahati/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Tempo Traveller in Shillong",
+          "href": "/cars/tempo-traveller-in-shillong/"
+        }
+      ]
+    }
+  ]
+}

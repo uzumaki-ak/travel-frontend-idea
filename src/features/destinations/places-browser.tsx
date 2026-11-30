@@ -18,11 +18,11 @@ type Props = {
   name: string;
   attractions: Destination["attractions"];
   themes: Destination["attractionThemes"];
-  /** Where "See available experiences" goes. */
-  experiencesHref: string;
+  /** Path the attraction pages live under, e.g. "/destinations/meghalaya/attractions/". */
+  placesBase: string;
 };
 
-export function PlacesBrowser({ name, attractions, themes, experiencesHref }: Props) {
+export function PlacesBrowser({ name, attractions, themes, placesBase }: Props) {
   const [picked, setPicked] = useState<string[]>([]);
   const [limit, setLimit] = useState(PAGE);
   const top = useRef<HTMLDivElement>(null);
@@ -89,7 +89,7 @@ export function PlacesBrowser({ name, attractions, themes, experiencesHref }: Pr
         <ol className="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
           {shown.map((a, i) => (
             <li key={a.name}>
-              <PlaceCard place={a} number={i + 1} href={experiencesHref} />
+              <PlaceCard place={a} number={i + 1} href={`${placesBase}${a.slug}/`} />
             </li>
           ))}
         </ol>
@@ -150,7 +150,7 @@ function PlaceCard({ place, number, href }: { place: Destination["attractions"][
       </div>
       <p className="line-clamp-4 text-[0.92rem] leading-relaxed text-moss">{place.text}</p>
       <span className="mt-auto inline-flex items-center gap-2 self-start rounded-full bg-cloud px-4 py-2.5 font-display text-[0.9rem] font-semibold transition-colors group-hover/card:bg-ink group-hover/card:text-fog">
-        See available experiences
+        See details
         <ArrowRightIcon className="transition-transform duration-500 ease-out-expo group-hover/card:translate-x-1" />
       </span>
     </article>

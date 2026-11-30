@@ -14,6 +14,8 @@ const PAGE = 4;
 
 export function ExperienceReviews({ rating, reviews }: { rating: Experience["rating"]; reviews: Experience["reviews"] }) {
   const [shown, setShown] = useState(PAGE);
+  // After "Show more", phones show the reviews as a stacked list (as shops do), not a swipe row.
+  const expanded = shown > PAGE;
   const sorted = useMemo(() => [...reviews].sort((a, b) => b.date.localeCompare(a.date)), [reviews]);
   const distribution = [5, 4, 3, 2, 1].map((stars) => ({ stars, count: reviews.filter((r) => r.rating === stars).length }));
 
@@ -67,11 +69,17 @@ export function ExperienceReviews({ rating, reviews }: { rating: Experience["rat
         </div>
 
         <div className="flex min-w-0 flex-col gap-6">
-          <ul className="scrollbar-none relative -mx-(--gutter-x) flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-(--gutter-x) px-(--gutter-x) pb-1 md:mx-0 md:flex-col md:gap-0 md:overflow-visible md:px-0 md:pb-0">
+          <ul
+            className={
+              expanded
+                ? "flex flex-col gap-3 md:gap-0"
+                : "scrollbar-none relative -mx-(--gutter-x) flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-(--gutter-x) px-(--gutter-x) pb-1 md:mx-0 md:flex-col md:gap-0 md:overflow-visible md:px-0 md:pb-0"
+            }
+          >
             {sorted.map((r, i) => (
               <li
                 key={`${r.name}-${r.date}`}
-                className={`flex w-[85%] shrink-0 snap-start flex-col gap-3 rounded-tl-[1.75rem] rounded-br-[1.75rem] bg-cloud p-5 md:w-auto md:rounded-none md:border-t md:border-ink/10 md:bg-transparent md:px-0 md:py-6 md:first:border-t-0 md:first:pt-0 ${i >= shown ? "md:hidden" : ""}`}
+                className={`flex shrink-0 snap-start flex-col gap-3 rounded-xl bg-cloud p-5 md:w-auto md:rounded-none md:border-t md:border-ink/10 md:bg-transparent md:px-0 md:py-6 md:first:border-t-0 md:first:pt-0 ${expanded ? "w-full" : "w-[85%]"} ${i >= shown ? "hidden" : ""}`}
               >
                 <div className="flex items-center justify-between gap-4">
                   <div className="flex items-center gap-3">
@@ -101,7 +109,7 @@ export function ExperienceReviews({ rating, reviews }: { rating: Experience["rat
             <button
               type="button"
               onClick={() => setShown((n) => n + PAGE)}
-              className="hidden self-start rounded-full border border-ink/25 px-6 py-3 font-display font-medium transition-colors hover:bg-ink hover:text-fog md:block"
+              className="cursor-pointer self-center rounded-full border border-ink/25 px-6 py-3 font-display font-medium transition-colors hover:bg-ink hover:text-fog md:self-start"
             >
               Show more reviews ({sorted.length - shown})
             </button>

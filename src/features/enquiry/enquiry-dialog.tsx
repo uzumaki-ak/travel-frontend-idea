@@ -12,12 +12,15 @@
 import * as Dialog from "@radix-ui/react-dialog";
 import { useEffect, useRef, useState } from "react";
 import { CrossIcon } from "@/ui/icons";
+import { useBackToClose } from "@/ui/use-back-to-close";
 import { ENQUIRY_PREFILL_EVENT } from "./enquiry-form";
 
 export function EnquiryDialog({ title, children }: { title: string; children: React.ReactNode }) {
   const [open, setOpen] = useState(false);
   const pending = useRef<unknown>(null);
   const replaying = useRef(false);
+  // Phone Back closes the popup instead of leaving the page.
+  useBackToClose(open, () => setOpen(false));
 
   useEffect(() => {
     const onClick = (e: MouseEvent) => {

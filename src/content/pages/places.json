@@ -1,0 +1,32 @@
+{
+  "url": "/places/",
+  "key": "places",
+  "template": "places-archive",
+  "seo": {
+    "title": "Places Archive - Kajaawa",
+    "description": "",
+    "canonical": "/places/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  },
+  "hero": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Archives: Places"
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/Nongjrong-2-kaga.jpg",
+      "alt": "Nongjrong"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Nongjrong is a village in the Indian state of Meghalaya, located in the Mawkynrew Tehsil of the East Khasi Hills region. Nongjrong is a lesser-known location of Meghalaya with few visitors. Nongjrong’s breathtaking surroundings will take your breath away."
+        }
+      ]
+    }
+  ]
+}

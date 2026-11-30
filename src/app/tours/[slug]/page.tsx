@@ -46,7 +46,7 @@ export default async function TourPage({ params }: PageProps<"/tours/[slug]">) {
   const crumbs = [homeCrumb, toursCrumb].filter(Boolean).map((n) => ({ label: n.label, href: n.href }));
 
   return (
-    <SiteShell section="/tours/" enquiry={false}>
+    <SiteShell section="/tours/" enquiry={false} taxiLinks>
       <TourHero tour={tour} crumbs={crumbs} />
       <TourGallery tour={tour} />
 

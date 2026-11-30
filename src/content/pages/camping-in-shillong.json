@@ -1,0 +1,649 @@
+{
+  "url": "/camping-in-shillong/",
+  "key": "camping-in-shillong",
+  "template": "tour-page-template",
+  "seo": {
+    "title": "Camping in Shillong starting @Rs.400/- Kajaawa",
+    "description": "Camping in Shillong - Price starts at Rs.400/- per person. Best Campsites with the perfect blend of nature and adventure with Meals, Bonfire.",
+    "canonical": "/camping-in-shillong/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  },
+  "hero": {
+    "src": "/media/home/Dawki-Shnongpdeng-Camping-3-kaga.jpg",
+    "alt": "Dawki Shnongpdeng Camping"
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Camping in Shillong"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Camping in Shillong"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Book Camping in Shillong at the starting price of Rs.400/- with us. Our campsites in Shillong are located in the riverside as well in the lush greenery. Here we have curated some of the most amazing places for camping in Shillong, some of the best camspites are Dawki, Shnongpdeng, Cherrapunji, Mawlyngbna, and Nongriat. These campsites are the perfect blend of nature and adventure. We also provide budget camping making it easy for travellers who are on a tight budget. Our camping packages also includes bonfire, activities, vegetarian meals and breakfast. Solo camping can also be done by those who are interested in camping alone. You will get the best deals on different Shillong camping packages like solo camping, family camping etc. While camping in Shillong, you will be surprised by the warm hospitality of the locals. It is a perfect choice for an adventurous and thrilling experience. "
+        },
+        {
+          "text": "Activities to do while camping in Shillong:",
+          "bold": true
+        },
+        {
+          "text": " Boating Kayaking Scuba diving Snorkeling Cliff jumping You will definitely enjoy outdoor camping in Shillong amidst the mountains and rivers in the open sky. Price range- The most basic package starts from 400 INR and the prices range up to 5400/- depending on what facilities you want to include in your package."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Camping in Nongriat",
+          "href": "/tours/camping-in-nongriat/",
+          "images": [
+            "/media/tours/Camping-in-Nongriat-1-kaga.jpg",
+            "/media/tours/Camping-in-Nongrait-2-kaga.jpg"
+          ],
+          "duration": "2D/1N",
+          "price": "",
+          "lines": [
+            "Meghalaya",
+            "Camping in Nongriat is an adventurous experience. This locale is jam-packed with activities, making it a fantastic weekend vacation destination. Camping in Nongriat is an amazing experience as adventure begins with trekking through lush green forest and villages to the campsite. Trek through tiny communities to the Double Decker Living Root Bridge which is over a hundred foot long. Enjoy an overnight camping in Nongriat, complete with a campfire that has been particularly arranged for you.",
+            "Breakfast",
+            "Camping",
+            "Activities"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Lakefront Nature Camping in Mawsynram, Meghalaya",
+          "href": "/tours/lakefront-nature-camping-in-mawsynram-meghalaya/",
+          "images": [
+            "/media/tours/Lakefront-Nature-Camping-in-Mawsynram-1-kaga.jpg",
+            "/media/home/Lakefront-Nature-Camping-in-Mawsynram-2-kaga.jpg",
+            "/media/tours/Lakefront-Nature-Camping-in-Mawsynram-6-kaga.jpg",
+            "/media/tours/Lakefront-Nature-Camping-in-Mawsynram-5-kaga.jpg",
+            "/media/tours/Lakefront-Nature-Camping-in-Mawsynram-8-kaga.jpg",
+            "/media/tours/Lakefront-Nature-Camping-in-Mawsynram-4-kaga.jpg",
+            "/media/tours/Lakefront-Nature-Camping-in-Mawsynram-3-kaga.jpg",
+            "/media/tours/Lakefront-Nature-Camping-in-Mawsynram-7-kaga.jpg"
+          ],
+          "duration": "2D/1N",
+          "price": "Starting From 500per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Mawsynram (1N)",
+            "Enjoy Lakefront Nature Camping in Mawsynram, Meghalaya at best price. This well-equipped campground is tucked comfortably in a beautiful green environment surrounded by deep forests, spectacular mountains, caverns, and a clean lake at the fore.Enjoy your holiday in the dome tents and cottage tents, which provide standard facilities such as restrooms, air mattresses, and camping mats. Hiking, kayaking, fishing, swimming, and caving are some of the activities available at the campsite. This campground is located in Mawsynram's Phlang Mawsyrpat Village.",
+            "Breakfast",
+            "Camping"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Camping in Mawmluh Village",
+          "href": "/tours/camping-in-mawmluh-village-cherrapunji/",
+          "images": [
+            "/media/tours/Camping-in-Mawmluh-Village-Cherrapunji-2-kaga.jpg",
+            "/media/tours/Camping-in-Mawmluh-Village-Cherrapunji-1-kaga.jpg",
+            "/media/tours/Camping-in-Mawmluh-Village-Cherrapunji-3-kaga.jpg",
+            "/media/tours/Camping-in-Mawmluh-Village-Cherrapunji-5-kaga.jpg",
+            "/media/tours/Camping-in-Mawmluh-Village-Cherrapunji-4-kaga.jpg",
+            "/media/tours/Camping-in-Mawmluh-Village-Cherrapunji-6-kaga.jpeg"
+          ],
+          "duration": "2D/1N",
+          "price": "Starting From 2000per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Mawmluh Village in Sohra is one of the area's oldest settlements and it also provides overnight camping. Enjoy overnight camping in Mawmluh village and spend some quality time with your friends and family.",
+            "Breakfast",
+            "Camping"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Camping in Krang Suri",
+          "href": "/tours/camping-in-krang-suri/",
+          "images": [
+            "/media/tours/Krang-Suri-Falls-3.jpg",
+            "/media/tours/Krang-Suri-Falls-4.jpg"
+          ],
+          "duration": "2D/1N",
+          "price": "",
+          "lines": [
+            "Meghalaya",
+            "Krang Suri is endowed with hidden beauty, greenery and its waterfalls. Camping in Krang Suri gives you an opportunity to enjoy camping around nature and greenery. The environment at the Krang Suri campsite will rejuvenate you. Travellers go for boating and swim in the blue water with life jackets under the supervision of experts. You can enjoy overnight camping at Krang Suri in front of a warm bonfire.",
+            "Breakfast",
+            "Camping"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Camping at Nongjrong",
+          "href": "/tours/camping-at-nongjrong/",
+          "images": [
+            "/media/tours/Nongjrong-unsplash-1-kaga.jpg",
+            "/media/tours/Nongjrong-2-kaga.jpg"
+          ],
+          "duration": "2D/1N",
+          "price": "Starting From 700per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Camping in Nongjrong offers breathtaking views of nature and magnificent valleys that are cloud-covered in the sunrise. If you travel all the way to the corner of the hilltop to obtain a better view of the clouds, you will not be disappointed. Overnight camping is offered in the lovely Nongjrong valley. Spend quality time with your friends or family while camping at Nongjrong with a bonfire.",
+            "Breakfast",
+            "Camping"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Camping at 100 Waterfalls, Cherrapunji",
+          "href": "/tours/camping-at-100-waterfalls-cherrapunji/",
+          "images": [
+            "/media/home/Camping-at-100-Waterfalls-Cherrapunji-1-kaga.jpg",
+            "/media/tours/Camping-at-100-Waterfalls-Cherrapunji-3-kaga.jpg",
+            "/media/tours/Camping-at-100-Waterfalls-Cherrapunji-2-kaga.jpg",
+            "/media/tours/Camping-at-100-Waterfalls-Cherrapunji-7-kaga.jpg",
+            "/media/tours/Camping-at-100-Waterfalls-Cherrapunji-4-kaga.jpg",
+            "/media/tours/Camping-at-100-Waterfalls-Cherrapunji-5-kaga.jpg",
+            "/media/home/Camping-at-100-Waterfalls-Cherrapunji-6-kaga.jpg"
+          ],
+          "duration": "2D/1N",
+          "price": "Starting From 2,250per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Enjoy your camping trip in Cherrapunji at this magnificent 100 waterfalls campsite. There are different tourist attractions around where you may spend the day. Camping in 100 waterfalls offers a comfortable lodging for an overnight stay, as well as a warm campfire that will be specially arranged for you.",
+            "Breakfast",
+            "Camping"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Camping in Dawki, Shnongpdeng",
+          "href": "/tours/camping-in-dawki-shnongpdeng/",
+          "images": [
+            "/media/home/Camping-at-Shnongpdeng-Dawki-1-kaga.jpg",
+            "/media/home/Dawki-Shnongpdeng-Camping-3-kaga.jpg",
+            "/media/tours/Shnongpdeng-Camping-1-kaga.jpg",
+            "/media/tours/Umngot-River-4-kaga.jpg",
+            "/media/home/Dawki-River-5.jpg"
+          ],
+          "duration": "2D/1N",
+          "price": "Starting From 400per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Dawki Shnongpdeng",
+            "Breakfast",
+            "Camping",
+            "Sightseeing",
+            "Activities"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Adventure Camping in Dawki",
+          "href": "/tours/camping-at-dawki-shnongpdeng/",
+          "images": [
+            "/media/home/Camping-at-Shnongpdeng-Dawki-1-kaga.jpg",
+            "/media/home/Dawki-Shnongpdeng-Camping-3-kaga.jpg",
+            "/media/home/dawki-shnongpdeng-camping-5.jpg",
+            "/media/tours/Private-Camping-4-kaga.jpg",
+            "/media/tours/Dawki-Shnongpdeng-Private-Camping-2-kaga.jpg",
+            "/media/tours/Camping-10-kaga.jpg",
+            "/media/tours/Camping-6-kaga.jpg",
+            "/media/tours/Camping-5-kaga.jpg",
+            "/media/tours/Umngot-River-4-kaga.jpg"
+          ],
+          "duration": "2D/1N",
+          "price": "Starting From 400per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Dawki Shnongpdeng",
+            "Book camping in Dawki, Shnongpdeng and enjoy the serene atmosphere admiring the peaceful overnight camping with your friends and family. We provide best camping facilities and different adventurous activities during your stay.",
+            "Breakfast",
+            "Camping",
+            "Activities"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Camping in Sohbar",
+          "href": "/tours/camping-in-sohbar/",
+          "images": [
+            "/media/tours/Sohbar-campsite-sunset.jpg",
+            "/media/tours/Sohbar-Campsite.jpg",
+            "/media/tours/Camping-in-Sohbar-Image.jpg"
+          ],
+          "duration": "2D/1N",
+          "price": "Starting From 2,000per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Sohbar Campsite is located at a distance of about12 km from Cherrapunji and is nearby the Wahrew Arch Bridge. It is riverside camping where you will get the best experience of camping beside the river under the open sky. Riverside and its surroundings are green and clean with no pollution making it one of the best places for Camping in Meghalaya. Along with Camping you can enjoy boating and swim under the supervision of experts. The campsite is equipped with toilet facilities. The Sohbar campsite staffs are friendly, polite and helpful. You can experience a comfortable tent stay with a bonfire, meals and breakfast Sohbar. The beauty of the Sohbar Campsite is further added by the majestic Wahrew Arch Bridge.",
+            "Breakfast",
+            "Camping",
+            "Activities"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Deluxe Camping in Cafe Cherrapunji",
+          "href": "/tours/camping-in-cafe-cherrapunji/",
+          "images": [
+            "/media/home/Cafe-Cherrapunji-1-kaga.jpg",
+            "/media/tours/Camping-in-Cafe-Cherrapunji-2-kaga.jpg"
+          ],
+          "duration": "2D/1N",
+          "price": "Starting From 2,000per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Cherrapunji (1N)",
+            "Cherrapunji apart from being well renowned for its stunning scenery, it also has a number of camping areas and deluxe camping in Cafe Cherrapunji is one of them. In Cherrapunji, you will spend an overnight camp stay in magnificent, well-constructed camps. Enjoy camping with a sparkling bonfire in one of the wettest places on earth.",
+            "Breakfast",
+            "Camping"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Shillong Tour Package From Guwahati",
+          "href": "/tours/shillong-tour-package-from-guwahati/",
+          "images": [
+            "/media/pages/Guwahati-to-Shillong-Road-kaga.jpg",
+            "/media/tours/Umiam-Lake-11-kaga.jpg",
+            "/media/tours/Wards-lake-1-kaga.jpg",
+            "/media/tours/Lady-Hydari-Park-1-kaga.jpg",
+            "/media/tours/Elephant-Falls-1-kaga.jpg",
+            "/media/tours/police-bazar-10-kaga.jpg",
+            "/media/tours/Shnongpdeng-Camping-4-kaga.jpg",
+            "/media/tours/Dawki-Shnongpdeng-Private-Camping-2-kaga.jpg",
+            "/media/home/Shnongpdeng-1-kaga.jpg",
+            "/media/tours/Mawkdok-Dympep-Valley-3-kaga.jpg",
+            "/media/home/Nohkalikai-Falls-1-kaga.jpg",
+            "/media/tours/eco-park.jpg",
+            "/media/home/Seven-Sisters-Falls-5-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "Starting From 13,450per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Shillong (1N) Shnongpdeng (1N) Cherrapunji (1N)",
+            "Discover the charm of Meghalaya with this exciting 4-Day Shillong Tour Package from Guwahati. Explore the best of Shillong's beauty by witnessing some of the most famous attractions like Umiam Lake, Elephant Falls and the clean village of Mawlynnong while conveniently travelling from Guwahati. This tour package let's the travellers enjoy and experience the best of Shillong with family, friends or loved ones.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Camping",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "1. What is the best time to do camping in Shillong?",
+          "answer": [
+            {
+              "text": "The ideal time to go for camping in Shillong would be during September to May, however camping can be done throughout the year in Shillong if planned properly."
+            }
+          ]
+        },
+        {
+          "question": "2. How long is the duration of the camps?",
+          "answer": [
+            {
+              "text": "The shortest camp is an overnight camp and the longest camp is 7 days long which includes guided tours and various other traveling activities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our other Camping Tours"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Camping in Meghalaya",
+          "href": "/camping-in-meghalaya/"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "Camping in Cherrapunji",
+          "href": "/camping-in-cherrapunji/"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "Camping in Dawki Shnongpdeng",
+          "href": "/tours/camping-at-dawki-shnongpdeng/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Tour Packages"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong Tour Packages",
+          "href": "/shillong-tour-packages/"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "Meghalaya Tour Packages",
+          "href": "/meghalaya-tour-packages/"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "Cherrapunjee Tour Packages",
+          "href": "/cherrapunji-tour-packages/"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "Dawki Tour Packages",
+          "href": "/dawki-tour-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Jowai Tour Packages",
+          "href": "/jowai-tour-packages/"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "Mawsynram Tour Packages",
+          "href": "/mawsynram-tour-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Assam Tour Packages",
+          "href": "/assam-tour-packages/"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "Guwahati Tour Packages",
+          "href": "/guwahati-tour-packages/"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "Kaziranga Tour Packages",
+          "href": "/kaziranga-tour-packages/"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "Majuli Tour Packages",
+          "href": "/majuli-tour-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Arunachal Pradesh Tour Packages",
+          "href": "/arunachal-pradesh-tour-packages/"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "Tawang Tour Packages",
+          "href": "/tawang-tour-packages/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Honeymoon Tour Packages"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong Honeymoon Tour Packages",
+          "href": "/shillong-honeymoon-packages/"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "Meghalaya Honeymoon Tour Packages",
+          "href": "/meghalaya-honeymoon-packages/"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "Cherrapunjee Honeymoon Tour Packages",
+          "href": "/cherrapunji-honeymoon-packages/"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "Dawki Honeymoon Tour Packages",
+          "href": "/dawki-honeymoon-packages/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Assam Honeymoon Tour Packages",
+          "href": "/assam-honeymoon-packages/"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "Guwahati Honeymoon Tour Packages",
+          "href": "/guwahati-honeymoon-packages/"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "Kaziranga Honeymoon Tour Packages",
+          "href": "/kaziranga-honeymoon-packages/"
+        },
+        {
+          "text": " Majuli HoneymoonTour Packages"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Tawang Honeymoon Tour Packages",
+          "href": "/tawang-honeymoon-tour-packages/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Cab Services"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Guwahati to Shillong Cabs",
+          "href": "/cars/guwahati-to-shillong-cabs/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Guwahati to Shillong Shared Cabs",
+          "href": "/cars/guwahati-to-shillong-shared-cabs/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Guwahati to Cherrapunji Cabs",
+          "href": "/cars/guwahati-to-cherrapunji-cabs/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Guwahati to Kaziranga Cabs",
+          "href": "/cars/guwahati-to-kaziranga-cabs/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong to Guwahati Cabs",
+          "href": "/cars/shillong-to-guwahati-cabs/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong to Guwahati Airport Cabs",
+          "href": "/cars/shillong-to-guwahati-airport-cabs/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong to Guwahati Shared Cabs",
+          "href": "/cars/shillong-to-guwahati-shared-cabs/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong to Cherrapunjee Cabs",
+          "href": "/cars/shillong-to-cherrapunji-cabs/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong to Dawki Cabs",
+          "href": "/cars/shillong-to-dawki-cabs/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong to Kaziranga Cabs",
+          "href": "/cars/shillong-to-kaziranga-cabs/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong Taxi",
+          "href": "/shillong-taxi/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong Sightseeing Taxi",
+          "href": "/shillong-sightseeing-taxi/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shillong Airport Taxi",
+          "href": "/shillong-airport-taxi/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Tempo Travellers Services"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Tempo Traveller in Guwahati",
+          "href": "/cars/tempo-traveller-in-guwahati/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Tempo Traveller in Shillong",
+          "href": "/cars/tempo-traveller-in-shillong/"
+        }
+      ]
+    }
+  ]
+}

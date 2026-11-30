@@ -56,11 +56,8 @@ export function CabsOverview() {
               id: "pk-title",
               title: "Sightseeing taxi packages",
               action: (
-                <Link href={PACKAGES_PATH} className="group inline-flex items-center gap-2 font-display font-semibold underline decoration-mandarin decoration-2 underline-offset-[6px]">
-              See all packages
-              <span aria-hidden="true" className="transition-transform duration-500 ease-out-expo group-hover:translate-x-1">
-                →
-              </span>
+                <Link href={PACKAGES_PATH} className="inline-flex shrink-0 items-center font-display font-semibold whitespace-nowrap underline decoration-mandarin decoration-2 underline-offset-[6px]">
+              See all
             </Link>
               ),
             }}
@@ -80,7 +77,7 @@ export function CabsOverview() {
           <ul className="flex flex-col border-b border-ink/12">
             {transfers.map((t) => (
               <li key={t.id} className="flex items-center justify-between gap-4 border-t border-ink/12 py-4">
-                <span className="flex flex-col gap-0.5">
+                <span className="flex min-w-0 flex-col gap-0.5">
                   <span className="font-medium">
                     {t.airport} ⇄ {t.area}
                   </span>
@@ -88,7 +85,10 @@ export function CabsOverview() {
                     {t.distanceKm} km · {t.duration}
                   </span>
                 </span>
-                <span className="font-mono font-semibold tabular-nums">from {formatInr(Math.min(...t.fares.flatMap((f) => [f.pickup, f.drop].filter((n): n is number => !!n))))}</span>
+                <span className="flex shrink-0 flex-col items-end">
+                  <span className="text-[0.72rem] text-moss">from</span>
+                  <span className="font-mono font-semibold whitespace-nowrap tabular-nums">{formatInr(Math.min(...t.fares.flatMap((f) => [f.pickup, f.drop].filter((n): n is number => !!n))))}</span>
+                </span>
               </li>
             ))}
           </ul>

@@ -1,0 +1,24 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { getLegacyPage, legacyPageUrls } from "@/content/pages";
+import { legacyMetadata } from "@/features/pages/legacy-metadata";
+import { LegacyPageView } from "@/features/pages/legacy-page-view";
+
+/** /places/<slug>/: the old site's place guides. Unknown slugs 404 in src/proxy.ts. */
+export async function generateStaticParams() {
+  return legacyPageUrls()
+    .map((url) => url.match(/^\/places\/([^/]+)\/$/)?.[1])
+    .filter((slug): slug is string => Boolean(slug))
+    .map((slug) => ({ slug }));
+}
+
+export async function generateMetadata({ params }: PageProps<"/places/[slug]">): Promise<Metadata> {
+  const page = await getLegacyPage(`/places/${(await params).slug}/`);
+  return page ? legacyMetadata(page) : {};
+}
+
+export default async function PlaceRoute({ params }: PageProps<"/places/[slug]">) {
+  const page = await getLegacyPage(`/places/${(await params).slug}/`);
+  if (!page) notFound();
+  return <LegacyPageView page={page} />;
+}

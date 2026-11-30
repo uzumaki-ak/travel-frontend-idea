@@ -1,0 +1,783 @@
+{
+  "url": "/assam-honeymoon-packages/",
+  "key": "assam-honeymoon-packages",
+  "template": "tour-page-template",
+  "seo": {
+    "title": "Assam Honeymoon Tour Packages- 2026 | Kajaawa",
+    "description": "Get best deals on our Assam Honeymoon Tour Packages and witness the best tourist spots of Assam only with Kajaawa.",
+    "canonical": "/assam-honeymoon-packages/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  },
+  "hero": {
+    "src": "/media/home/Kaziranga-national-park-4-kaga.jpg",
+    "alt": ""
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Assam Honeymoon Tour Packages"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Assam, in North East India, is one of the most abundant and unexplored areas of the nation and is a treasure mine of natural beauty and varied history. The state, also known as the “Land of Blue Hills and Red River,” is home to vast expanses of tea plantations, natural woods, and powerful rivers. The state, which is best renowned for being the one-horned rhino’s habitat, is one of the world’s top hotspots for biodiversity. The state is a tourist’s paradise because of the majestic Brahmaputra river, stunning hills, and diverse flora and fauna. Assam, one of India’s most picturesque regions, serves as a gateway to the captivating and underappreciated northeastern region of the nation. The one-horned Indian rhinoceros, wild water buffalo, pygmy hog, tiger, and several kinds of Asiatic birds can all be found in this state. Additionally, the state’s diverse flora and fauna make it a popular vacation spot for nature lovers and tourists. With a population of 31.21 million, Assam is renowned for its rich cultural legacy and diversity. The main languages spoken in the state are Assamese, Bengali, Bodo, Hindi, and English."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Meghalaya Tour Package with Dawki",
+          "href": "/tours/meghalaya-tour-package-with-dawki/",
+          "images": [
+            "/media/tours/Umiam-lake-18-kaga.jpg",
+            "/media/tours/Wards-lake-1-kaga.jpg",
+            "/media/tours/Lady-Hydari-Park-3-kaga.jpg",
+            "/media/tours/Elephant-Falls-1-kaga.jpg",
+            "/media/tours/police-bazar-7-kaga.jpg",
+            "/media/tours/Mawkdok-Dympep-Valley-3-kaga.jpg",
+            "/media/tours/Nohkalikai-Falls-3-kaga.jpg",
+            "/media/tours/Eco-Park-2-kaga.jpg",
+            "/media/home/Seven-Sisters-Falls-4-kaga.jpg"
+          ],
+          "duration": "3D/2N",
+          "price": "Starting From 10,000per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Shillong (1N) Cherrapunji (1N)",
+            "Witness the breathtaking beauty of Meghalaya with this 3-Day Meghalaya tour package with Dawki. Explore the best of Shillong and Cherrapunji, and enjoy the crystal-clear river boating, serene waterfalls, caves, living root bridges and spanning green landscapes. This tour package allows visitors to dive into the charm of Meghalaya.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Splendid 4 Days 3 Nights Assam Meghalaya Tour",
+          "href": "/tours/splendid-assam-meghalaya-tour/",
+          "images": [
+            "/media/tours/Mawlynnong-Village-3-kaga.jpg",
+            "/media/home/umiam-lake-26-kaga.jpg",
+            "/media/tours/Wards-Lake-3-kaga.jpg",
+            "/media/tours/Shillong-Peak-1-kaga.jpg",
+            "/media/home/Nohkalikai-Falls-1-.jpg",
+            "/media/home/Seven-Sisters-Falls-3-kaga.jpg"
+          ],
+          "duration": "4D/3N",
+          "price": "Starting From 13,650per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Shillong(2N) Chandubi (1N)",
+            "Book this Meghalaya Tour with Assam and explore the treasures of Northeast. This Splendid Assam and Meghalaya Tour is of 4 days during which you will experience nature at its best.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Shillong Tour Package From Guwahati",
+          "href": "/tours/shillong-tour-package-from-guwahati/",
+          "images": [
+            "/media/pages/Guwahati-to-Shillong-Road-kaga.jpg",
+            "/media/tours/Umiam-Lake-11-kaga.jpg",
+            "/media/tours/Wards-lake-1-kaga.jpg",
+            "/media/tours/Lady-Hydari-Park-1-kaga.jpg",
+            "/media/tours/Elephant-Falls-1-kaga.jpg",
+            "/media/tours/police-bazar-10-kaga.jpg",
+            "/media/tours/Shnongpdeng-Camping-4-kaga.jpg",
+            "/media/tours/Dawki-Shnongpdeng-Private-Camping-2-kaga.jpg",
+            "/media/home/Shnongpdeng-1-kaga.jpg",
+            "/media/tours/Mawkdok-Dympep-Valley-3-kaga.jpg",
+            "/media/home/Nohkalikai-Falls-1-kaga.jpg",
+            "/media/tours/eco-park.jpg",
+            "/media/home/Seven-Sisters-Falls-5-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "Starting From 13,450per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Shillong (1N) Shnongpdeng (1N) Cherrapunji (1N)",
+            "Discover the charm of Meghalaya with this exciting 4-Day Shillong Tour Package from Guwahati. Explore the best of Shillong's beauty by witnessing some of the most famous attractions like Umiam Lake, Elephant Falls and the clean village of Mawlynnong while conveniently travelling from Guwahati. This tour package let's the travellers enjoy and experience the best of Shillong with family, friends or loved ones.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Camping",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "4 Days Adventure Trip to Meghalaya",
+          "href": "/tours/4-days-adventure-trip-to-meghalaya/",
+          "images": [
+            "/media/tours/double-decker-root-bridge-trekking-path-1-kaga.jpg",
+            "/media/tours/double-decker-living-root-bridge-1-kaga.jpg",
+            "/media/home/Umngot-River-1-kaga.jpg",
+            "/media/home/Camping-at-Shnongpdeng-Dawki-1-kaga.jpg",
+            "/media/tours/Nohkalikai-Falls-3-kaga.jpg",
+            "/media/tours/Mawkdok-Dympep-Valley-3-kaga.jpg",
+            "/media/home/Seven-Sisters-Falls-4-kaga.jpg"
+          ],
+          "duration": "4D/3N",
+          "price": "Starting From 13,600per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Cherrapunji(1N) Shnongpdeng(1N) Shillong(1N) +1 More",
+            "In this 4 days Meghalaya Tour you will trek the famous Double Decker Living Root Bridge at Tyrna. Experience overnight camping at the riverside and enjoy adventure activities. Also explore village life at Mawlynnong before your adventure tour is over.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Camping",
+            "Sightseeing",
+            "Activities"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Meghalaya Sightseeing Tour With Laitlum",
+          "href": "/tours/meghalaya-sightseeing-tour-with-laitlum/",
+          "images": [
+            "/media/tours/Laitlum-Canyons-2-kaga.jpg",
+            "/media/home/Laitlum-Canyons-5-kaga.jpg",
+            "/media/tours/Dawki-River-6.jpg",
+            "/media/tours/nokhalikai_falls2-kaga.jpg",
+            "/media/tours/Umiam-Lake-5-kaga.jpg",
+            "/media/tours/Eco-Park-2-kaga.jpg",
+            "/media/home/wei-sawdong-falls-3-kaga.jpg",
+            "/media/tours/Laitlum-Canyons-4-kaga.jpg",
+            "/media/tours/Wei-Sawdong-Falls-1-kaga.jpg",
+            "/media/tours/Police-Bazar-1-kaga.jpg"
+          ],
+          "duration": "5D/4N",
+          "price": "Starting From 17,520per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Shillong(2N) Dawki(1N) Cherrapunji(1N)",
+            "In this Meghalaya Tour Package you will visit many beautiful locations of Meghalaya. This itinerary includes some of Meghalaya's most beautiful sites and attractions. The Khasi Hills provide layers of life, from the natural and cultural attractions of Sohra to the beautiful beauty of Laitlum Canyon, mixed with the vitality of Shillong.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Camping",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "5 Days Mesmerizing Meghalaya Tour",
+          "href": "/tours/mesmerizing-meghalaya-tour/",
+          "images": [
+            "/media/tours/umiam-lake-28-kaga.jpg",
+            "/media/tours/police-bazar-7-kaga.jpg",
+            "/media/home/Nohkalikai-Falls-1-kaga.jpg",
+            "/media/tours/Seven-sister-falls-1-kaga.jpg",
+            "/media/tours/Dainthlen-Falls-2-kaga.jpg"
+          ],
+          "duration": "5D/4N",
+          "price": "Starting From 17,550per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Shillong (2N) Guwahati (2N)",
+            "This Meghalaya Trip is a treasure scape for explorers, thanks to Meghalaya's amazing spinning hills and valleys, waterfalls, culture, traditions, and life celebrations.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Awesome Meghalaya Trip",
+          "href": "/tours/awesome-meghalaya-trip/",
+          "images": [
+            "/media/home/police-bazar-8-kaga.jpg",
+            "/media/tours/Umiam-Lake-9-kaga.jpg",
+            "/media/tours/Elephant-Falls-3-kaga.jpg",
+            "/media/tours/Shillong-Peak-1-kaga.jpg",
+            "/media/tours/Umngot-River-4-kaga.jpg",
+            "/media/home/Seven-Sisters-Falls-5-kaga.jpg",
+            "/media/tours/Nohkalikai-Falls-3-kaga.jpg"
+          ],
+          "duration": "5D/4N",
+          "price": "Starting From 17,600per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Shillong(2N) Dawki(1N) Guwahati(1N)",
+            "In this Meghalaya Trip you will explore nature of northeast India and is mostly untouched. Northeast India is a treasure scape for explorers, thanks to its spinning hills and valleys, waterfalls, culture, traditions, and life celebrations.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "5 Days Meghalaya Offbeat Tour",
+          "href": "/tours/meghalaya-offbeat-tour/",
+          "images": [
+            "/media/home/mawphlang-sacred-forest-kaga-1.jpg",
+            "/media/tours/mawphlang-sacred-forest-4-kaga.jpg",
+            "/media/tours/Umiam-Lake-9-kaga.jpg",
+            "/media/home/Double-Decker-5-kaga.jpg",
+            "/media/tours/double-decker-living-root-bridge-1-kaga.jpg",
+            "/media/tours/Nongjrong-1-Kaga.jpg",
+            "/media/tours/Wards-lake-1-kaga.jpg"
+          ],
+          "duration": "5D/4N",
+          "price": "Starting From 17,520per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Shillong(3N) Cherrapunji(1N)",
+            "This is an offbeat Meghalaya Tour that is packed with adventure and sightseeing. This tour involves trekking to the Double Decker Root Bridge, Mawphlang and Nongjrong Village excursion. Along with adventure, you will also have sightseeing of some of the amazing tourist attractions in Shillong.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Splendid Guwahati Shillong Cherrapunji Tour",
+          "href": "/tours/splendid-guwahati-shillong-cherrapunji-tour/",
+          "images": [
+            "/media/tours/Umiam-lake-18-kaga.jpg",
+            "/media/tours/umiam-lake-21-kaga.jpg",
+            "/media/tours/Umiam-Lake-12-kaga.jpg",
+            "/media/home/police-bazar-8-kaga.jpg",
+            "/media/home/Seven-Sisters-Falls-5-kaga.jpg",
+            "/media/tours/Living-Root-Bridge-1-Mawlynnong-kaga.jpg"
+          ],
+          "duration": "5D/4N",
+          "price": "Starting From 18,100per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Guwahati(1N) Shillong(1N) Cherrapunji(1N) +1 More",
+            "The northeast region of India, seven sisters of the country is considered to be the most gorgeous and endearing place across the globe. In addition to having region-specific beauties like the only floating national park in the world, and the wettest place on land, Northeast India is also known for having the cleanest hamlet in Asia among many other great. This tour visit will take you around some of the most intriguing places around Assam. You will also get to visit the wettest place on and-Cherrapunji and also get to see the beauty of the cleanest village on the Asian continent- Mawlynnong village.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing",
+            "Activities"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Exotic Meghalaya Rural Tour",
+          "href": "/tours/exotic-meghalaya-rural-tour/",
+          "images": [
+            "/media/tours/Dawki-River-6.jpg",
+            "/media/home/Umiam-Lake-7-kaga.jpg",
+            "/media/tours/Umiam-Lake-6-kaga.jpg",
+            "/media/tours/Balancing-Rock-1-kaga.jpg",
+            "/media/tours/mawlynnong-1-kaga.jpg",
+            "/media/tours/borhill-falls-3-kaga.jpg"
+          ],
+          "duration": "5D/4N",
+          "price": "Starting From 17,850per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Shillong (2N) Kongthong (1N) Mawlynnong (1N)",
+            "In this Meghalaya Tour you will be exploring the rural tourism of Meghalaya. Visit unique villages of Meghalaya starting with Kongthong. Day 3 will be your tour of Umden Village where you will witness its Eri Silk production followed by tour of Mawlynnong Viillage.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "5 Days Shillong Cherrapunji Tour Package",
+          "href": "/tours/5-days-shillong-cherrapunji-tour-package/",
+          "images": [
+            "/media/pages/Guwahati-to-Shillong-Road-kaga.jpg",
+            "/media/tours/Umiam-Lake-11-kaga.jpg",
+            "/media/tours/Laitlum-Canyons-kaga.jpeg",
+            "/media/tours/police-bazar-5-kaga.jpg",
+            "/media/tours/Mawkdok_kaga_4-kaga.jpg",
+            "/media/home/Nohkalikai-Falls-1-kaga.jpg",
+            "/media/home/Seven-Sisters-Falls-5-kaga.jpg",
+            "/media/tours/Mawsmai-Cave-2-kaga.jpg",
+            "/media/tours/Rainbow-Falls-4-kaga.jpg",
+            "/media/home/Umngot-River-1-kaga.jpg",
+            "/media/tours/Wards-lake-1-kaga.jpg"
+          ],
+          "duration": "5D/4N",
+          "price": "Starting From 34,000per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Shillong (2N) Cherrapunji (2N)",
+            "Hotel",
+            "Transportation",
+            "Breakfast"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Meghalaya Adventure Honeymoon Tour",
+          "href": "/tours/meghalaya-adventure-honeymoon-tour/",
+          "images": [
+            "/media/tours/Meghalaya-2-kaga.jpg",
+            "/media/tours/Double-Decker-Root-Bridge.jpg",
+            "/media/tours/Rainbow-Falls-4-kaga.jpg",
+            "/media/tours/Living-Root-Bridge-1-Mawlynnong-kaga.jpg",
+            "/media/tours/Umngot-River-4-kaga.jpg",
+            "/media/tours/Shnongpdeng-Camping-1-kaga.jpg",
+            "/media/tours/Umiam-Lake-3-kaga.jpg",
+            "/media/tours/mawlynnong-1-kaga.jpg",
+            "/media/tours/umngot-river-2-kaga.jpg",
+            "/media/tours/Meghalaya-1-kaga.jpg"
+          ],
+          "duration": "5D/4N",
+          "price": "Starting From 17,500per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Shillong(1N) Cherrapunji(1N) Shnongpdeng(1N) +1 More",
+            "You will have one of the the best time of your life by booking this Meghalaya Travel Package. At the start of this tour, you will visit the beautiful Umiam Lake and explore the amazing culture of Shillong and its people. Visit the Romantic view of Shillong, Mawlynnong and Dawki. Enjoy boating on the crystal clear Umngot River and spend your lovely time admiring the beauty of its beauty. Have many adventurous activities with your loved one at the riverside of Shnongpdeng.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Camping",
+            "Sightseeing",
+            "Activities"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Book Shillong Cherrapunji Dawki Guwahati Tour",
+          "href": "/tours/shillong-cherrapunji-dawki-guwahati-tour/",
+          "images": [
+            "/media/tours/Umiam-Lake-3-kaga.jpg",
+            "/media/tours/Shillong-Golf-Course-3-Kaga.jpg",
+            "/media/tours/Wards-Lake-4-kaga.jpg",
+            "/media/tours/Shillong-Peak-1-kaga.jpg",
+            "/media/tours/Nohkalikai-Falls-3-kaga.jpg",
+            "/media/tours/Elephant-Falls-2-kaga.jpg"
+          ],
+          "duration": "5D/4N",
+          "price": "Starting From 17,600per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Shillong (2N) Guwahati (2N)",
+            "Nature's bounty abounds in northeast India, a paradise mostly untouched by humans. Northeast India is a treasure scape for explorers, thanks to its rolling hills and valleys, waterfalls, culture, traditions, and life celebrations.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Romantic Meghalaya Tour",
+          "href": "/tours/romantic-meghalaya-tour/",
+          "images": [
+            "/media/home/Seven-Sisters-Falls-3-kaga.jpg",
+            "/media/home/Umngot-River-1-kaga.jpg",
+            "/media/tours/Dawki-River-6.jpg",
+            "/media/home/Double-Decker-5-kaga.jpg",
+            "/media/tours/Laitlum-Canyons1-kaga.jpg",
+            "/media/home/Umiam-Lake-10-kaga.jpg",
+            "/media/home/Nohkalikai-Falls-1-kaga.jpg",
+            "/media/tours/double-decker-root-bridge-trekking-path-1-kaga.jpg",
+            "/media/tours/Laitlum-Canyons-6-kaga.jpg",
+            "/media/tours/Lady-Hydari-Park-1-kaga.jpg"
+          ],
+          "duration": "6D/5N",
+          "price": "Starting From 19,650per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Shillong(2N) Cherrapunji(2N) Dawki(1N)",
+            "When you choose this exclusive 5 nights 6 days Meghalaya honeymoon package, you can expect a romantic getaway that will make your romantic journey unforgettable. Meghalaya, which includes the famous Cherrapunji and Shillong, is a beautiful location and one of the most popular honeymoon destinations in the world. The exciting honeymoon in Meghalaya begins with a trip to Shillong's Umiam Lake, where you may participate in a variety of boating sports while taking in natural beauty. Following that, you'll get the opportunity to discover the magnificent beauty of Mawlynnong Village, which is noted for its gorgeous living root bridges and lush green surroundings. The iconic Double-decker Root Bridge has long been a popular tourist attraction for couples and honeymooners who come to this romantic destination.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing",
+            "Activities"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Meghalaya Assam Tour",
+          "href": "/tours/meghalaya-assam-tour/",
+          "images": [
+            "/media/tours/Umiam-Lake-13-kaga.jpg",
+            "/media/tours/meghalaya-road-kaga-1.jpg",
+            "/media/tours/Wards-Lake-3-kaga.jpg",
+            "/media/tours/Mawkdok-Dympep-Valley-3-kaga.jpg",
+            "/media/home/Kaziranga-National-Park-1-kaga.jpg"
+          ],
+          "duration": "6D/5N",
+          "price": "Starting From 21,400per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Shillong(2N) Kaziranga(2N) Guwahati(1N)",
+            "Meghalaya Assam Tour will cover living root bridges, cosy rainforests, green mountains, clean rivers, and breath-taking scenery. Meghalaya has a treasure of least explored nature. The foggy hills, moss and orchid plants, root bridges, terraced slopes, valleys, clean lakes, tumbling waterfalls, forests, and fascinating caverns are all part of this wonderland.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "6 Days Assam Meghalaya Tour with Kaziranga",
+          "href": "/tours/assam-meghalaya-tour-with-kaziranga/",
+          "images": [
+            "/media/home/Kaziranga-National-Park-1-kaga.jpg",
+            "/media/home/police-bazar-8-kaga.jpg",
+            "/media/home/Kaziranga-national-park-5-kaga.jpg",
+            "/media/tours/mawlynnong-1-kaga.jpg",
+            "/media/tours/Mawkdok-Dympep-Valley-1-kaga.jpg"
+          ],
+          "duration": "6D/5N",
+          "price": "",
+          "lines": [
+            "Meghalaya",
+            "Guwahati(1N) Shillong(1N) Cherrapunjee(1N) +2 More",
+            "Meghalaya, which is surrounded by green mountains, clean rivers, and breathtaking scenery represents both a natural and talented culture.This tour package will prove to give a superficial view of Meghalaya, with enticing escapes to lakes, hilltops, valleys, forests, beautiful foliage, and untrodden animals.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Sightseeing"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Meghalaya Tour with Mawryngkhang Trek",
+          "href": "/tours/meghalaya-tour-with-mawryngkhang-trek/",
+          "images": [
+            "/media/tours/Mawryngkhang-Trek-1-kaga.jpg",
+            "/media/tours/Mawryngkhang-Trek-4-kaga.jpg",
+            "/media/tours/Mawryngkhang-Trek-5-kaga.jpg",
+            "/media/home/Seven-Sisters-Falls-5-kaga.jpg",
+            "/media/home/Seven-Sisters-Falls-3-kaga.jpg",
+            "/media/tours/Double-Decker-Trekking-Path-1-kaga.jpg",
+            "/media/tours/Double-Decker-3-kaga.jpg",
+            "/media/home/Double-Decker-5-kaga.jpg",
+            "/media/tours/Krang-Suri-Falls-3.jpg",
+            "/media/tours/Umngot-River-5-kaga.png"
+          ],
+          "duration": "6D/5N",
+          "price": "Starting From 21,400per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Shillong(2N) Cherrapunji(2N) Shnongpdeng(1N)",
+            "Meghalaya Holiday Tour gets you away from the hustle and bustle of city life and allows you to see the highlights of this magnificent state. This excursion will take you to Cherrapunji, Asia's second wettest spot. You'll also see the cleanest river in the world, the \"Umngot,\" in Shnongdpeng, and the Krang Suri Waterfalls in Jowai.To witness the wonders of nature, walk down 3000 stairs to Double Decker Root Bridge. Also, trek to the famous Bamboo trek in Mawryngkhang which is about 4 to 5 hours trek. You will visit Krang Suri Waterfalls, India's magnificent waterfall hidden within the highlands of the Jaintia Hills.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Camping",
+            "Sightseeing",
+            "Activities"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Fascinating Assam Meghalaya Tour Package",
+          "href": "/tours/fascinating-assam-meghalaya-tour-package/",
+          "images": [
+            "/media/tours/Wards-lake-1-kaga.jpg",
+            "/media/home/dawki-river-4-kaga.jpg",
+            "/media/tours/Lady-Hydari-park-4-kaga.jpg",
+            "/media/tours/Nohkalikai-Falls-3-kaga.jpg",
+            "/media/tours/Seven-Sister-Falls-1.jpg",
+            "/media/tours/mawlynnong-1-kaga.jpg",
+            "/media/home/Kaziranga-National-Park-1-kaga.jpg",
+            "/media/home/Kaziranga-national-park-5-kaga.jpg"
+          ],
+          "duration": "6D/5N",
+          "price": "Starting From 23,950per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Shillong (2N) Shnongpdeng (1N) Kaziranga (2N)",
+            "The tour to these beautiful states of northeast India is the best part. Meghalaya also known as the abode of clouds offers a tremendous number of tourist sights to visit. Stretching from the huge lavish green mountains to the big waterfalls falling majestically from a certain height, every single phenomena here is breathtaking. Also the historic state of Assam is not less. Here you can find great institutes to visit and unique parks and world renowned Natural Wild Life Park Of Kaziranga, Assam endowed with nature and many more.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Camping",
+            "Sightseeing",
+            "Activities"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "Adventurous Meghalaya Tour",
+          "href": "/tours/adventurous-meghalaya-tour/",
+          "images": [
+            "/media/tours/Umiam-lake-2-kaga.jpg",
+            "/media/tours/Mawkdok-Dympep-Valley-1-kaga.jpg",
+            "/media/home/wei-sawdong-falls-3-kaga.jpg",
+            "/media/home/Nohkalikai-Falls-1-.jpg",
+            "/media/tours/Eco-Park-1-kaga.jpg",
+            "/media/tours/Double-Decker-Trekking-Path-1-kaga.jpg",
+            "/media/tours/double-decker-living-root-bridge-1-kaga.jpg",
+            "/media/tours/Dawki-River-2.jpg",
+            "/media/home/Camping-at-Shnongpdeng-Dawki-1-kaga.jpg",
+            "/media/pages/Shnongpdeng-Camping-2-kaga.jpg"
+          ],
+          "duration": "6D/5N",
+          "price": "Starting From 21,520per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Shillong(2N) Cherrapunji(2N) Shnongpdeng(1N)",
+            "This 6-day Meghalaya Adventure Tour is great for resting and refreshing amid Meghalaya's natural splendour. This journey will take you to several lovely places in Meghalaya and Shillong, including a visit to Nehru Park in Barapani and a sightseeing tour of the stunning man-made Umiam Lake. You'll be seeing Cherrapunji, the world's wettest area, with its incredible waterfalls and caverns. Trek to visit the enigmatic Double Decker Root Bridge, which is around 3500 steps long and passes through lush foliage. Witness the Indo-Bangladesh border and take a boat ride on the pristine Umngot River. Enjoy camping beside the Shnongpdeng River and participating in a variety of adventure activities.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Camping",
+            "Sightseeing",
+            "Activities"
+          ],
+          "cta": "View Details"
+        },
+        {
+          "title": "6 Days Magical Meghalaya Tour",
+          "href": "/tours/6-days-magical-meghalaya-tour/",
+          "images": [
+            "/media/tours/umiam-lake-22-kaga.jpg",
+            "/media/tours/Wards-lake-1-kaga.jpg",
+            "/media/tours/Lady-Hydari-park-4-kaga.jpg",
+            "/media/tours/Shillong-Golf-Course-2-kaga.jpg",
+            "/media/home/wei-sawdong-falls-3-kaga.jpg",
+            "/media/tours/Dainthlen-Falls-4-kaga.jpg",
+            "/media/tours/Double-Decker-Trekking-Path-1-kaga.jpg",
+            "/media/tours/double-decker-living-root-bridge-1-kaga.jpg",
+            "/media/home/Umngot-River-1-kaga.jpg",
+            "/media/tours/Elephant-Falls-2-kaga.jpg",
+            "/media/tours/Mawkdok-Dympep-Valley-3-kaga.jpg",
+            "/media/tours/Shillong-Peak-1-kaga.jpg"
+          ],
+          "duration": "6D/5N",
+          "price": "Starting From 21,700per person on twin sharing basis",
+          "lines": [
+            "Meghalaya",
+            "Shillong(2N) Shnongpdeng(1N) Cherrapunji(2N)",
+            "Enjoy the most with our Magical Meghalaya Trip. Meghalaya is the centre of attraction for most tourists. People from all over the world come to Meghalaya to explore its beautiful locations and make thousands of delightful memories. Shillong is the capital of Meghalaya, also very famous for its culture and beautiful places like Ward’s Lake, Shillong Golf Course, Lady Hydari Park, etc. Many tourists love to trek to see the amazing Double Decker Root Bridge which is in Cherrapunji, we will explore Meghalaya's best places in this tour package.",
+            "Hotel",
+            "Transportation",
+            "Breakfast",
+            "Camping",
+            "Sightseeing",
+            "Activities"
+          ],
+          "cta": "View Details"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Weather in Assam"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "If you are planning a honeymoon trip to Assam then visiting it in the winter season is going to be the finest hour. Because at this time the breezes that are coming from the himalayan sides cools the atmospheric temperature of Assam and provides a beautiful weather condition for its locals. Therefore, planning your honeymoon trip to Assam in winters allows you not only to visit its mesmerising locations but also gives you a chance to take parts in thrilling activities to boost your adrenaline rush within the state of Assam. The maximum temperature that a honeymoon couple can find during the winter season in Assam is 25 degree celsius whereas minimum of 8 degree celsius. This beautiful season starts from the end of October and lasts till the end of March. Therefore, visiting it in between this period of time will help you to enjoy your honeymoon trip at the utmost level."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How to Reach Assam"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "By Air:",
+          "bold": true
+        },
+        {
+          "text": " Couples who are planning to visit Assam for their honeymoon tour for them the fastest way to visit Assam is a flight to Guwahati. Couples can book a flight ticket from any major cities of India, like Mumbai, Delhiand Bangalore. This Guwahati International airport or Lokapriya Gopinath Bordoloi International Airport is only 25 km far from the Guwahati city "
+        },
+        {
+          "text": "By Train:",
+          "bold": true
+        },
+        {
+          "text": " Newly wedded couples can travel to Assam by train as there are many direct train services available from Kolkata, Mumbai, New Delhi, Chennai, Bangalore and many more. The biggest railway station of Assam is situated in the town of Dibrugarh, which is also called the tea city of India. "
+        },
+        {
+          "text": "By Road:",
+          "bold": true
+        },
+        {
+          "text": " The road transportation in Assam is utterly good in the northeastern part of India and it is very much permissible for every kind of vehicle. Roads and highways within the state of Assam are really good to drive down yourself. Couples who are planning to explore Assam by a vehicle will have a comfortable road trip throughout their excursion."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently Asked Questions on Assam"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "1. Best time to visit Assam for a honeymoon couple?",
+          "answer": [
+            {
+              "text": "Best time to plan a honeymoon trip to Assam is within November to May because at this time you can find relaxing weather in Assam, due to the cool breeze coming from the himalayan sides of Darjeeling, Arunachal Pradesh and meghalaya. These breezes also reduce the required temperature of Assam at this time and allows its tourists to perform all their adventure and thrilling activities."
+            }
+          ]
+        },
+        {
+          "question": "2. At what time the local peoples of Assam celebrate Bihu?",
+          "answer": [
+            {
+              "text": "Peoples of Assam celebrate the festival of bihu three time in a year, even they have a separate name for each of them like ‘Bohag Bihu’ which is celebrated in the month of Bohag (mid of April), Magh Bihu which is celebrated in the month of magh (mid of January) and Kati Bihu in the month of kartik (mid of october)."
+            }
+          ]
+        },
+        {
+          "question": "3. Mention some best things to perform in assam for newly wedded couples?",
+          "answer": [
+            {
+              "text": "Couples can perform a lot of activities to make their honeymoon trip special and memorable, some of them are as follows; "
+            },
+            {
+              "text": "Participate in a river cruise:",
+              "bold": true
+            },
+            {
+              "text": " one of the biggest rivers of Assam named as Brahmaputra allows its visitors to do a river cruise in it. You can even select a cruise according to your need from different-different types of cruises like dinner or other included facilities. "
+            },
+            {
+              "text": "Explore Wildlife Sanctuary and parks :",
+              "bold": true
+            },
+            {
+              "text": " you can explore and witness enormous numbers of plants and animals in Assam at places like Kaziranga National Park, Manas National Park, Orang National Park etc. "
+            },
+            {
+              "text": "Witness the traditional festival of Assam:",
+              "bold": true
+            },
+            {
+              "text": " one of the best festivals to witness in Assam for newly wedded couples is Bihu where they can see a beautiful traditional folk dance, culture, customs etc of the locals. "
+            },
+            {
+              "text": "Do adventure things:",
+              "bold": true
+            },
+            {
+              "text": " You can find lots of water-bodies in Assam where you can do lots of water-sports like boating, fishing, Rafting etc."
+            }
+          ]
+        },
+        {
+          "question": "4. Name some must performing activities for honeymoon couples in Assam?",
+          "answer": [
+            {
+              "text": "Some must performing activities for honeymoon couples in Assam are given below "
+            },
+            {
+              "text": "Wildlife tour at kaziranga:",
+              "bold": true
+            },
+            {
+              "text": " Honeymoon couples are strongly recommended to do an elephant safari and a jeep safari at Kaziranga National Park to observe various endangered species. "
+            },
+            {
+              "text": "Rafting:",
+              "bold": true
+            },
+            {
+              "text": " Couples can do this crafting activity over the high tides and currents of rivers that flow through assam. It is also considered as an excellent activity to perform with your beloved partner. "
+            },
+            {
+              "text": "Trekking:",
+              "bold": true
+            },
+            {
+              "text": " Couples can do this trekking activity around the Lilabari Town and Adamail region due to their beautiful landscapes and mixed lands. "
+            },
+            {
+              "text": "Camping:",
+              "bold": true
+            },
+            {
+              "text": " one of the best things that Assam is providing to honeymoon couples is a camping activity in the middle of natural settings near Lilabari. Couples will love to spend a night under the sxy that is full of twinkling stars during their camping and mesmerising views of himalayas."
+            }
+          ]
+        },
+        {
+          "question": "5. Name some best places to visit in Assam for honeymoon couples?",
+          "answer": [
+            {
+              "text": "Some best places recommended for honeymoon couples planning a trip to Assam are: "
+            },
+            {
+              "text": "Kaziranga National Park. ",
+              "bold": true
+            },
+            {
+              "text": "Containing the ⅔ of total population of one-horned Rhinoceros "
+            },
+            {
+              "text": "Majuli Island.",
+              "bold": true
+            },
+            {
+              "text": " One of the biggest islands located in a river with a mass area of 352 square Km. "
+            },
+            {
+              "text": "Haflong Lake.",
+              "bold": true
+            },
+            {
+              "text": " Haflong Lake is situated at the centre of haflong city and one can enjoy the scenic views of mountains while boating on it."
+            }
+          ]
+        },
+        {
+          "question": "6. For honeymoon couples, is visiting Assam worth it?",
+          "answer": [
+            {
+              "text": "Yes, for honeymoon couples Assam is going to be the best place to plan their honeymoon trip as they can find here many wildlife reserves, natural attractions, local heritage, a different culture and custom etc which makes it different and attractive to its visitors."
+            }
+          ]
+        },
+        {
+          "question": "7. Is Assam safe for honeymoon couples?",
+          "answer": [
+            {
+              "text": "Yes, Assam is totally safe for honeymoon couples and there is only one thing which becomes troublesome that is the flood. Sometimes during monsoon season due to heavy rain most of the areas of Assam get affected with the flooded water."
+            }
+          ]
+        },
+        {
+          "question": "8. How many days are required to cover a Assam trip?",
+          "answer": [
+            {
+              "text": "A maximum of 6-7 days are required to explore all the famous places of Assam because all the sites and places are situated at a great distance from one another. So it is advised to plan at least a 6-7 honeymoon trip."
+            }
+          ]
+        },
+        {
+          "question": "9. List some best resorts where honeymoon couples can stay?",
+          "answer": [
+            {
+              "text": "Some of the well-maintained and beautiful resorts for honeymoon couples are given below: Resort Borgas Aarian woods resort United 21 Grassland Resorts Brahmaputra Jungle Resort Zizina Resort"
+            }
+          ]
+        },
+        {
+          "question": "10. For how many months rainy seasons last in Assam?",
+          "answer": [
+            {
+              "text": "In Assam, the rainy season starts from June and lasts till the starting of october, at this time the weather condition is quite favourable for water-sports."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

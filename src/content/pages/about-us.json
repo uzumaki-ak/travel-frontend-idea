@@ -1,0 +1,370 @@
+{
+  "url": "/about-us/",
+  "key": "about-us",
+  "template": "default",
+  "seo": {
+    "title": "About Us- Kajaawa",
+    "description": "We are a leading taxi service provider in Shillong, Cherrapunjee, Dawki in Meghalaya and Guwahati and Kaziranga in Assam.",
+    "canonical": "/about-us/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  },
+  "hero": {
+    "src": "/media/home/guwahati-assasm-unsplash-2-kaga.jpg",
+    "alt": ""
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Trusted Local Taxi Services Across Meghalaya"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "About Us"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Kajaawa is a local taxi operator based in Meghalaya. We provide authentic local travel experiences in Meghalaya with our one way, round trip and taxi packages. At Kajaawa, we provide taxi services like Guwahati to Shillong Taxi, Shillong Airport Taxi and Shillong Sightseeing Taxi ensuring smooth and convenient travel for every passenger. We have the best fleets of vehicles with us, including Hatchbacks, Sedans, SUVs, and Tempo Travellers, appropriate for solo travellers, families and groups. Being the local taxi operators in Meghalaya, our drivers-cum guides are experienced and courteous, with in-depth knowledge of the local routes, beautiful stops, weather and travel conditions of Meghalaya, making every trip safe and insightful. Apart from taxi packages, we also provide camping in Dawki and Cherrapunji to give a unique experience, allowing travellers to enjoy nature and a memorable stay beyond regular stay options. We also specialize in customized tour packages, ensuring an enjoyable travel experience for every guest. "
+        },
+        {
+          "text": "Our Contact Details:",
+          "bold": true
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "📞Call:",
+          "bold": true
+        },
+        {
+          "text": " 6033114867 "
+        },
+        {
+          "text": "📧E-mail:",
+          "bold": true
+        },
+        {
+          "text": " info@kajaawa.com "
+        },
+        {
+          "text": "🏢Address:",
+          "bold": true
+        },
+        {
+          "text": " Lumdiengjri Road, Garikhana, Shillong, Meghalaya 793002"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Journey"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "2018"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "The First Step"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "We started our journey in 2018 with one way and round trip taxi and few taxi packages with a simple booking system. Our initiative soon gained trust owing to our consistent efforts and reliable cab services, laying a strong foundation for our growth in the travel and transport arena."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "2022"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Mapping New Routes"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "We had reached a strong milestone in just a period of time, successfully covering almost all regions and destinations across Meghalaya. During this phase, we also began offering different taxi packages. Our key focus has always been on reliable service and local knowledge which helped us in delivering an unforgettable travel experience to travellers."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "2026-Onward"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "A Trusted Travel Partner-Today & Beyond"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Today, we are glad and grateful to serve a growing number of happy customers. With these years of experience and deep local expertise of Meghalaya, we continue to grow with a clear aim which is to provide travellers with the best local travel experience, comfortable journeys and authentic connections with the places they explore."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "What Drives Us"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "🎯"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Our Mission"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "To create smooth, budget-friendly, and authentic travel experiences with complete transparency, comfort, and local expertise of Meghalaya."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "🌍"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Our Vision"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "To be a trusted travel partner, known for responsible cab journeys in Meghalaya and unforgettable experience across the region."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Why Choose Us?"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Cheapest One and Round Trip Meghlaya Taxi Services"
+          }
+        ],
+        [
+          {
+            "text": "Local expertise in Meghalaya with guided cab day tours"
+          }
+        ],
+        [
+          {
+            "text": "Comfortable cab and taxi packages for every trip"
+          }
+        ],
+        [
+          {
+            "text": "Transparent Pricing with no hidden charges"
+          }
+        ],
+        [
+          {
+            "text": "24/7 support throughout your trip"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Where We Excel!"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Explore the hidden gems of Megahalaya and the Northeast India seamlessly with our cab services that connect you to nature and culture."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/home/guwahati-assasm-unsplash-2-kaga.jpg",
+      "alt": "Guwahati"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Guwahati"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Explore the gateway to Meghalaya adventure"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/Dawki-River-2.jpg",
+      "alt": "Dawki"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Dawki"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Crystal-clear river views & serene boating experience."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/Shillong-Peak-1-kaga.jpg",
+      "alt": "Shillong"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Shillong"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The Scotland of the East with vibrant culture & music."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/Mawsynram-3-kaga.jpg",
+      "alt": "Mawsynram"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Mawsynram"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Experience the wettest place on Earth with lush greenery."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/home/Seven-Sisters-Falls-5-kaga.jpg",
+      "alt": "Cherrapunji"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Cherrapunji"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Explore the second-most wettest place on Earth with serene spots."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/police-bazar-10-kaga.jpg",
+      "alt": "Police Bazar"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Police Bazar"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Shop in the most famous local bazar of Shillong"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ready to book your cab?"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Let’s create memories that last a lifetime. Talk to our travel expert today!"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Stay Connected"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Have questions? Reach out to us or follow us on social media!"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": " ",
+          "href": "https://wa.me/916033114867"
+        }
+      ]
+    }
+  ]
+}

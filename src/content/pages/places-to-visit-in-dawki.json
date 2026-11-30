@@ -1,0 +1,989 @@
+{
+  "url": "/places-to-visit-in-dawki/",
+  "key": "places-to-visit-in-dawki",
+  "template": "default",
+  "seo": {
+    "title": "Places to visit in Dawki | Kajaawa",
+    "description": "Dawki, a border town in southern Meghalaya that serves as a wonderful base for exploring adjacent Shnongpdeng and Darrang.",
+    "canonical": "/places-to-visit-in-dawki/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  },
+  "hero": {
+    "src": "/media/home/dawki-river-5-kaga.jpg",
+    "alt": ""
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Dawki Tourist Places"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Dawki, a border town in southern Meghalaya that serves as a wonderful base for exploring adjacent Shnongpdeng and Darrang, two well-known riverside camps. As the highlands of Northern Bangladesh dissolve into the plains, you will see a melting pot of cultures and a shifting landscape."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Some of the evening view here is breathtaking as you watch the lights flare over the neighboring plains over the quiet, black river. Shnongpdeng Village is located 8 kilometers north of Dawki on the meandering Umngot River. During the peak pre-monsoon, fall, and winter seasons, the Umngot River’s waters are so pure that you can gaze into the bottom and count the stones."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Popular Dawki Tour Packages"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Amazing Meghalaya Assam and Arunachal Pradesh Tour",
+          "href": "/tours/amazing-meghalaya-assam-and-arunachal-pradesh-tour/",
+          "images": [
+            "/media/home/Laitlum-Canyons-5-kaga.jpg"
+          ],
+          "duration": "13 Days/12 Nights",
+          "price": "₹33,000",
+          "lines": []
+        },
+        {
+          "title": "Enchanting Meghalaya Tour",
+          "href": "/tours/enchanting-meghalaya-tour/",
+          "images": [
+            "/media/home/Umiam-Lake-7-kaga.jpg"
+          ],
+          "duration": "10 Days/9 Nights",
+          "price": "₹37,100",
+          "lines": []
+        },
+        {
+          "title": "10 Days Mesmerizing Assam Tour",
+          "href": "/tours/10-days-mesmerizing-assam-tour/",
+          "images": [
+            "/media/home/Kaziranga-national-park-4-kaga.jpg"
+          ],
+          "duration": "10 Days/9 Nights",
+          "price": "₹7,499",
+          "lines": []
+        },
+        {
+          "title": "Majestic 10 Days Meghalaya Tour",
+          "href": "/tours/majestic-10-days-meghalaya-tour/",
+          "images": [
+            "/media/home/wei-sawdong-falls-2-kaga.jpg"
+          ],
+          "duration": "10 Days/9 Nights",
+          "price": "₹37,000",
+          "lines": []
+        },
+        {
+          "title": "Amazing Meghalaya Tour",
+          "href": "/tours/amazing-meghalaya-tour/",
+          "images": [
+            "/media/home/dawki-river-5-kaga.jpg"
+          ],
+          "duration": "9 Days/8 Nights",
+          "price": "₹33,100",
+          "lines": []
+        },
+        {
+          "title": "9 Days Meghalaya Assam Arunachal Tour Package",
+          "href": "/tours/9-days-meghalaya-assam-arunachal-tour-package/",
+          "images": [
+            "/media/home/Seven-Sisters-Falls-3-kaga.jpg"
+          ],
+          "duration": "9 Days/8 Nights",
+          "price": "₹29,100",
+          "lines": []
+        },
+        {
+          "title": "8 Days Tour of Meghalaya and Arunachal Pradesh",
+          "href": "/tours/8-days-tour-of-meghalaya-and-arunachal-pradesh/",
+          "images": [
+            "/media/home/Seven-Sisters-Falls-4-kaga.jpg"
+          ],
+          "duration": "8 Days/7 Nights",
+          "price": "₹25,700",
+          "lines": []
+        },
+        {
+          "title": "8 Days Meghalaya Holiday Tour",
+          "href": "/tours/8-days-meghalaya-holiday-tour/",
+          "images": [
+            "/media/home/Umiam-lake-1-kaga.jpg"
+          ],
+          "duration": "8 Days/7 Nights",
+          "price": "₹29,250",
+          "lines": []
+        },
+        {
+          "title": "Guwahati Shillong Cherrapunji Tour Package",
+          "href": "/tours/guwahati-shillong-cherrapunji-tour-package/",
+          "images": [
+            "/media/home/umiam-lake-26-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,420",
+          "lines": []
+        },
+        {
+          "title": "Awesome Shillong Tour",
+          "href": "/tours/awesome-shillong-tour/",
+          "images": [
+            "/media/home/Shnongpdeng-1-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,300",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Places to Visit In Dawki"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Umngot River"
+    },
+    {
+      "type": "image",
+      "src": "/media/home/Umngot-River-1-kaga.jpg",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The Umngot River, also known as the Dawki River and Wah Umngot, flows through Dawki. The river marks the separation of the river Ri Pnar from Jaintia Hills and Hima Khyrim from Khasi Hills. It is arguably the cleanest river and is very popular among fisherman. It is close to the border of India and Bangladesh. In 1932, the British build a suspension bridge over the river that gives way to Bangladesh. The bridge can bear only one vehicle at a time. At a distance of about 1 kilometre from the Dawki market. The Umngot River is the perfect spot for boating as well. Boating in Umngot River makes one feel like they are floating on emerald glass. In the month of March or April, the annual boat race on Umngot River is hosted which attracts a lot of tourists. While boating one can clearly see the marine life below. The river flows snakes through the hills with lush green forests. The Ummgot River is a mesmerizing view to a tourist. It is also a prime spot for fishing both for Bangladeshi and Indian fishermen."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Dawki Day Tours"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Scuba Diving in Meghalaya",
+          "href": "/tours/scuba-diving-in-meghalaya/",
+          "images": [],
+          "duration": "",
+          "price": "₹3,200",
+          "lines": [
+            "45 min"
+          ]
+        },
+        {
+          "title": "Bungee Jumping in Meghalaya",
+          "href": "/tours/bungee-jumping-in-meghalaya/",
+          "images": [
+            "/media/home/Bungee-Jumping-in-Meghalaya.jpg"
+          ],
+          "duration": "",
+          "price": "₹3,000",
+          "lines": [
+            "30 Mins"
+          ]
+        },
+        {
+          "title": "Cliff Jumping in Dawki, Shnongpdeng",
+          "href": "/tours/cliff-jumping-in-dawki-shnongpdeng/",
+          "images": [
+            "/media/home/dawki-river-3-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "₹400",
+          "lines": [
+            "20 min"
+          ]
+        },
+        {
+          "title": "Zip Lining in Dawki, Meghalaya",
+          "href": "/tours/zip-lining-in-dawki-meghalaya/",
+          "images": [
+            "/media/home/Shnongpdeng-1-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "₹500",
+          "lines": [
+            "15 min"
+          ]
+        },
+        {
+          "title": "Kayaking in Dawki, Shnongpdeng Meghalaya",
+          "href": "/tours/kayaking-in-dawki-shnongpdeng-meghalaya/",
+          "images": [
+            "/media/home/Shnongpdeng-Kayaking-1-kaga.jpg"
+          ],
+          "duration": "1 hour",
+          "price": "₹500",
+          "lines": []
+        },
+        {
+          "title": "Snorkeling in Dawki, Shnongpdeng Meghalaya",
+          "href": "/tours/snorkeling-in-dawki-shnongpdeng-meghalaya/",
+          "images": [],
+          "duration": "1 hour",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Paragliding in Nongjrong",
+          "href": "/tours/paragliding-in-nongjrong/",
+          "images": [
+            "/media/home/Paragliding-Unsplash-1-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": [
+            "30 Mins"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Jaflong Zero Point"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Jaflong Zero-point is the place of no-mans-land of the border of India and Bangladesh. The Jaflong Zero Point is a beautiful spot where tourists can enjoy a breath-taking view of the surrounding hills and valleys. It is also an ideal spot for camping and hiking because it provides some refreshingly cool air during hot summer days. The name Jaflong comes from the word “jhia” (meaning “moss”) and “long” (meaning “hill”), which together means mossy hills. When water is low, one can walk around easily and explore the hills. But in the monsoon months when the water rises pretty high, one needs to take the boat ride service available on the Bolla Ghat to take a look around the hills. Kutta Ghati is the most famous place to visit near Bolla Ghat. There are many temples, trees and natural landscapes here. The best time to visit this place is in the winter months when the temperature is not that high, and one can escape from the humid climate for a day."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Shnongpdeng"
+    },
+    {
+      "type": "image",
+      "src": "/media/home/Shnongpdeng-1-kaga.jpg",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Only 74 kilometres away from Shillong, the village of Shnongpdeng is an ideal adventure place. From boat riding to ziplining to camping, this place offers a mind-boggling experience to its visitors. This village is one of the many villages that gets benefitted and thrilled by the Umngot River. The village serves as a border between the countries of Bangladesh and India. One can enjoy floating on the crystal-clear waters of the Umngot river and listen its water gush into Bangladesh. On fun fact about Shnongpdeng is that it is not “in” Dawki, but it is a few kilometres away from the village of Dawki. The best time to visit Shnongpdeng is at noon time or when the sun is high up. At this time, it serves the best view. The stunning view of the crystal-clear water of the Umngot River can be viewed when sunlight hits directly the water. It is also a great spot for camping. A package of a day or two is available along with food and drop services. Camping by the river of this extraordinary river is once in a lifetime experience."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Mawlynnong"
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/Mawlynnong-Village-3-kaga.jpg",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "As far as Indian villages are concerned, Mawlynnong is way ahead of its time, with its clean, functional toilets in every house, and plastic ban. Mawlynnong is a village that has made its mark on history by being the cleanest village in India. It is located in the East Khasi Hills district of Meghalaya and was recognized as the cleanest village in Asia by The Guinness Book of World Records. And yet, the rustic and old-world charm that it manages to preserve, makes you feel like you have travelled in time. Mawlynnong is a small village with just about 1,500 people. However, it attracts more than 100,000 visitors every year because of its cleanliness and eco-friendly practices. The fruit orchards, the roaring streams, the lush evergreen surroundings, the swaying pines, and the well-preserved traditions of the Khasi culture provide a picture-perfect place on the edge of Meghalaya’s southern ranges. The most attractive place in this tiny village is the double decker living root bridge. After enjoying the bridge to its fullest, one can go for a dip into the gushing river below."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Dawki Tours & Activities"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Majestic Cherrapunji Dawki Mawlynnong Tour",
+          "href": "/tours/majestic-cherrapunji-dawki-mawlynnong-tour/",
+          "images": [],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,320",
+          "lines": []
+        },
+        {
+          "title": "Book Shillong Cherrapunji Dawki Guwahati Tour",
+          "href": "/tours/shillong-cherrapunji-dawki-guwahati-tour/",
+          "images": [
+            "/media/pages/Dawki-River-7-kaga.jpg"
+          ],
+          "duration": "5 Days/4 Nights",
+          "price": "₹17,600",
+          "lines": []
+        },
+        {
+          "title": "Camping in Dawki, Shnongpdeng",
+          "href": "/tours/camping-at-dawki-shnongpdeng/",
+          "images": [],
+          "duration": "2 Days/1 Night",
+          "price": "₹400",
+          "lines": []
+        },
+        {
+          "title": "Private Camping at Dawki, Shnongpdeng",
+          "href": "/tours/private-camping-at-dawki-shnongpdeng/",
+          "images": [],
+          "duration": "2 Days/1 Night",
+          "price": "₹2,100",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "5. Borhill Falls"
+    },
+    {
+      "type": "image",
+      "src": "/media/pages/borhills-falls-7-kaga.jpg",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "At a distance of 9 kilometres from Dawki, this tunning waterfall is quite underrated. It is a scenic waterfall situated in Dawki. It is located on the Dawki-Riwai road. It is in the Pynursla district. Gushing into the Sylhet borders of Bangladesh, this fall is worth taking a look at with milky white water running down the slope and the soothing gushing sound. It is an ideal spot for nature lovers. It is also known as the Bophill falls and as Pangtumai in Bangladesh."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "6. Krang Suri Falls"
+    },
+    {
+      "type": "image",
+      "src": "/media/tours/Krang-Suri-Falls-2-kaga.jpg",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Krang Suri Falls is truly a view to behold. It is view straight out of Kipling’s pages, with turquoise water, large rocks and lush green forest. Meghalaya is known for waterfalls. And Cherrapunji being the place to receive the highest rainfall, is meant to have many waterfalls that will stop you on your way and make you gawk in awe. Krang Suri waterfalls is one of the. Just 30 kilometres away from Jowai, the tranquil ambience of this place will make it hard for you to leave the place. The falls cuts one off the tourist circuit since it is a bit off the route. Nested in the serenity of the Jaintia hills, this is a place to go if you enjoy the calm scenic beauty of nature. It is blessed with lush green forest hugging it and crystal blue waters gushing into the pool below. The way to Krang Suri is interesting One begins with wide open meadows and then slowly descent to shrubs and vegetation and then into the thin forest. On a calm sunny afternoon, one can enjoy a dip in the pool as well."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "7. Byrdaw Falls"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Hiding in the hills of East Khasi and at a distance of just 23 kilometres from Mawlynnong, Byrdaw Falls is a mesmerizing waterfall located at Pomshutia village. Located on the way from Shillong to Dawki, it is one of the most stunning waterfalls in East Khasi Hills and among the popular places for tourists to visit in Mawlynnong. Byrdaw Falls is a two-stepped waterfall cascading down from a height of about 150 metres into a pool below surrounded by greenery. The falls is breath-taking especially during the monsoon season when it revels its true beauty. One can also go behind the waterfall and experience the mighty flow of the falls. One need to take a trek of about 2 kilometres from Pomshutia village that takes approximately 30 minutes to reach the Byrdaw Falls. Proper road and footpath are built especially for tourists in order to reach the waterfalls. There is also a cave situated just behind the falls from where one can take in the rare view of watching a waterfalls flow from behind. Since the Byrdaw falls is located in a remote location, it is better to take a guide or someone who knows the place well enough."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Popular Dawki Honeymoon Tour Packages"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Enchanting Meghalaya Tour",
+          "href": "/tours/enchanting-meghalaya-tour/",
+          "images": [
+            "/media/home/Umiam-Lake-7-kaga.jpg"
+          ],
+          "duration": "10 Days/9 Nights",
+          "price": "₹37,100",
+          "lines": []
+        },
+        {
+          "title": "8 Days Meghalaya Holiday Tour",
+          "href": "/tours/8-days-meghalaya-holiday-tour/",
+          "images": [
+            "/media/home/Umiam-lake-1-kaga.jpg"
+          ],
+          "duration": "8 Days/7 Nights",
+          "price": "₹29,250",
+          "lines": []
+        },
+        {
+          "title": "Mesmerizing Assam and Meghalaya Tour",
+          "href": "/tours/mesmerizing-assam-and-meghalaya-tour/",
+          "images": [
+            "/media/home/dawki-river-6-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Mesmerising 7 Days Assam Meghalaya Tour",
+          "href": "/tours/mesmerising-7-days-assam-meghalaya-tour/",
+          "images": [
+            "/media/home/scenic-mountains-meghalaya-1-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,380",
+          "lines": []
+        },
+        {
+          "title": "Romantic Meghalaya Tour",
+          "href": "/tours/romantic-meghalaya-tour/",
+          "images": [
+            "/media/home/Umngot-River-1-kaga.jpg"
+          ],
+          "duration": "6 Days/5 Nights",
+          "price": "₹19,650",
+          "lines": []
+        },
+        {
+          "title": "Splendid Shillong Cherrapunji Tour",
+          "href": "/tours/splendid-shillong-cherrapunji-tour/",
+          "images": [
+            "/media/home/dawki-river-4-kaga.jpg"
+          ],
+          "duration": "6 Days/5 Nights",
+          "price": "₹21,800",
+          "lines": []
+        },
+        {
+          "title": "Romantic Shillong Cherrapunji Tour",
+          "href": "/tours/romantic-shillong-cherrapunji-tour/",
+          "images": [
+            "/media/home/wei-sawdong-falls-3-kaga.jpg"
+          ],
+          "duration": "6 Days/5 Nights",
+          "price": "₹21,430",
+          "lines": []
+        },
+        {
+          "title": "Romantic Shillong Honeymoon Tour",
+          "href": "/tours/romantic-shillong-honeymoon-tour/",
+          "images": [
+            "/media/home/Seven-Sisters-Falls-4-kaga.jpg"
+          ],
+          "duration": "5 Days/4 Nights",
+          "price": "₹17,650",
+          "lines": []
+        },
+        {
+          "title": "Meghalaya Adventure Honeymoon Tour",
+          "href": "/tours/meghalaya-adventure-honeymoon-tour/",
+          "images": [
+            "/media/home/Double-Decker-5-kaga.jpg"
+          ],
+          "duration": "5 Days/4 Nights",
+          "price": "₹17,500",
+          "lines": []
+        },
+        {
+          "title": "5 Days Meghalaya Offbeat Tour",
+          "href": "/tours/meghalaya-offbeat-tour/",
+          "images": [
+            "/media/home/mawphlang-sacred-forest-kaga-1.jpg"
+          ],
+          "duration": "5 Days/4 Nights",
+          "price": "₹17,520",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "8. Jingmaham Living Root Bridge"
+    },
+    {
+      "type": "image",
+      "src": "/media/pages/Living-Root-Bridge-Mawlynnong-1-kaga.jpg",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Jingmaham Living Root Bridge is one of the most unique natural wonders that can be experienced in Meghalaya. Formed by weaving the roots of ancient rubber trees, this bridge is truly a wonder created through the combined efforts of both man and nature. A walk to this single Living Root bridge is refreshing, all covered by lush greenery and silence through out the forest trails. It is at a distance of a few kilometres drive from Mawlynnong. Locals have cared for this bridge for generations, making it both a pathway and a symbol of harmony with nature. For travellers seeking peaceful and scenic places to visit in Dawki, this living root bridge is a must-see. It’s not just a sightseeing spot but an experience that stays with you long after your trip ends."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "9. India–Bangladesh International Border"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The India–Bangladesh International Border is one of the longest and most unique borders in South Asia. This region also attracts travellers exploring the Northeast, especially popular places to visit in Dawki, which lies close to the border. This spot can be reached after crossing Dawki river. Over the years, trade routes have brought communities even closer. While security forces protect the boundary, they also build friendly ties with locals. Visitors can explore the region in ease and can also engage in shopping or trying some snacks from local stalls and shops present around."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "10. Riwai Village"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Nested in the slopes of the East Khasi hills, the Riwai village is next in popularity after Mawlynnong village. It is just 81 kilometres from Shillong and near to Dawki. It is also known for its cleanliness. The Riwai village is perfect for anyone who wants to spend his or her vacation days in a calm and serene ambiance with lush green forest hugging the village and a waterfall or two here and there. This is a perfect place for nature lovers. Riwai has a population of only four hundred and thirty-eight people. Some of the villagers sometimes even offer home-cooked meals to the visitors. The village is also known for the scenic beauty of the cliffs hovering over it as well as the welcoming behaviour of the locals. The local language is Khasi but the make a pretty good effort of understanding other languages like Bengali or Hindi."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Travel Guides"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Things to do in Shillong",
+          "href": "/things-to-do-in-shillong/",
+          "images": [
+            "/media/home/Umiam-Lake-7-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Guwahati To Shillong- A Complete Travel Guide",
+          "href": "/guwahati-to-shillong/",
+          "images": [
+            "/media/home/krang-suri-falls-10-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Shillong Tourism",
+          "href": "/shillong-tourism/",
+          "images": [
+            "/media/tours/Police-Bazar-2-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently Asked Questions About Places to Visit in Dawki"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "1. What are the best places to visit in Dawki?",
+          "answer": [
+            {
+              "text": "Dawki is a small town with many unique places to visit and witness. A few must visit places are listed below: ➤Dawki river (Umngot River) ➤Shnongpdeng ➤India-Bangadesh Border ➤Borhill Falls ➤Jingmaham Living Root Bridge"
+            }
+          ]
+        },
+        {
+          "question": "2. What is the distance of Shillong from Dawki?",
+          "answer": [
+            {
+              "text": "Dawki to Shillong approximate distance is about 79.4 kilometres."
+            }
+          ]
+        },
+        {
+          "question": "3. What are some essentials to carry for Dawki trip?",
+          "answer": [
+            {
+              "text": "Travellers can carry essentials as per their requirements, yet some things to carry on your Dawki trip includes the following: ➤Sunscreen & sunglasses ➤Comfortable clothes ➤Extra pair of footwear ➤Waterproof bag"
+            }
+          ]
+        },
+        {
+          "question": "4. What are some adventurous things to do in Dawki?",
+          "answer": [
+            {
+              "text": "Dawki offers a lot of thrilling activities to its visitors. Some of the activities include the following: ➤Scuba Diving ➤Snorkelling ➤Kayaking ➤Cliff Jumping ➤Camping There are various more "
+            },
+            {
+              "text": "things to do in Dawki",
+              "href": "/things-to-do-in-dawki/"
+            },
+            {
+              "text": " that adds on to the thrill and charm of your trip."
+            }
+          ]
+        },
+        {
+          "question": "5. Can travellers visit Dawki and Mawlynnong on the same day?",
+          "answer": [
+            {
+              "text": "Yes, Dawki and Mawlynnong are visited on the same day from Shillong or Cherrapunji by majority of travellers. You can check out our "
+            },
+            {
+              "text": "Mesmerising Tour of Shillong, Cherrapunji and Dawki",
+              "href": "/tours/mesmerising-tour-of-shillong-cherrapunji-dawki/"
+            },
+            {
+              "text": " and add on to the enjoyment and thrill of the journey."
+            }
+          ]
+        },
+        {
+          "question": "6. Is boating in Dawki available throughout the year?",
+          "answer": [
+            {
+              "text": "Boating is available in Dawki almost year-round, but during heavy rain in monsoon season, it may be discontinued for a period of time."
+            }
+          ]
+        },
+        {
+          "question": "7. What are some local dishes to try in Dawki?",
+          "answer": [
+            {
+              "text": "Some local dishes that are a must-try includes: ➤Jadoh ➤Tungrambai ➤Kyat ➤Ktung"
+            }
+          ]
+        },
+        {
+          "question": "8. How many days are enough to witness major spots of Dawki?",
+          "answer": [
+            {
+              "text": "Visitors can witness the major spots in just one day. But can spend more days based on the requirement and ease of travel. You can explore our "
+            },
+            {
+              "text": "4 Days Adventure Trip to Meghalaya",
+              "href": "/tours/4-days-adventure-trip-to-meghalaya/"
+            },
+            {
+              "text": " or "
+            },
+            {
+              "text": "Majestic Cherrapunji Dawki Mawlynnong Tour",
+              "href": "/tours/majestic-cherrapunji-dawki-mawlynnong-tour/"
+            },
+            {
+              "text": " for a perfect tour."
+            }
+          ]
+        },
+        {
+          "question": "9. Is Dawki safe to visit?",
+          "answer": [
+            {
+              "text": "Absolutely! Dawki is the best and safest place for any visitor no matter you're travelling with family, friends or solo. However, being mindful of ones's surroundings and belongings is always recommended."
+            }
+          ]
+        },
+        {
+          "question": "10. Do visitors need permission to visit the Indo–Bangladesh border?",
+          "answer": [
+            {
+              "text": "No, visitors don't require any such permissions for visiting Indo–Bangladesh border."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Tour Packages"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Shillong Tour Packages",
+            "href": "/shillong-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Meghalaya Tour Packages",
+            "href": "/meghalaya-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Cherrapunjee Tour Packages",
+            "href": "/cherrapunji-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Dawki Tour Packages",
+            "href": "/dawki-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Jowai Tour Packages",
+            "href": "/jowai-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Mawsynram Tour Packages",
+            "href": "/mawsynram-tour-packages/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Assam Tour Packages",
+            "href": "/assam-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Guwahati Tour Packages",
+            "href": "/guwahati-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Kaziranga Tour Packages",
+            "href": "/kaziranga-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Majuli Tour Packages",
+            "href": "/majuli-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Arunachal Pradesh Tour Packages",
+            "href": "/arunachal-pradesh-tour-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Tawang Tour Packages",
+            "href": "/tawang-tour-packages/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Honeymoon Tour Packages"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Shillong Honeymoon Tour Packages",
+            "href": "/shillong-honeymoon-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Meghalaya Honeymoon Tour Packages",
+            "href": "/meghalaya-honeymoon-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Cherrapunjee Honeymoon Tour Packages",
+            "href": "/cherrapunji-honeymoon-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Dawki Honeymoon Tour Packages",
+            "href": "/dawki-honeymoon-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Assam Honeymoon Tour Packages",
+            "href": "/assam-honeymoon-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Guwahati Honeymoon Tour Packages",
+            "href": "/guwahati-honeymoon-packages/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Kaziranga Honeymoon Tour Packages",
+            "href": "/kaziranga-honeymoon-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Majuli Honeymoon Tour Packages",
+            "href": "/majuli-honeymoon-packages/"
+          }
+        ],
+        [
+          {
+            "text": "Tawang Honeymoon Tour Packages",
+            "href": "/tawang-honeymoon-tour-packages/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Cab Services"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Guwahati to Shillong Cabs",
+            "href": "/guwahati-to-shillong-cabs/"
+          }
+        ],
+        [
+          {
+            "text": "Guwahati to Cherrapunji Cabs",
+            "href": "/cars/guwahati-to-cherrapunji-cabs/"
+          }
+        ],
+        [
+          {
+            "text": "Guwahati to Kaziranga Cabs",
+            "href": "/cars/guwahati-to-kaziranga-cabs/"
+          }
+        ],
+        [
+          {
+            "text": "Shillong to Guwahati Cabs",
+            "href": "/cars/shillong-to-guwahati-cabs/"
+          }
+        ],
+        [
+          {
+            "text": "Shillong to Guwahati Airport Cabs",
+            "href": "/cars/shillong-to-guwahati-airport-cabs/"
+          }
+        ],
+        [
+          {
+            "text": "Shillong to Guwahati Shared Cabs",
+            "href": "/cars/shillong-to-guwahati-shared-cabs/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Shillong to Cherrapunjee Cabs",
+            "href": "/cars/shillong-to-cherrapunji-cabs/"
+          }
+        ],
+        [
+          {
+            "text": "Shillong to Dawki Cabs",
+            "href": "/cars/shillong-to-dawki-cabs/"
+          }
+        ],
+        [
+          {
+            "text": "Shillong to Kaziranga Cabs",
+            "href": "/cars/shillong-to-kaziranga-cabs/"
+          }
+        ],
+        [
+          {
+            "text": "Shillong Taxi",
+            "href": "/shillong-taxi/"
+          }
+        ],
+        [
+          {
+            "text": "Shillong Sightseeing Taxi",
+            "href": "/shillong-sightseeing-taxi/"
+          }
+        ],
+        [
+          {
+            "text": "Shillong Airport Taxi",
+            "href": "/shillong-airport-taxi/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Tempo Travellers Services"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Tempo Traveller in Guwahati",
+            "href": "/cars/tempo-traveller-in-guwahati/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Tempo Traveller in Shillong",
+            "href": "/cars/tempo-traveller-in-shillong/"
+          }
+        ]
+      ]
+    }
+  ]
+}

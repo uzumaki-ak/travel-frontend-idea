@@ -262,7 +262,7 @@ export function EnquiryForm({ copy, context = {} }: { copy: EnquiryFormCopy; con
         </Field>
 
         <fieldset className="flex min-w-0 flex-col gap-2">
-          <legend className="mb-2 label text-moss">{copy.labels.travellers}</legend>
+          <legend className="sr-only">{copy.labels.travellers}</legend>
           <div className="grid grid-cols-2 gap-4">
             <input
               type="number"
@@ -369,7 +369,8 @@ function Field({
 }) {
   return (
     <div className={`flex min-w-0 flex-col gap-2 ${wide ? "sm:col-span-2" : ""}`}>
-      <label htmlFor={id} className="label text-moss">
+      {/* The placeholder shows the field name; the label stays for screen readers. */}
+      <label htmlFor={id} className="sr-only">
         {label}
       </label>
       {children}

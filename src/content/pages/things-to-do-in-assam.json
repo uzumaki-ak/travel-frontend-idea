@@ -1,0 +1,1018 @@
+{
+  "url": "/things-to-do-in-assam/",
+  "key": "things-to-do-in-assam",
+  "template": "default",
+  "seo": {
+    "title": "Things to do in Assam | Kajaawa",
+    "description": "Talking about the north-east India, Assam is probably more beautiful than the other states of northeast as it has many beautiful locations.",
+    "canonical": "/things-to-do-in-assam/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  },
+  "hero": {
+    "src": "/media/home/guwahati-assasm-unsplash-1-kaga.jpg",
+    "alt": ""
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Things to Do in Assam"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Talking about the north-east India, Assam is probably more beautiful than the other states. With its ancient temples, distinct culture, and spectacular festivals, Assam has come up as one of the most intriguing locations to visit in northeast India. It is one of the Northeast’s Seven Sisters, providing the best combination of facilities for a calm surrounding."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Assam also has a number of tourism sites that attracts thousands of tourists from all over the globe. You may either buy in their bustling marketplaces, see wildlife in some of the renowned national parks, enjoy the festival with the Assamese, or simply savour the delectable food they provide with a bright grin – the decision is yours. But keep in mind that everything you do is going to be worthwhile and will stay with you for the rest of your life."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Popular Assam Packages"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Amazing Meghalaya Assam and Arunachal Pradesh Tour",
+          "href": "/tours/amazing-meghalaya-assam-and-arunachal-pradesh-tour/",
+          "images": [
+            "/media/home/Laitlum-Canyons-5-kaga.jpg"
+          ],
+          "duration": "13 Days/12 Nights",
+          "price": "₹33,000",
+          "lines": []
+        },
+        {
+          "title": "Enchanting Meghalaya Tour",
+          "href": "/tours/enchanting-meghalaya-tour/",
+          "images": [
+            "/media/home/Umiam-Lake-7-kaga.jpg"
+          ],
+          "duration": "10 Days/9 Nights",
+          "price": "₹37,100",
+          "lines": []
+        },
+        {
+          "title": "10 Days Mesmerizing Assam Tour",
+          "href": "/tours/10-days-mesmerizing-assam-tour/",
+          "images": [
+            "/media/home/Kaziranga-national-park-4-kaga.jpg"
+          ],
+          "duration": "10 Days/9 Nights",
+          "price": "₹7,499",
+          "lines": []
+        },
+        {
+          "title": "Majestic 10 Days Meghalaya Tour",
+          "href": "/tours/majestic-10-days-meghalaya-tour/",
+          "images": [
+            "/media/home/wei-sawdong-falls-2-kaga.jpg"
+          ],
+          "duration": "10 Days/9 Nights",
+          "price": "₹37,000",
+          "lines": []
+        },
+        {
+          "title": "Amazing Meghalaya Tour",
+          "href": "/tours/amazing-meghalaya-tour/",
+          "images": [
+            "/media/home/dawki-river-5-kaga.jpg"
+          ],
+          "duration": "9 Days/8 Nights",
+          "price": "₹33,100",
+          "lines": []
+        },
+        {
+          "title": "9 Days Meghalaya Assam Arunachal Tour Package",
+          "href": "/tours/9-days-meghalaya-assam-arunachal-tour-package/",
+          "images": [
+            "/media/home/Seven-Sisters-Falls-3-kaga.jpg"
+          ],
+          "duration": "9 Days/8 Nights",
+          "price": "₹29,100",
+          "lines": []
+        },
+        {
+          "title": "Guwahati Kaziranga Shillong Cherrapunji Tour Package",
+          "href": "/tours/guwahati-kaziranga-shillong-cherrapunji-tour-package/",
+          "images": [
+            "/media/home/umiam-lake-26-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,330",
+          "lines": []
+        },
+        {
+          "title": "8 Days Tour of Meghalaya and Arunachal Pradesh",
+          "href": "/tours/8-days-tour-of-meghalaya-and-arunachal-pradesh/",
+          "images": [
+            "/media/home/Seven-Sisters-Falls-4-kaga.jpg"
+          ],
+          "duration": "8 Days/7 Nights",
+          "price": "₹25,700",
+          "lines": []
+        },
+        {
+          "title": "8 Days Meghalaya Holiday Tour",
+          "href": "/tours/8-days-meghalaya-holiday-tour/",
+          "images": [
+            "/media/home/Umiam-lake-1-kaga.jpg"
+          ],
+          "duration": "8 Days/7 Nights",
+          "price": "₹29,250",
+          "lines": []
+        },
+        {
+          "title": "Wildlife Tour of Kaziranga with Meghalaya",
+          "href": "/tours/wildlife-tour-of-kaziranga-with-meghalaya/",
+          "images": [
+            "/media/home/Dainthlen-Falls-1-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,350",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Things to Do in Assam"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Visit Guwahati"
+    },
+    {
+      "type": "image",
+      "src": "/media/home/guwahati-assasm-unsplash-1-kaga.jpg",
+      "alt": "Nohkalikai Falls"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The other seven sisters locations are all accessible from Guwahati, the largest and wealthiest city in the region and the gateway to the northeast. Guwahati’s tourist attractions are a mix of historic and contemporary locations, while there are a few interesting temples to explore in this featureless city that is primarily made of glass and concrete. If you go through its back alleys and ancient quarters, you will be able to rescue a significant amount of local taste that clings despite its suburban development of ponds, palm trees, modest single-story traditional dwellings, and old colonial-era palaces. On the southern bank of the Brahmaputra River, it is the populous state in Assam and the Northeast. In Northeast India, the city of temples is noted for its many old temples. Sati’s incarnation, Goddess Kamakhya, is honoured at the temple. When Vishnu, in an effort to preserve the cosmos from Shiva’s tandava or dance of destruction, cut her dead body into 51 pieces with his sudarshan chakra, Sati’s yoni, or creative organ, is said to have landed on Nilachal hill. Navagraha Temple, Balaji Temple, and Umananda Temple, which is located on an island in the Brahmaputra River, are a few more historic temples in the city. You may also visit the state Zoo. The British heritage may still be seen in the architecture and eating habits of the people. Meghalaya, Kohima, Kaziranga National Park, Tawang, Imphal, Dirang, Tezpur, Bomdila, and more destinations are accessible from here. Northeast India is a hidden gem, and if you want to see the best of India, you shouldn’t miss this area with its breathtaking vistas, amazing cultural variety within each state, and the pristine Himalayan range with some of the highest peaks in the world. Guwahati’s tourism attractions are well worth a visit at least once."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Our Popular Guwahati Tours and Activities"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Guwahati Shillong Cherrapunji Tour Package",
+          "href": "/tours/guwahati-shillong-cherrapunji-tour-package/",
+          "images": [
+            "/media/tours/seven-sister-falls-8-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,420",
+          "lines": []
+        },
+        {
+          "title": "Guwahati Kaziranga Shillong Cherrapunji Tour Package",
+          "href": "/tours/guwahati-kaziranga-shillong-cherrapunji-tour-package/",
+          "images": [
+            "/media/tours/umiam-lake-28-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,330",
+          "lines": []
+        },
+        {
+          "title": "Splendid Guwahati Shillong Cherrapunji Tour",
+          "href": "/tours/splendid-guwahati-shillong-cherrapunji-tour/",
+          "images": [
+            "/media/home/Umiam-Lake-10-kaga.jpg"
+          ],
+          "duration": "5 Days/4 Nights",
+          "price": "₹ 18,100",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Explore the Charm of Jorhat"
+    },
+    {
+      "type": "image",
+      "src": "/media/home/assam-unsplash-1-kaga.jpg",
+      "alt": "Double Decker Living Root Bridge"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Jorhat is a charming city recognised also as Tea Capital of the globe because to the abundance of tea plants here. In the heart of the Brahmaputra Valley, in the Indian state of Assam, sits this administrative district. A number of the most significant historical structures in Assamese culture may be found in the city. It not only allows the town to become one of the largest tea growers, but tea plantations have been a part of Jorhat’s history for centuries. A must-see destination is the Manjuli Islands, the largest river island in the world. UNESCO designated this location as a global natural heritage site, and it has a rich cultural and religious history. The Kakochang Falls, the Tocklai Tea Research Facility, the Gibbon Wildlife Reserve, and a plethora of other additional attractions. You may explore the well-known Raja Maidam Park, Nimati Ghat in the morning, the revered Burigosain Devalay Temple, and Sukapha Samannay Kshetra while you’re in jorhat. You will undoubtedly have a good time at these locations since they provide incredible experiences that will last a lifetime. A visit to the famed Kaziranga National Park will provide you with information about the wild creatures that live in their natural habitat. The interaction with them will be incredible, and you will be able to attentively examine them while also having fun with them."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Tezpur"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Tezpur is a city and urban conglomeration in the Sonitpur region of Assam, India, and is frequently referred to as the “Social Capital of Assam.” Beautiful tea gardens surround this place. Additionally, the paddy fields go on forever. Apart from being a cultural centre, it is also an educational destination with a rich history. The Bamuni Mountains, which have a hint of Gupta style architecture, the Jyoti-Bishnukhelpathar at Dadhara, which hosts numerous cultural occasions including dances like Bihu and Bagurumba, Nameri Nature Reserve, Agnigarh, one of Tezpur’s most fabled fortresses, Padum Pukhuri, a lotus lake with an island in it, and a plethora of are on the list of must-see locations. The Cole Stop, also known as the Tezpur Railway Station, is one of the most popular things to do in Tezpur. Chitralekha Udyan is rich with exciting activities, scenic splendour, and the ruins of Bamuni Hills. There are some hills where you may sit and think, and there are lakes where you can go rowing, canoeing, and do other water sports. Tezpur experiences scorching summers from March to July and winters between November and February. The rainy season, which stays from July through September, brings a lot of rain to the city."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Featured Assam Tours"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "10 Days Mesmerizing Assam Tour",
+          "href": "/tours/10-days-mesmerizing-assam-tour/",
+          "images": [
+            "/media/home/assam-unsplash-2-kaga.jpg"
+          ],
+          "duration": "10 Days/9 Nights",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "6 Days Assam Meghalaya Tour with Kaziranga",
+          "href": "/tours/assam-meghalaya-tour-with-kaziranga/",
+          "images": [
+            "/media/tours/meghalaya-mountains-3-kaga.jpg"
+          ],
+          "duration": "6 Days/5 Nights",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "9 Days Meghalaya Assam Arunachal Tour Package",
+          "href": "/tours/9-days-meghalaya-assam-arunachal-tour-package/",
+          "images": [
+            "/media/home/Seven-Sisters-Falls-3-kaga.jpg"
+          ],
+          "duration": "9 Days/8 Nights",
+          "price": "₹29,100",
+          "lines": []
+        },
+        {
+          "title": "Mesmerizing Assam and Meghalaya Tour",
+          "href": "/tours/mesmerizing-assam-and-meghalaya-tour/",
+          "images": [
+            "/media/home/mawphlang-sacred-forest-kaga-1.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Splendid 4 Days 3 Nights Assam Meghalaya Tour",
+          "href": "/tours/splendid-assam-meghalaya-tour/",
+          "images": [
+            "/media/tours/Meghalaya-1-kaga.jpg"
+          ],
+          "duration": "4 Days/3 Nights",
+          "price": "₹13,650",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Dibrugarh"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Dibrugarh, located in the state of Assam, is a colourful, dynamic, but small city. It is unsurprising that this region is renowned as the Tea City of India given the quantity of tea harvests that are grown here. The site is also regarded as one of the top main destinations in India’s Eastern hemisphere, with similar towns such as Guwahati and Bhubaneswar. The area is gradually earning a reputation as the largest industrial and communication centre in the stunning North East of India. For a number of reasons, Dibrugarh is recognised as one of the greatest tourist attractions in the North East. The city not only has beautiful green plantations, but it also provides guests with a range of experiences, including adventurous activities. The city is simultaneously perceived as being extremely developed. The distance between Dibrugarh and Guwahati, one of Assam’s major cities, is around 430 kilometres. Given its modest size, it is remarkable that the town is also well connected to the rest of India by several modes of transportation, including train, road, and air. As a result, going to Dibrugarh is not a tough undertaking. Visitors may easily get to this ideal vacation resort and have a fantastic time. Other things that this town is widely renowned for include many others. For instance, it includes enormous projects like the Polymers Limited and the Brahmaputra Cracker, which may be India’s longest rail-road projects. What are the proposed urban infrastructure projects designed to make Dibrugarh a livelier city? In the midst of all this, the tourism sector contributes significantly to the regional economy. The hospitality industry, which encompasses inns, dining establishments, bed-and-breakfasts, activity providers, and more, is likewise well-organized."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "5. Visit Sonitpur"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "In the Indian region of Assam, Sonitpur serves as an administrative region. Sonitpur’s name translates to “City of Blood.” Sonitpur is tucked away here between Brahmaputra Valley, which serves as its southern border, and the slopes of the Himalayas. It also has significant natural beauty and wildlife hotspots, with various wildlife sanctuaries and national parks located in and near Sonitpur. Anyone seeking to get away from the rush and bustle of city life and be surrounded by evergreen parks, historic temples, historical ruins, and more can visit Sonitpur. The timberlands of Sonitpur district are made up of semi-evergreen forests, soggy evergreen woods, bamboo forests, and hydrophytes in the marshes. The Nameri and Orang Nature Reserve, the Burachapori Wildlife Reserve, and the Sonai Rupai Wildlife Reserve are some of Sonitpur’s top tourist destinations. The Regional Museum, Bamuni Pahar, and the Rock Garden are some of Sonitpur’s additional attractions. Sonitpur District is located in the Tropical Rainforest climatic zone, according to Koppen’s climate classification, and has a hot and humid climate. The average summertime temperature is 27 degrees Celsius, which is hot and muggy."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "6. Discover Tinsukia"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "480 kms to the northeast of Guwahati lies the industrial area of Tinsukia in the Assam state. The first known oil refinery in India is located at Digboi, while open-pit coal mining is common in places like Margherita and Ledo. Tinsukia is a major commercial centre in Assam. Tinsukia, one of Assam’s most popular tourist spots, provides visitors with a unique combination of pleasure, culture, and excitement. Tinsukia is a traveler’s paradise, with acres of luscious vegetation, various kinds of wildlife, extensive tea plantations, and historical architecture. Dibru Saikhowa Nature Reserve and Dihing Patkai Wildlife Reserve, two of the state’s most outstanding animal sanctuaries, are located in the Tinsukia region. Other attractions involve Margherita, Assam’s coal empress, which is filled with lush tea plantations, Sadiya, a tiny town in the Foothills of the himalayas, the Tilinga Temple dedicated to Lord Shiva, where “Tilinga” stands for “bell,” Rukmini Island, which is home to numerous migratory and native birds for bird watching, and several others. The people who live here are humble and simple, and they have preserved Assamese culture, food, festivals, and religion. Dance and music are essential components of Tinsukia festivals and Tinsukia culture. Bihu, Ali Yes Ligang, Saghi Festival, and other holidays are celebrated. The climate here is generally moderate, warm, and temperate. Summers have significantly more precipitation than winters."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "7. Take Bogamati Tour"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Bogamati is located between two mountain ranges on the Indo-Bhutan border. It is now a popular picnic location at the mouth of the ‘Barnadi’ river. The name ‘Bogamati’ translates to a white river in Assamese and derives from the large amounts of white sand and stone on the stream’s banks. The breathtaking vista of the Bhutan Hills is what draws visitors to these Assam tourist attractions. Moina Pukhuri is a hiking destination, and walking across the steep hills is an unforgettable experience. A river is close by, and Manas Soushi Khongkhor is an environmental area with a stunning view of the mountains. To enjoy the local food in Bhutan, one can drive across the shallow river water or climb to the nearby golden Buddha statue. There are a few other adventure games offered, including river rafting, hiking, and paragliding."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "8. Seek Thrill in Nagaon"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Nagaon, formerly known as Nowgaon, is a city in Assam located 121 kilometres east of Guwahati. Nagaon, Assam, is a magnificent region that is ornamented with lavish landscapes, lush woods, and canals. It draws many adventure seekers from all over the world since it is home to a thousand different species of flora and fauna and a well-known wildlife refuge. It is well-known among wildlife aficionados for being the location of the famed Kaziranga National Park. Tourists like spending time here on nature paths and seeing numerous migratory and resident birds. Tourists can also enjoy great adventure activities in Nagaon. Tourists may partake in a range of adventure sports, including as rowing, fishing, and cruises, at the river port on the Brahmaputra. Several of the most stunning tourist destinations may be found in Nagaon, including Nandeswar Devalaya, Manas Nature Reserve, Tukeswari, and numerous others. You may spend time here marvelling with your loved ones as well as participating in various adventure activities. Nagaon has a tropical environment and is situated 15 metres above sea level. The annual average temperature is 26 degrees Celsius, and there is 2400 millimetres of precipitation per year."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Popular Assam Honeymoon Tour Packages"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Enchanting Meghalaya Tour",
+          "href": "/tours/enchanting-meghalaya-tour/",
+          "images": [
+            "/media/home/Umiam-Lake-7-kaga.jpg"
+          ],
+          "duration": "10 Days/9 Nights",
+          "price": "₹37,100",
+          "lines": []
+        },
+        {
+          "title": "8 Days Meghalaya Holiday Tour",
+          "href": "/tours/8-days-meghalaya-holiday-tour/",
+          "images": [
+            "/media/home/Umiam-lake-1-kaga.jpg"
+          ],
+          "duration": "8 Days/7 Nights",
+          "price": "₹29,250",
+          "lines": []
+        },
+        {
+          "title": "Mesmerizing Assam and Meghalaya Tour",
+          "href": "/tours/mesmerizing-assam-and-meghalaya-tour/",
+          "images": [
+            "/media/home/dawki-river-6-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Mesmerising 7 Days Assam Meghalaya Tour",
+          "href": "/tours/mesmerising-7-days-assam-meghalaya-tour/",
+          "images": [
+            "/media/home/scenic-mountains-meghalaya-1-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,380",
+          "lines": []
+        },
+        {
+          "title": "Romantic Meghalaya Tour",
+          "href": "/tours/romantic-meghalaya-tour/",
+          "images": [
+            "/media/home/Umngot-River-1-kaga.jpg"
+          ],
+          "duration": "6 Days/5 Nights",
+          "price": "₹19,650",
+          "lines": []
+        },
+        {
+          "title": "Splendid Shillong Cherrapunji Tour",
+          "href": "/tours/splendid-shillong-cherrapunji-tour/",
+          "images": [
+            "/media/home/dawki-river-4-kaga.jpg"
+          ],
+          "duration": "6 Days/5 Nights",
+          "price": "₹21,800",
+          "lines": []
+        },
+        {
+          "title": "Romantic Shillong Cherrapunji Tour",
+          "href": "/tours/romantic-shillong-cherrapunji-tour/",
+          "images": [
+            "/media/home/wei-sawdong-falls-3-kaga.jpg"
+          ],
+          "duration": "6 Days/5 Nights",
+          "price": "₹21,430",
+          "lines": []
+        },
+        {
+          "title": "Shillong Cherrapunji Honeymoon Tour",
+          "href": "/tours/shillong-cherrapunji-honeymoon-tour/",
+          "images": [
+            "/media/home/Wei-Sawdong-Falls-4-kaga.jpg"
+          ],
+          "duration": "5 Days/4 Nights",
+          "price": "₹17,600",
+          "lines": []
+        },
+        {
+          "title": "Meghalaya Adventure Honeymoon Tour",
+          "href": "/tours/meghalaya-adventure-honeymoon-tour/",
+          "images": [
+            "/media/home/Double-Decker-5-kaga.jpg"
+          ],
+          "duration": "5 Days/4 Nights",
+          "price": "₹17,500",
+          "lines": []
+        },
+        {
+          "title": "5 Days Meghalaya Offbeat Tour",
+          "href": "/tours/meghalaya-offbeat-tour/",
+          "images": [
+            "/media/home/mawphlang-sacred-forest-kaga-1.jpg"
+          ],
+          "duration": "5 Days/4 Nights",
+          "price": "₹17,520",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "9. Dispur"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Dispur is a charming place in Assam that is adorned with expansive views and unique cultures. This location’s unique tribal culture, as well as its vibrant flora and wildlife, entices nature enthusiasts and visitors alike. Some prominent structures and landmarks in the city include the state emergency operations, the Assam secretariat, and the state legislature house. Dispur is particularly well-known for its water activities and adventure activities, which draw visitors from all over the world. You’re welcome to go hiking and camp out overnight while you’re here. Dispur is also a popular destination for tourism excursions. Sualkuchi, Assam State Emporium, Kamakhya Temple, Assam State Zoo, Navagraha Temple, Botanical Gardens, and Guwahati Planetarium are all worth a visit. You may appreciate both hot summer days and chilly winter days in Dispur because of its wonderful year-round climate. Travelers who appreciate being outside and engaging in outdoor activities will find it to be the perfect location. Rare rainstorms that accompany winters add to the beauty of the surrounding landscape."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "10. Witness Karimganj"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Karimganj is a district in the southernmost section of Assam, a state in India’s northeastern region. Karimganj is located between the towns of Chhatachura, Adamail, and Duhalia. Aside from grasslands, woodlands, and hillocks, three important streams run through the area: the Kushiara, Longai, and Shingla. If you’re searching for a setting that screams nature from every inch of land, Karimganj may be your dream getaway. The lush vegetation surrounding you to delight your sense of sight and the sounds of gushing streams singing songs in your ears would make your vacation memorable in every way. Additionally, a British-built fortress is present. The Barak River revitalises the castle even further. Another attractive attraction is the Malegarh Crematorium of Sepoy Revolt Troopers. Son Beel is Karimganj’s largest wetland. Karimganj is one such Assam vacation location that attracts hikers. It is well-known for its handicrafts and jute items, which can be seen at the district’s local markets. During your stay in Karimganj, you may go on scenic trips to the Chhatachura Range, the Adamail Range, the Duhalia Range, the River Kushiara, the River Longai, and the River Singla. You may enjoy river sports like rowing and fishing. Karimganj’s climate differs from that of some of its neighbouring towns. July is the warmest month here, while January is the coldest.The driest and windiest months are August and April respectively."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "11. Digboi"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Digboi, known as the “Oil City of Assam,” is a town and town area committee in the region of Tinsukia in the north-eastern section of the state of Assam, India. The term “dig-boy-dig,” which the English encouraged the workers to use when they were digging for crude oil, is said to have given the town its name. The Digboi refinery is frequently cited as the birthplace of the Indian oil industry. The ceremony was held in the month of December. One of the oldest refineries still in use, it claims to be Asia’s first refinery. While constructing a railway line in the Digboi district in 1867, oil was unintentionally discovered. The charming town of Digboi, with its beautiful animals and tea plantations, is the perfect place to spend your vacation. The Digboi Oil Refinery is the most visited tourist destination. Other distinctive qualities of Digboi include handicrafts, textiles, and a natural preserve. The 18-hole golf course that was developed in England is today regarded as the best in Assam. In Assam’s largest nature reserve, Dibru Saikhowa Natural Life Sanctuary, which is 60 kilometres from Digboi, you may see the Royal Bengal Tiger, cheetahs, Indian elephants, and more than 300 different species of birds. The War Cemetery and Ridge Point are two other Digboi tourist attractions. In Digboi, the dry season is mild and mostly clear, in contrast to the rainy season’s humidity, tension, and general darkness."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Assam Day Tours"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Scuba Diving in Meghalaya",
+          "href": "/tours/scuba-diving-in-meghalaya/",
+          "images": [],
+          "duration": "",
+          "price": "₹3,200",
+          "lines": [
+            "45 min"
+          ]
+        },
+        {
+          "title": "Paragliding in Nongjrong",
+          "href": "/tours/paragliding-in-nongjrong/",
+          "images": [
+            "/media/home/Paragliding-Unsplash-1-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": [
+            "30 Mins"
+          ]
+        },
+        {
+          "title": "Bungee Jumping in Meghalaya",
+          "href": "/tours/bungee-jumping-in-meghalaya/",
+          "images": [
+            "/media/home/Bungee-Jumping-in-Meghalaya.jpg"
+          ],
+          "duration": "",
+          "price": "₹3,000",
+          "lines": [
+            "30 Mins"
+          ]
+        },
+        {
+          "title": "Cliff Jumping in Dawki, Shnongpdeng",
+          "href": "/tours/cliff-jumping-in-dawki-shnongpdeng/",
+          "images": [
+            "/media/home/dawki-river-3-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "₹400",
+          "lines": [
+            "20 min"
+          ]
+        },
+        {
+          "title": "Zip Lining in Dawki, Meghalaya",
+          "href": "/tours/zip-lining-in-dawki-meghalaya/",
+          "images": [
+            "/media/home/Shnongpdeng-1-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "₹500",
+          "lines": [
+            "15 min"
+          ]
+        },
+        {
+          "title": "Kayaking in Dawki, Shnongpdeng Meghalaya",
+          "href": "/tours/kayaking-in-dawki-shnongpdeng-meghalaya/",
+          "images": [
+            "/media/home/Shnongpdeng-Kayaking-1-kaga.jpg"
+          ],
+          "duration": "1 hour",
+          "price": "₹500",
+          "lines": []
+        },
+        {
+          "title": "Snorkeling in Dawki, Shnongpdeng Meghalaya",
+          "href": "/tours/snorkeling-in-dawki-shnongpdeng-meghalaya/",
+          "images": [],
+          "duration": "1 hour",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Safari Booking at Kaziranga National Park",
+          "href": "/tours/elephant-and-jeep-safari-at-kaziranga-national-park/",
+          "images": [
+            "/media/home/Kaziranga-national-park-4-kaga.jpg"
+          ],
+          "duration": "1-2 hours",
+          "price": "₹1,000",
+          "lines": []
+        },
+        {
+          "title": "Jeep Safari at Kaziranga National Park",
+          "href": "/tours/jeep-safari-at-kaziranga-national-park/",
+          "images": [
+            "/media/home/Kaziranga-national-park-5-kaga.jpg"
+          ],
+          "duration": "1-2 hours",
+          "price": "₹1,000",
+          "lines": []
+        },
+        {
+          "title": "Elephant Safari Booking at Kaziranga National Park",
+          "href": "/tours/elephant-safari-at-kaziranga-national-park/",
+          "images": [
+            "/media/home/Kaziranga-National-Park-1-kaga.jpg"
+          ],
+          "duration": "1-2 hours",
+          "price": "₹1,500",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "12. Sivasagar"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "In India’s Assam state, Sivasagar serves as the district’s administrative hub. The enormous lake Sivasagar, which is situated in the centre of the city, is where the name of the place comes from. This well-known Assamese destination is surrounded by a variety of historical landmarks and a wealth of natural beauty. Sivasagar tourism is well known for its artistic royal residences and Ahom buildings. This place offers a wide range of other attractions in addition to its gorgeous surroundings and beautiful slopes. The town’s most famous landmark is the majestic Sivasagar Tank. The three important temples that surround the tank are the Shivadol, Devidol, and Vishnu Dol. On the banks of Sivasagar Lake, Sivadol is the tallest Shiva shrine. The royal home of the Ahom kings is the Talatal Ghar. Ahom emperors are said to have viewed elephant fights and other events from Rang Ghar, a 2 different round structure. The Tai Ahom Museum displays the heritage of the Ahom Dynasty. While in Sivasagar, you ought to see the Talatal Ghar, Ahom Museum, Rang Ghar, Charaideo, Joysagar Tank, Shivadol, and Temples. Historical monuments and heritage places should awe you. At a height of around 95 m above sea level, Sivasagar has a nice and generally mild environment. Sivasagar’s average annual temperature is 23.7 degrees Celsius, and the average rainfall is roughly 2432 mm."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "13. Silchar"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Cachar, often known as the “Island of Peace,” is located along the country’s northern border and serves as the district capital of Silchar. Due to its natural beauty, extensive and varied cultural history, and improved infrastructure, Silchar, which is situated on the banks of the River Barak, draws an unparalleled amount of tourists. Silchar is a charming small town in its own right. The village is surrounded by the river Barak, which adds to its allure. The Barak Valley includes Silchar and a few other surrounding towns and cities since the Barak flows through this region. Among Silchar’s tourist destinations are the ISKCON Temple, Khaspur, Kancha Kali Temple, Bhubhan Temple, Gandhi Bagh and Maniharan Tunnel. One of Silchar’s most stunning lakes, Dolu Lake is a photographer’s paradise. This lake is a nice spot to unwind by yourself or with loved ones. There are also several tea estates in Silchar that produce the best tea in the region. Silchar’s average summer temperature is 37°C, while its winter temperature is 23°C. The winter season is ideal for taking in Silchar’s magnificent splendour."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "14. Engage in the beauty of Majuli Island"
+    },
+    {
+      "type": "image",
+      "src": "/media/pages/Majuli-Island-1-kaga.jpg",
+      "alt": "Laitlum Canyons"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Greetings to the first island district of India, where the mighty Brahmaputra and its tributaries surrounding you. The city of Jorhat, which is 14 kilometres away from Neemati Ghat, may be reached by ferry in order to visit this residential neighbourhood. The historical and cultural context of this place is crucial; it is clearly described by the existence of tribes like the Misings and Doris, and it is interesting to observe how they celebrate Neo-Vaishnavism heritage. Over 600 “Satras” or monasteries, constructed between the 15th century and the present, add to Majuli’s lively atmosphere and make it a unique place to visit in Assam. The “Krishna Rasleela” is famous in Dakhinpat, Garamurh, Kamalabari, and Auniati, where residents trained in Sattriya Classical dance whirl to the beat of drums and cymbals. Majuli is noted for its handloom, ceramics, masks, Ali Aye festival in February, winter sunsets, beautiful birds, and wetlands where they live. This location has a great deal of potential to brighten and ease the lives of travellers."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Majuli Tours"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Amazing Majuli Tour",
+          "href": "/tours/amazing-majuli-tour/",
+          "images": [
+            "/media/pages/majuli-2-kaga.jpeg"
+          ],
+          "duration": "4 Days 3 Nights",
+          "price": "₹13,450",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "15. Kaziranga National Park"
+    },
+    {
+      "type": "image",
+      "src": "/media/home/Kaziranga-National-Park-5-kaga.jpg",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "This National Park is a location that transports you away from your daily routine and arranges a spectacular experience with savage tigers, elephants, and rhinos while you unwind on an elephant or vehicle safari. Numerous varieties of flora and fauna, including waterlilies, elephant grass, and tropical trees, surround the abundance of marshes and lakes, which swamp deer, Gaur, Sambhar, and hog deer love. This park is situated in the Nagaon and Golaghat districts, 200 kilometres from Guwahati, and is conveniently accessible via road and train. Those who want to travel by air must first get to Guwahati airport. The greatest accommodations with lots of amenities are available inside the Kaziranga National Park. We are convinced you will want to visit Kaziranga if capturing photos in a natural and wildlife setting, surrounded by hills and large trees, is on your bucket list. One of Assam’s most well-known tourist attractions, this one shouldn’t be missed."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Kaziranga Tours and Activities"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Kaziranga Weekend Tour Package",
+          "href": "/tours/kaziranga-weekend-tour-package/",
+          "images": [
+            "/media/home/Kaziranga-national-park-5-kaga.jpg"
+          ],
+          "duration": "2 Days/1 Night",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "7 Days Kaziranga Meghalaya Wildlife Trip",
+          "href": "/tours/kaziranga-meghalaya-wildlife-trip/",
+          "images": [
+            "/media/tours/kaziranga-natioanl-park-4-kaga.jpg"
+          ],
+          "duration": "7 Days/6 Nights",
+          "price": "₹25,300",
+          "lines": []
+        },
+        {
+          "title": "Elephant Safari Booking at Kaziranga National Park",
+          "href": "/tours/elephant-safari-at-kaziranga-national-park/",
+          "images": [
+            "/media/tours/Kaziranga-National-Park-kaga.jpg"
+          ],
+          "duration": "1-2 hours",
+          "price": "₹1,500",
+          "lines": []
+        },
+        {
+          "title": "Jeep Safari at Kaziranga National Park",
+          "href": "/tours/jeep-safari-at-kaziranga-national-park/",
+          "images": [
+            "/media/tours/jeep-safari-kaziranga-1-kaga.jpg"
+          ],
+          "duration": "1-2 hours",
+          "price": "₹1,000",
+          "lines": []
+        },
+        {
+          "title": "Safari Booking at Kaziranga National Park",
+          "href": "/tours/elephant-and-jeep-safari-at-kaziranga-national-park/",
+          "images": [
+            "/media/pages/Kaziranga-National-Park-6-kaga.jpg"
+          ],
+          "duration": "1-2 hours",
+          "price": "₹1,000",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "16. Take a Tour of Hajo"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "It is a well-known destination in Assam and a historic pilgrimage town on the banks of the Brahmaputra that is about 24 kilometres northwest of Guwahati and easily reachable by roads. The entire Hajo region is magnificently studded with temples and religious relics, each one as elegant as a diamond. The combination of three religions, Hindu, Buddhist, and Muslim, is an enthralling aspect of Hajo. Gorgeous Hayagriva Madhava Mandir doorway may be found on one side, while the Muslim holy site of Hajo Powa Mecca can be found on the opposite side. The temples are gleaming with antique sculptures cut into the same stone and are visited daily by hundreds of people. Hajo’s attraction is increased by the fact that it is situated beside the Brahmaputra River’s banks. Some of the temples were built during the reign of the regional Ahom ruler in the 18th century and are truly precious. Beauty is in the details, and this reality may be seen among the lush green towering trees, diverse topography, the heart of Buddhist Nirvana, and the waters of the Brahmaputra."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "17. Barpeta"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The “Land of the Satras” is a well-known nickname for Barpeta. Manas National Park, a UNESCO World Heritage Site, has a stunning scenery and is home to a wide range of animals including panthers, tigers, elephants, Bengal floricans, Himalayan Black Bears, and many more. Barpeta Satra, one of the holiest locations to visit in Assam, has a popular sanctuary and a Kirtanghara, Assam’s largest hall where devotees gather to worship to the almighty. The hallowed shrine’s walls and ceilings are adorned with painted wooden planks. Baghar Hill provides a fantastic perspective of the Brahmaputra River, allowing you to capture the majestic natural beauty in your lenses. The Manas River, which flows through town, is another beautiful sight to behold from here. Dargah of Syed Shanur Dewan is a particular site for Muslims since it is extremely tranquil and peaceful."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "18. Attend Tea Festival"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "The Tea Festival takes place in the district of Jorhat in India’s northeastern state of Assam. Jorhat is well-known for its enormous tea gardens and serves as the tea industry’s nerve centre. Jorhat also boasts the world-famous Teklai Experimental Centre. This location conducts research to discover new tea types and the healing properties of green tea. In addition, Majuli, the biggest island on the Brahmaputra, and the Nambiar Forest Reserve are accessible from Jorhat. There are various monasteries in Majuli, and the Nambiar Forest Reserve is well-known for its rejuvenating hot spring. During your Assam tour, see the Tea Festival and other local attractions. Every year between November and January, the Tea Festival in Jorhat, Assam, is celebrated with much delight, fun, and amusement."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Explore our Tour Packages for Assam"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Assam Tour Packages",
+          "href": "/assam-tour-packages/",
+          "images": [
+            "/media/pages/assam-1-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Guwahati Tour Packages",
+          "href": "/guwahati-tour-packages/",
+          "images": [
+            "/media/tours/Guwahati-Shillong-Road-1-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Kaziranga Tour Packages",
+          "href": "/kaziranga-tour-packages/",
+          "images": [
+            "/media/tours/kaziranga-natioanl-park-5-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Majuli Tour Packages",
+          "href": "/dawki-tour-packages/",
+          "images": [
+            "/media/pages/Majuli-Island-1-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "19. Try local cuisines"
+    },
+    {
+      "type": "p",
+      "content": [
+        {
+          "text": "Assamese Authentic Dietary: Assam is a state in the north-east of India, and its way of life, food habits, and culture differ from other states in India. Assamese cuisine is distinct, one-of-a-kind, and flavorful. If you like to sample new meals and local cuisines, you should go to Assam and enjoy their fantastic and tasty traditional cuisine that will undoubtedly delight your taste buds. The meals’ distinguishing feature is that they prefer predominantly roasted and steamed ingredients. The primary food consumed in the region is rice, which comes in a variety of varieties including Joha, Saul Bora, Basmati, Japonica, and others. Mustard oil is utilised in practically every meal that can be found in the state. Bamboo shoots, bananas, jackfruits, olives, and other fruits and vegetables are commonly utilised. They enjoy food that is not hot but has a lot of other rich spices such as cumin, mustard, ginger, garlic, coriander, fenugreek, cardamom, panch foran, and a few more things. Bamboo shoots are commonly used to roast poultry and mutton, as well as to cook rice. Assam’s silkworm cuisine is the most popular and celebrated meal in the state; it is a must-try if you visit. On special occasions, they also offer many outstanding sweet meals and sweets, such as pithas, goor ka kheer, coconut laddoos, coconut pithas, and many more."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Travel Guides"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "title": "Things to do in Shillong",
+          "href": "/things-to-do-in-shillong/",
+          "images": [
+            "/media/home/Umiam-Lake-7-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Guwahati To Shillong- A Complete Travel Guide",
+          "href": "/guwahati-to-shillong/",
+          "images": [
+            "/media/home/krang-suri-falls-10-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Shillong Tourism",
+          "href": "/shillong-tourism/",
+          "images": [
+            "/media/tours/Police-Bazar-2-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        },
+        {
+          "title": "Places to Visit in Shillong",
+          "href": "/places-to-visit-in-shillong/",
+          "images": [
+            "/media/tours/Shillong-Sunset-View-1-kaga.jpg"
+          ],
+          "duration": "",
+          "price": "",
+          "lines": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently Asked Questions on Things to do in Assam"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "1. Which is the most beautiful city in Assam?",
+          "answer": [
+            {
+              "text": "Guwahati is considered to be the most beautiful city, by the majority of tourists who visit Assam. Guwahati, the state capital of Assam, is a well-known tourist destination. You'll be lucky if you see a one-horned rhinoceros, a rare species seen in Guwahati. Because of its natural beauty, the city is recognised as Assam's most attractive city."
+            }
+          ]
+        },
+        {
+          "question": "2. What are the most famous foods of Assam?",
+          "answer": [
+            {
+              "text": "Assamese cuisine offers a wide range of flavorful dishes, from mildly spicy to richly seasoned, and from vegetarian meals to hearty non-vegetarian curries. When in Assam, don’t miss tasting its signature dishes like Khaar, Masor Tenga, Aloo Pitika, Duck Meat Curry, and Spiced Silkworm. ➤"
+            },
+            {
+              "text": "Khaar",
+              "bold": true
+            },
+            {
+              "text": ": It is a key non-vegetarian delicacy in the traditional Assamese thali, made with khaar as the main ingredient along with raw papaya, taro, and pulses. Cooked with dry banana leaves for a distinct flavour, it is usually served with rice at lunch. ➤"
+            },
+            {
+              "text": "Masor Tenga",
+              "bold": true
+            },
+            {
+              "text": ": This light, tangy fish curry, called Tenga, gets its sour flavor from tomatoes, raw mango, lemon, or elephant apple. Mildly spiced and easy to digest, it’s perfect for hot weather. ➤"
+            },
+            {
+              "text": "Aloo Pitika",
+              "bold": true
+            },
+            {
+              "text": ": It is Assam’s take on mashed potatoes; boiled and mashed, then mixed with mustard oil, onions, coriander, salt, and ginger. Its soft texture and spicy mustard flavour make it a comforting Assamese side dish, with a fish version for non-vegetarians. ➤"
+            },
+            {
+              "text": "Duck meat Curry",
+              "bold": true
+            },
+            {
+              "text": ": Assam is the best place to try duck meat. The Assamese duck curry, often cooked with ash gourd, is rich and flavorful, with variations using lentils, sesame, or pumpkin. Hearty and nutritious, it’s a special-occasion dish. ➤"
+            },
+            {
+              "text": "Spiced Silkworm",
+              "bold": true
+            },
+            {
+              "text": ": When we think of Assam’s unique cuisine, silkworms often come to mind. The pupa is removed from the cocoon, stir-fried for a crispy texture, and seasoned with Indian spices. The result is crunchy on the outside and soft inside which is a truly delightful delicacy."
+            }
+          ]
+        },
+        {
+          "question": "3. What is the best time to visit Assam?",
+          "answer": [
+            {
+              "text": "The ideal seasons to visit Assam are winter and summer, when the climate is pleasant. Winters are lovely but chilly, while summers are deliciously refreshing. However, avoid visiting Assam during the monsoon season, as the region suffers severe rains during those months. This natural beauty is located in the eastern Himalayan foothills, near the Brahmaputra river basin. The region is ideal for fragrant tea plantations, the harvest of which is famed around the world. There are wild life parks and reserves overflowing with unusual creatures like as the one-horned rhino and the Asian elephant, as well as several Asiatic bird species. Nature enthusiasts would especially appreciate a trip to Assam, which has many trails and charming villages. Assam tourism is quite amazing, with several must-see attractions. Summer or winter, Assam's magnificence will be shown to those who desire to discover this area. Prepare to be astounded by the sheer beauty of the location and its many natural and man-made attractions."
+            }
+          ]
+        },
+        {
+          "question": "4. What are the best shopping places in Assam?",
+          "answer": [
+            {
+              "text": "Assam has a wide range of shopping options. Aside from retail malls and buildings, roadside shopping is also popular here. Roadside markets provide a wide range of clothing, shoes, purses, and accessories for lower costs. Nothing beats shopping at a local market. In Guwahati's local markets, you may acquire items at a lower price and a wider variety of products. Some popular street markets in Guwahati are: ➤Fancy Bazar ➤Paltan Bazar ➤Maligaon ➤Pan Bazar ➤Chandmari ➤Silpukhuri ➤Ganeshguri "
+            },
+            {
+              "text": "Dibrugarh's famous shopping marketplaces are: ",
+              "bold": true
+            },
+            {
+              "text": " ➤New Market ➤Naliapol Bazaar ➤Chowkidinghee Bazaar ➤Amolapatty Tezpur, Assam, contains the well-known Chowk bazaar, which sells handloom and handicraft products. If you are in Silchar, visit the local bazars like as Sadarghat, Tullapatty, Srikona bara bazar, international market, Arunachal market, College road market, and so on."
+            }
+          ]
+        },
+        {
+          "question": "5. What are the Things to do in Assam?",
+          "answer": [
+            {
+              "text": "Assam, with its lush tea plantations, rich wildlife, and breathtaking natural beauty, is a paradise for nature lovers. The state offers numerous wildlife sanctuaries and exciting activities like tea garden walks, river cruises, hill treks, and river rafting. Assam is also famous for its delicious cuisine and the iconic Majuli, the world’s largest river island which is a must-visit."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

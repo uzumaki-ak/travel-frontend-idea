@@ -73,19 +73,6 @@ export function HeroSection() {
         </div>
       </div>
 
-      {/* Phones: a banner that opens the enquiry popup, in place of the panorama. */}
-      <div className="wrap mt-12 md:hidden">
-        <a href="#enquiry" className="group flex items-center justify-between gap-4 rounded-xl bg-river p-5 text-fog">
-          <span className="flex flex-col gap-1">
-            <span className="font-display text-[1.2rem] leading-tight font-bold tracking-[-0.02em]">Couldn&apos;t find what you&apos;re looking for?</span>
-            <span className="text-[0.88rem] text-fog/75">Tell us your plan and we&apos;ll call you back.</span>
-          </span>
-          <span className="grid size-11 shrink-0 place-items-center rounded-full bg-mandarin text-ink transition-transform duration-500 ease-out-expo group-hover:translate-x-1">
-            <ArrowRightIcon />
-          </span>
-        </a>
-      </div>
-
       {/* Panorama (tablet up): opens from a slit on load (CSS), then widens to full bleed on scroll (GSAP). */}
       <figure className="relative mt-14 hidden md:mt-20 md:block">
         <div

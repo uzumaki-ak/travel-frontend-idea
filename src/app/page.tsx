@@ -2,6 +2,7 @@ import { siteConfig } from "@/config/site";
 import { home } from "@/content/home";
 import { CabServicesSection } from "@/features/home/cab-services-section";
 import { DestinationsSection } from "@/features/home/destinations-section";
+import { FindBanner } from "@/features/home/find-banner";
 import { HeroSection } from "@/features/home/hero-section";
 import { IntroSection } from "@/features/home/intro-section";
 import { DayToursSection, ToursSection } from "@/features/home/tours-section";
@@ -35,11 +36,12 @@ const structuredData = {
 
 export default function HomePage() {
   return (
-    <SiteShell>
+    <SiteShell taxiLinks>
       <HeroSection />
       <IntroSection />
       <ToursSection />
       <DayToursSection />
+      <FindBanner />
       <DestinationsSection />
       <CabServicesSection />
       <JsonLd data={structuredData} />
