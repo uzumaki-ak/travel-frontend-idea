@@ -13,8 +13,8 @@ import { prefillBooking, usePackageSelection } from "./selection-store";
 import { SmoothAnchor } from "./smooth-anchor";
 
 const BUTTON =
-  "group inline-flex shrink-0 items-center gap-3 rounded-full bg-mandarin py-2 pr-2 pl-5 font-display font-semibold text-ink transition-transform duration-300 ease-out-expo hover:-translate-y-0.5";
-const ARROW = "grid size-9 place-items-center rounded-full bg-ink text-fog transition-transform duration-500 ease-out-expo group-hover:translate-x-1";
+  "group inline-flex shrink-0 items-center gap-3 rounded-full bg-mandarin py-2 pr-2 pl-5 font-display font-semibold text-ink transition-transform duration-300 ease-out-expo hover:-translate-y-px";
+const ARROW = "grid size-9 place-items-center rounded-full bg-ink text-fog transition-transform duration-500 ease-out-expo group-hover:translate-x-0.5";
 const PRICE = "font-display text-[clamp(2rem,3.4vw,2.75rem)] leading-none font-bold tracking-[-0.03em] tabular-nums";
 
 export function PriceTicket({ from, packageCount }: { from: FromPrice; packageCount: number }) {

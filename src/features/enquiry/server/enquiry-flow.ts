@@ -5,6 +5,9 @@ import type { EnquiryResponse } from "../enquiry.schema";
 import type { DeliveryResult } from "./cf7-gateway";
 import { recallOutcome, rememberOutcome, takeRateLimit } from "./request-guards";
 
+/** No real person fills a form in under 2.5 s. */
+const MIN_FILL_MS = 2_500;
+
 export type SubmitResult = { status: number; body: EnquiryResponse; retryAfterSec?: number };
 
 const PHONE_FALLBACK = `Please WhatsApp or call us on ${home.contact.call.value}.`;
@@ -23,11 +26,13 @@ export function validationFailed(fields: Record<string, string>): SubmitResult {
 export async function runEnquiry(input: {
   submissionId: string;
   honeypot: string;
+  elapsedMs: number;
   clientKey: string;
   deliver: (origin: string) => Promise<DeliveryResult>;
 }): Promise<SubmitResult> {
-  // Honeypot filled: answer like a success so bots learn nothing, but send nothing.
-  if (input.honeypot) return { status: 200, body: { ok: true, message: "Thank you for your message." } };
+  // Honeypot filled, or sent faster than a person can type: answer like a success
+  // so bots learn nothing, but send nothing.
+  if (input.honeypot || input.elapsedMs < MIN_FILL_MS) return { status: 200, body: { ok: true, message: "Thank you for your message." } };
 
   const previous = recallOutcome<SubmitResult>(input.submissionId);
   if (previous) return previous;

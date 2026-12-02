@@ -198,7 +198,7 @@ function PackageOption({ pkg, name, checked, onChange, bookHref, onBook }: Packa
             href={bookHref}
             {...(bookHref.startsWith("#") ? {} : { target: "_blank", rel: "noreferrer noopener" })}
             onClick={onBook}
-            className="group/book inline-flex shrink-0 cursor-pointer items-center gap-3 rounded-full bg-mandarin py-1.5 pr-1.5 pl-5 font-display font-semibold text-ink transition-transform duration-300 ease-out-expo hover:-translate-y-0.5"
+            className="group/book inline-flex shrink-0 cursor-pointer items-center gap-3 rounded-full bg-mandarin py-1.5 pr-1.5 pl-5 font-display font-semibold text-ink transition-transform duration-300 ease-out-expo hover:-translate-y-px"
           >
             Book now
             <span className="grid size-8 place-items-center rounded-full bg-ink text-fog transition-transform duration-500 ease-out-expo group-hover/book:translate-x-1">
@@ -294,7 +294,7 @@ function HotelList({ hotels }: { hotels: PackageHotel[] }) {
                   aria-label={`View ${photos.length > 1 ? `${photos.length} photos` : "photo"} of ${h.name}`}
                   className="group relative aspect-[16/10] cursor-pointer overflow-hidden focus-visible:outline-offset-[-3px]"
                 >
-                  <Image src={cover.src} alt="" fill sizes="(min-width: 640px) 320px, 80vw" className="object-cover transition-transform duration-[1.2s] ease-out-expo group-hover:scale-[1.04]" />
+                  <Image src={cover.src} alt="" fill sizes="(min-width: 640px) 320px, 80vw" className="object-cover transition-transform duration-[1.2s] ease-out-expo group-hover:scale-[1.02]" />
                   {photos.length > 1 ? (
                     <span className="absolute right-3 bottom-3 inline-flex items-center gap-1.5 rounded-full bg-fog/90 px-3 py-1.5 text-[0.8rem] font-medium text-ink backdrop-blur">
                       <GridIcon />

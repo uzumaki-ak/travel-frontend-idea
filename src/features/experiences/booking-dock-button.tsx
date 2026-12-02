@@ -12,7 +12,7 @@ import { useEffect, useState } from "react";
 import { prefillBooking, usePackageSelection } from "./selection-store";
 import { SmoothAnchor } from "./smooth-anchor";
 
-const CLASS = "flex flex-1 items-center justify-center rounded-full bg-mandarin px-5 py-3 font-display text-base font-semibold text-ink md:hidden";
+const CLASS = "flex flex-1 items-center justify-center rounded-full bg-mandarin px-5 py-3 font-display text-base font-semibold text-ink transition-colors hover:bg-jade md:flex-none md:px-6";
 
 // Flip back to "Select package" once scrolled this far (as a share of a screen
 // height) beyond the bottom of the packages section.

@@ -30,6 +30,7 @@ export async function submitCabEnquiry(raw: unknown, clientKey: string): Promise
   return runEnquiry({
     submissionId: b.submissionId,
     honeypot: b.website,
+    elapsedMs: b.elapsedMs,
     clientKey,
     deliver: (origin) =>
       postToCf7(

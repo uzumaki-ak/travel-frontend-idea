@@ -20,6 +20,7 @@ export async function submitEnquiry(raw: unknown, clientKey: string): Promise<Su
   return runEnquiry({
     submissionId: enquiry.submissionId,
     honeypot: enquiry.website,
+    elapsedMs: enquiry.elapsedMs,
     clientKey,
     deliver: (origin) =>
       deliverToCf7(

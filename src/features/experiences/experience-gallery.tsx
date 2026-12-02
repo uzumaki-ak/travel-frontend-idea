@@ -8,11 +8,12 @@ import * as Dialog from "@radix-ui/react-dialog";
 import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ArrowLeftIcon, ArrowRightIcon, CrossIcon } from "@/ui/icons";
+import { useBackToClose } from "@/ui/use-back-to-close";
 
 type Photo = { src: string; alt: string };
 
 const TILE = "group relative block h-full w-full cursor-pointer overflow-hidden bg-cloud focus-visible:outline-offset-[-3px]";
-const IMG = "object-cover transition-transform duration-[1.2s] ease-out-expo group-hover:scale-[1.04]";
+const IMG = "object-cover transition-transform duration-[1.2s] ease-out-expo group-hover:scale-[1.02]";
 
 export function ExperienceGallery({ photos, title }: { photos: Photo[]; title: string }) {
   const [open, setOpen] = useState(false);
@@ -47,7 +48,7 @@ export function ExperienceGallery({ photos, title }: { photos: Photo[]; title: s
           <button
             type="button"
             onClick={() => show(0)}
-            className="absolute right-4 bottom-4 cursor-pointer rounded-xl bg-fog px-5 py-2.5 font-display text-[1rem] font-semibold text-ink shadow-[0_6px_20px_-8px_rgb(8_44_41/0.5)] transition-transform duration-300 ease-out-expo hover:-translate-y-0.5"
+            className="absolute right-4 bottom-4 cursor-pointer rounded-xl bg-fog px-5 py-2.5 font-display text-[1rem] font-semibold text-ink shadow-[0_6px_20px_-8px_rgb(8_44_41/0.5)] transition-transform duration-300 ease-out-expo hover:-translate-y-px"
           >
             Gallery
           </button>
@@ -108,6 +109,8 @@ export function Lightbox({ photos, title, open, onOpenChange, index, setIndex }:
   const go = useCallback((step: number) => setIndex((index + step + count) % count), [index, count, setIndex]);
   const touchX = useRef<number | null>(null);
   const photo = photos[index];
+  // Phone Back closes the photos (one press), instead of leaving the page.
+  useBackToClose(open, () => onOpenChange(false));
 
   useEffect(() => {
     if (!open) return;
