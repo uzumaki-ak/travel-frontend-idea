@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { home } from "@/content/home";
-import { SiteShell } from "@/features/site-chrome/site-shell";
+import { SiteShell } from "@/features/site-chrome/components/site-shell";
 import { ArrowRightIcon } from "@/ui/icons";
 
 export default function NotFound() {

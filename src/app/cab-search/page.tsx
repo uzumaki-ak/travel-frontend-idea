@@ -1,15 +1,15 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { airportQuotes, boxConfig, cabSettings, findRoute, getCatalog, hourlyQuotes, outstationQuotes, slabLabel, type CabQuote } from "@/content/cab-booking";
-import type { BoxInitial } from "@/features/cab-booking/booking-box";
-import { OtherServices } from "@/features/cab-booking/other-services";
-import { ResultsView } from "@/features/cab-booking/results-view";
-import { CabBlocks } from "@/features/cabs/cab-blocks";
+import type { BoxInitial } from "@/features/cab-booking/components/booking-box";
+import { OtherServices } from "@/features/cab-booking/components/other-services";
+import { ResultsView } from "@/features/cab-booking/components/results-view";
+import { CabBlocks } from "@/features/cabs/components/cab-blocks";
 import { getCabPage } from "@/content/cabs";
-import type { ReviewTrip, TravellerKind } from "@/features/cab-booking/review-types";
+import type { ReviewTrip, TravellerKind } from "@/features/cab-booking/cab-booking.types";
 import { clock, defaultPickup, instant, pickupProblem, returnProblem, toWhen, tripDays, whenLabel, type When } from "@/features/cab-booking/rules";
 import { parseSearch } from "@/features/cab-booking/search";
-import { SiteShell } from "@/features/site-chrome/site-shell";
+import { SiteShell } from "@/features/site-chrome/components/site-shell";
 
 export const metadata: Metadata = {
   title: "Search Cabs",

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { siteConfig } from "@/config/site";
 import { tourArchive } from "@/content/tour-archive";
-import { TourArchiveView } from "@/features/tours/tour-archive-view";
+import { TourArchiveView } from "@/features/tours/components/tour-archive-view";
 
 // Title, description and canonical are the live page's own (Yoast), byte-exact.
 export const metadata: Metadata = {

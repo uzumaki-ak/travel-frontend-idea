@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { siteConfig } from "@/config/site";
 import { getCabPage, listCabSlugs } from "@/content/cabs";
-import { CabPageView } from "@/features/cabs/cab-page-view";
+import { CabPageView } from "@/features/cabs/components/cab-page-view";
 
 /** Every live cab page is prerendered at build time. Unknown slugs 404 in src/proxy.ts. */
 export async function generateStaticParams() {

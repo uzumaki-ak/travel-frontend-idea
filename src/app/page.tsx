@@ -1,12 +1,12 @@
 import { siteConfig } from "@/config/site";
 import { home } from "@/content/home";
-import { CabServicesSection } from "@/features/home/cab-services-section";
-import { DestinationsSection } from "@/features/home/destinations-section";
-import { FindBanner } from "@/features/home/find-banner";
-import { HeroSection } from "@/features/home/hero-section";
-import { IntroSection } from "@/features/home/intro-section";
-import { DayToursSection, ToursSection } from "@/features/home/tours-section";
-import { SiteShell } from "@/features/site-chrome/site-shell";
+import { CabServicesSection } from "@/features/home/components/cab-services-section";
+import { DestinationsSection } from "@/features/home/components/destinations-section";
+import { FindBanner } from "@/features/home/components/find-banner";
+import { HeroSection } from "@/features/home/components/hero-section";
+import { IntroSection } from "@/features/home/components/intro-section";
+import { DayToursSection, ToursSection } from "@/features/home/components/tours-section";
+import { SiteShell } from "@/features/site-chrome/components/site-shell";
 import { JsonLd } from "@/ui/json-ld";
 
 /** Organization + WebSite data, matching what the live site publishes. */

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { siteConfig } from "@/config/site";
 import { archivePageNumbers, tourArchive } from "@/content/tour-archive";
-import { TourArchiveView } from "@/features/tours/tour-archive-view";
+import { TourArchiveView } from "@/features/tours/components/tour-archive-view";
 
 /**
  * The live site answers /tours/page/2/ … /tours/page/<last>/ with the same

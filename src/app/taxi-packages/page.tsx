@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 import { boxConfig, getCatalog, packageFrom, packageLocations } from "@/content/cab-booking";
-import { BookingBox } from "@/features/cab-booking/booking-box";
-import { PackageCard } from "@/features/cab-booking/package-card";
-import { SiteShell } from "@/features/site-chrome/site-shell";
+import { BookingBox } from "@/features/cab-booking/components/booking-box";
+import { PackageCard } from "@/features/cab-booking/components/package-card";
+import { SiteShell } from "@/features/site-chrome/components/site-shell";
 import { Rail } from "@/ui/rail";
 
 export const metadata: Metadata = {

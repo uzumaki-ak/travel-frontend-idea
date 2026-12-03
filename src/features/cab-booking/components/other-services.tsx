@@ -1,0 +1,69 @@
+/**
+ * "Other taxi services from <city>": the other routes that start there, its
+ * airport transfers and hourly rentals. Each card opens its cab page (or the
+ * search, when that route has no page of its own).
+ */
+import Link from "next/link";
+import { getCatalog } from "@/content/cab-booking";
+import { formatInr } from "@/features/experiences/format";
+import { ArrowUpRightIcon, CarIcon, ClockIcon, DepartIcon } from "@/ui/icons";
+import { norm } from "../rules";
+import { routeSearchHref } from "../search";
+
+export function OtherServices({ city, exclude }: { city: string; exclude: string }) {
+  const { routes, transfers, hourly, settings } = getCatalog();
+  const minOf = (xs: number[]) => Math.min(...xs);
+  const items: { title: string; text: string; href: string; icon: React.ReactNode }[] = [
+    ...routes
+      .filter((r) => norm(r.from) === norm(city) && r.id !== exclude)
+      .map((r) => ({
+        title: `${r.from} to ${r.to} cabs`,
+        text: `${r.distanceKm} km · ${r.duration} · from ${formatInr(minOf(r.fares.map((f) => f.oneWay)))}`,
+        href: r.page ? `/cars/${r.page}/` : routeSearchHref(r.from, r.to),
+        icon: <CarIcon />,
+      })),
+    ...transfers
+      .filter((t) => norm(t.area) === norm(city))
+      .map((t) => ({
+        title: `${t.airport} transfer`,
+        text: `${city} ⇄ airport · ${t.duration} · from ${formatInr(minOf(t.fares.flatMap((f) => [f.pickup, f.drop].filter((n): n is number => !!n))))}`,
+        href: "/cars/#book",
+        icon: <DepartIcon />,
+      })),
+    ...(settings.hourlyCities.some((c) => norm(c) === norm(city))
+      ? [
+          {
+            title: `Local hourly rental in ${city}`,
+            text: `${hourly.length} packages, ${Math.min(...hourly.map((h) => h.hours))} to ${Math.max(...hourly.map((h) => h.hours))} hours, from ${formatInr(minOf(hourly.flatMap((h) => h.fares.map((f) => f.fare))))}`,
+            href: "/cars/#book",
+            icon: <ClockIcon />,
+          },
+        ]
+      : []),
+  ];
+  if (!items.length) return null;
+
+  return (
+    <section aria-labelledby="other-title" className="mx-2 rounded-2xl bg-river-deep py-16 text-fog md:mx-4 md:py-20">
+      <div className="wrap flex flex-col gap-8">
+        <h2 id="other-title" className="font-display text-title font-bold tracking-[-0.03em]">
+          Other taxi services from {city}
+        </h2>
+        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {items.map((i) => (
+            <li key={i.title}>
+              <Link href={i.href} className="group flex h-full items-start gap-4 rounded-xl bg-white/[0.06] p-5 transition-colors hover:bg-white/10">
+                <span className="grid size-11 shrink-0 place-items-center rounded-full bg-jade text-[1.1rem] text-river-deep">{i.icon}</span>
+                <span className="flex min-w-0 flex-1 flex-col gap-1">
+                  <span className="font-display text-[1.05rem] font-semibold">{i.title}</span>
+                  <span className="text-[0.85rem] text-fog/70">{i.text}</span>
+                </span>
+                <ArrowUpRightIcon className="mt-1 shrink-0 text-jade transition-transform duration-500 ease-out-expo group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}

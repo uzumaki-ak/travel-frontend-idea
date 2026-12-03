@@ -3,13 +3,13 @@ import { notFound } from "next/navigation";
 import { siteConfig } from "@/config/site";
 import { home } from "@/content/home";
 import { getTour, listTourSlugs, type Tour } from "@/content/tours";
-import { EnquiryDialog } from "@/features/enquiry/enquiry-dialog";
-import { EnquirySection } from "@/features/enquiry/enquiry-section";
-import { SiteShell } from "@/features/site-chrome/site-shell";
-import { BookingCard } from "@/features/tours/booking-card";
-import { Faq, Inclusions, Policies, RelatedTours, Reviews, TourGallery } from "@/features/tours/tour-details";
-import { TourHero } from "@/features/tours/tour-hero";
-import { MainSectionView } from "@/features/tours/tour-sections";
+import { EnquiryDialog } from "@/features/enquiry/components/enquiry-dialog";
+import { EnquirySection } from "@/features/enquiry/components/enquiry-section";
+import { SiteShell } from "@/features/site-chrome/components/site-shell";
+import { BookingCard } from "@/features/tours/components/booking-card";
+import { Faq, Inclusions, Policies, RelatedTours, Reviews, TourGallery } from "@/features/tours/components/tour-details";
+import { TourHero } from "@/features/tours/components/tour-hero";
+import { MainSectionView } from "@/features/tours/components/tour-sections";
 import { JsonLd } from "@/ui/json-ld";
 
 /** Every live tour is prerendered at build time. */

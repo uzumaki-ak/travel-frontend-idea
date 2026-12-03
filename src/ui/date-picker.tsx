@@ -59,7 +59,7 @@ export function DatePicker({ id, name, placeholder, minDaysFromToday = 0, maxYea
           align="start"
           sideOffset={8}
           collisionPadding={16}
-          className="z-50 rounded-tl-[1.75rem] rounded-br-[1.75rem] bg-ink p-4 text-fog shadow-[0_24px_60px_-20px_rgb(8_44_41/0.6)] motion-safe:animate-[fade-in_0.25s_var(--ease-out-expo)]"
+          className="z-[70] rounded-tl-[1.75rem] rounded-br-[1.75rem] bg-ink p-4 text-fog shadow-[0_24px_60px_-20px_rgb(8_44_41/0.6)] motion-safe:animate-[fade-in_0.25s_var(--ease-out-expo)]"
         >
           <DayPicker
             mode="single"
@@ -91,7 +91,7 @@ export function DatePicker({ id, name, placeholder, minDaysFromToday = 0, maxYea
               weekdays: "flex",
               weekday: "label w-10 pb-2 text-center text-jade",
               week: "flex",
-              day: "p-0.5",
+              day: "w-10 p-0.5",
               day_button:
                 "grid size-9 place-items-center rounded-full font-mono text-[0.85rem] tabular-nums transition-colors hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-mandarin",
               today: "[&>button]:ring-1 [&>button]:ring-jade",

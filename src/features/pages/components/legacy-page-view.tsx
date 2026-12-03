@@ -1,0 +1,392 @@
+import Image from "next/image";
+import Link from "next/link";
+import { Suspense } from "react";
+import { siteConfig } from "@/config/site";
+import { boxConfig } from "@/content/cab-booking";
+import type { LegacyPage, PageBlock, PageCard, PageTableCell } from "@/content/pages";
+import { resolveSitePath } from "@/content/routes";
+import { BookingBox } from "@/features/cab-booking/components/booking-box";
+import { SiteShell } from "@/features/site-chrome/components/site-shell";
+import { Inline } from "@/features/tours/components/content-blocks";
+import { RippleTile, TourCard } from "@/features/tours/components/tour-card";
+import { ArrowRightIcon, CheckIcon, ChevronDownIcon, ClockIcon } from "@/ui/icons";
+import { JsonLd } from "@/ui/json-ld";
+import { Rail } from "@/ui/rail";
+
+/**
+ * A page copied from the old site (location guides, tour-package lists, taxi pages,
+ * about/contact/legal, /places/): its own wording, in its own order, in the new design.
+ * The first H1 (or, where the old page had none, its first heading) opens the hero.
+ */
+export function LegacyPageView({ page }: { page: LegacyPage }) {
+  const titleIndex = page.blocks.findIndex((b) => b.type === "heading" && b.level === 1);
+  const firstHeading = titleIndex >= 0 ? titleIndex : page.blocks.findIndex((b) => b.type === "heading");
+  const titleBlock = firstHeading >= 0 ? (page.blocks[firstHeading] as Extract<PageBlock, { type: "heading" }>) : null;
+  // Blocks before the title (e.g. the taxi pages' badges) follow right after the hero.
+  const body = page.blocks.filter((_, i) => i !== firstHeading);
+  const TitleTag = titleBlock && titleBlock.level === 1 ? "h1" : "h2";
+  const isCab = page.template === "cab-template";
+
+  return (
+    <SiteShell section={isCab ? "/cars/" : "/tours/"} taxiLinks>
+      <section className="wrap pt-[calc(var(--header-h)+1.25rem)] md:pt-[calc(var(--header-h)+2rem)]">
+        <div className="relative isolate overflow-clip rounded-2xl bg-river-deep px-5 py-10 text-cloud sm:px-8 md:px-12 md:py-16">
+          {page.hero ? (
+            <div aria-hidden="true" className="absolute inset-0 -z-10">
+              <Image src={page.hero.src} alt="" fill preload sizes="100vw" className="object-cover" />
+              <div className="absolute inset-0 bg-[linear-gradient(100deg,rgb(8_44_41/0.9)_0%,rgb(8_44_41/0.7)_50%,rgb(8_44_41/0.35)_100%)]" />
+            </div>
+          ) : null}
+          <nav aria-label="Breadcrumb" className="mb-5">
+            <ol className="flex flex-wrap items-center gap-2 label text-cloud/70">
+              <li className="flex items-center gap-2">
+                <Link href="/" className="hover:text-cloud">
+                  Home
+                </Link>
+                <span aria-hidden="true">/</span>
+              </li>
+              <li aria-current="page" className="text-cloud">
+                {titleBlock?.text ?? page.seo.title}
+              </li>
+            </ol>
+          </nav>
+          {titleBlock ? (
+            <TitleTag className="max-w-[22ch] font-display text-[clamp(2.1rem,5vw,4.25rem)] leading-[0.98] font-bold tracking-[-0.04em]">{titleBlock.text}</TitleTag>
+          ) : null}
+          {isCab ? (
+            <div id="book" className="mt-8 scroll-mt-28 text-ink">
+              <Suspense fallback={<div className="h-48 rounded-2xl bg-fog/90" />}>
+                <BookingBox config={boxConfig()} sticky />
+              </Suspense>
+            </div>
+          ) : null}
+        </div>
+      </section>
+
+      <article className="wrap flex flex-col gap-6 py-14 md:py-20">
+        <Blocks blocks={body} />
+      </article>
+
+      <JsonLd data={structuredData(page, titleBlock?.text ?? null)} />
+    </SiteShell>
+  );
+}
+
+const PROSE = "mx-auto w-full max-w-[46rem]";
+const WIDE = "mx-auto w-full max-w-[72rem]";
+
+/** Renders blocks in order; a heading right before a card group becomes that group's title row. */
+function Blocks({ blocks }: { blocks: PageBlock[] }) {
+  const out: React.ReactNode[] = [];
+  for (let i = 0; i < blocks.length; i++) {
+    const b = blocks[i]!;
+    const next = blocks[i + 1];
+    if (b.type === "heading" && next?.type === "cards" && cardKind(next.items) === "rail") {
+      out.push(<CardRail key={i} items={next.items} title={b.text} level={b.level} id={`cards-${i}`} />);
+      i++;
+      continue;
+    }
+    out.push(<BlockView key={i} block={b} index={i} />);
+  }
+  return <>{out}</>;
+}
+
+function cardKind(items: PageCard[]): "package" | "car" | "rail" {
+  if (items.every((c) => !c.href)) return "car";
+  if (items.some((c) => c.lines.join(" ").length > 220)) return "package";
+  return "rail";
+}
+
+function Heading({ level, text, id }: { level: number; text: string; id?: string }) {
+  if (level <= 2)
+    return (
+      <h2 id={id} className={`${PROSE} mt-10 font-display text-title font-semibold tracking-[-0.02em] first:mt-0`}>
+        {text}
+      </h2>
+    );
+  if (level === 3) return <h3 className={`${PROSE} mt-4 font-display text-[1.4rem] leading-tight font-semibold tracking-[-0.01em]`}>{text}</h3>;
+  if (level === 4) return <h4 className={`${PROSE} mt-2 font-display text-[1.2rem] font-semibold`}>{text}</h4>;
+  return <h5 className={`${PROSE} mt-2 font-display text-[1.1rem] font-semibold`}>{text}</h5>;
+}
+
+function BlockView({ block, index }: { block: PageBlock; index: number }) {
+  switch (block.type) {
+    case "heading":
+      return <Heading level={block.level} text={block.text} />;
+    case "p":
+      return (
+        <p className={`${PROSE} text-[1.0625rem] leading-relaxed text-moss`}>
+          <Inline runs={block.content} />
+        </p>
+      );
+    case "list": {
+      const List = block.ordered ? "ol" : "ul";
+      return (
+        <List className={`${PROSE} flex flex-col gap-2.5`}>
+          {block.items.map((item, i) => (
+            <li key={i} className="flex gap-3 text-[1.0625rem] leading-relaxed text-moss">
+              {block.ordered ? (
+                <span className="mt-0.5 font-mono text-[0.85rem] text-mandarin tabular-nums">{String(i + 1).padStart(2, "0")}</span>
+              ) : (
+                <span aria-hidden="true" className="mt-[0.6em] size-1.5 shrink-0 rounded-full bg-mandarin" />
+              )}
+              <span className="min-w-0">
+                <Inline runs={item} />
+              </span>
+            </li>
+          ))}
+        </List>
+      );
+    }
+    case "table":
+      return <Table caption={block.caption} head={block.head} rows={block.rows} />;
+    case "image":
+      return (
+        <figure className={`${PROSE} flex flex-col gap-3`}>
+          <div className="relative aspect-[16/10] overflow-clip rounded-xl bg-river">
+            <Image src={block.src} alt={block.alt} fill sizes="(min-width: 760px) 736px, 100vw" className="object-cover" />
+          </div>
+          {block.caption ? <figcaption className="text-[0.88rem] text-moss">{block.caption}</figcaption> : null}
+        </figure>
+      );
+    case "faq":
+      return (
+        <div className={`${PROSE} flex flex-col`}>
+          {block.items.map((item, i) => (
+            <details key={i} name={`faq-${index}`} className="group border-b border-ink/10 first:border-t">
+              <summary className="flex cursor-pointer list-none items-start justify-between gap-6 py-4 font-display text-[1.08rem] font-semibold [&::-webkit-details-marker]:hidden">
+                <span>{item.question}</span>
+                <ChevronDownIcon className="mt-1 shrink-0 text-xl text-mandarin transition-transform duration-300 group-open:rotate-180" />
+              </summary>
+              <p className="pb-5 text-[1rem] leading-relaxed text-moss">
+                <Inline runs={item.answer} />
+              </p>
+            </details>
+          ))}
+        </div>
+      );
+    case "button":
+      return (
+        <p className={PROSE}>
+          <a
+            href={/^(tel:|mailto:|https?:)/.test(block.href) ? block.href : resolveSitePath(block.href)}
+            className="inline-flex items-center gap-2 rounded-xl bg-mandarin px-5 py-3 font-display font-semibold text-ink transition-transform hover:-translate-y-0.5"
+          >
+            {block.label}
+          </a>
+        </p>
+      );
+    case "cards": {
+      const kind = cardKind(block.items);
+      if (kind === "package") return <PackageList items={block.items} />;
+      if (kind === "car") return <CarCards items={block.items} />;
+      return <CardRail items={block.items} id={`cards-${index}`} />;
+    }
+  }
+}
+
+/* ----------------------------------------------------------------- Cards */
+
+const href = (h: string | null) => (h ? resolveSitePath(h) : "#enquiry");
+
+/** "₹13,450" / "33,000" / "Starting From 25,700per person on twin sharing basis" → parts for the card. */
+function priceParts(price: string) {
+  const m = price.match(/^(.*?)(₹?\s*[\d,]+(?:\/-)?)(.*)$/);
+  if (!m) return null;
+  return { label: m[1]!.trim(), amount: m[2]!.replace(/^₹\s*/, "").trim(), unit: m[3]!.trim() };
+}
+
+function CardRail({ items, title, level = 2, id }: { items: PageCard[]; title?: string; level?: number; id: string }) {
+  const rail = (
+    <Rail label={title ?? "Tours"} heading={title ? { id, title } : undefined}>
+      {items.map((item, i) => {
+        const p = item.price ? priceParts(item.price) : null;
+        return (
+          <TourCard
+            key={`${item.href}-${i}`}
+            layout="rail"
+            sizes="(min-width: 640px) 272px, 62vw"
+            tour={{
+              title: item.title,
+              href: href(item.href),
+              image: item.images[0] ?? null,
+              ...(item.duration && { duration: item.duration }),
+              ...(p && { price: p.amount, ...(p.label && { priceLabel: p.label }), ...(p.unit && { priceUnit: p.unit }) }),
+            }}
+          />
+        );
+      })}
+    </Rail>
+  );
+  // Level-3 group titles keep their level for the page outline; Rail draws an h2.
+  return <div className={`-mx-(--gutter-x) py-4 ${level > 2 ? "[&_h2]:text-[1.4rem]" : ""}`}>{rail}</div>;
+}
+
+/** Tour-package list (the old "package-card"): photo, title, duration, place, route, write-up, inclusions, price. */
+function PackageList({ items }: { items: PageCard[] }) {
+  return (
+    <ul className={`${WIDE} grid gap-5 py-2`}>
+      {items.map((item, i) => {
+        const p = item.price ? priceParts(item.price) : null;
+        const [place, route, text, ...tags] = item.lines;
+        return (
+          <li key={`${item.href}-${i}`} className="group relative grid overflow-clip rounded-xl border border-ink/10 bg-cloud sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
+            <div className="relative aspect-[4/3] bg-river sm:aspect-auto sm:min-h-full">
+              {item.images[0] ? (
+                <Image src={item.images[0]} alt="" fill sizes="(min-width: 640px) 420px, 100vw" className="object-cover transition-transform duration-700 ease-out-expo group-hover:scale-[1.04]" />
+              ) : (
+                <RippleTile />
+              )}
+            </div>
+            <div className="flex flex-col gap-3 p-5 md:p-6">
+              <h3 className="font-display text-[1.3rem] leading-snug font-semibold tracking-[-0.01em]">
+                <a href={href(item.href)} className="after:absolute after:inset-0">
+                  {item.title}
+                </a>
+              </h3>
+              <p className="flex flex-wrap items-center gap-x-4 gap-y-1 text-[0.9rem] text-moss">
+                {item.duration ? (
+                  <span className="inline-flex items-center gap-1.5">
+                    <ClockIcon />
+                    {item.duration}
+                  </span>
+                ) : null}
+                {place ? <span>{place}</span> : null}
+              </p>
+              {route ? <p className="text-[0.92rem] font-medium">{route}</p> : null}
+              {text ? <p className="line-clamp-4 text-[0.95rem] leading-relaxed text-moss">{text}</p> : null}
+              {tags.length ? (
+                <ul className="flex flex-wrap gap-2">
+                  {tags.map((t) => (
+                    <li key={t} className="inline-flex items-center gap-1.5 rounded-full bg-fog px-3 py-1 text-[0.82rem]">
+                      <CheckIcon className="text-mandarin" />
+                      {t}
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
+              <div className="mt-auto flex items-end justify-between gap-4 pt-2">
+                {p ? (
+                  <p className="flex flex-col">
+                    {p.label ? <span className="text-[0.78rem] text-moss">{p.label}</span> : null}
+                    <span className="font-mono text-[1.25rem] font-semibold tabular-nums">₹{p.amount}</span>
+                    {p.unit ? <span className="text-[0.75rem] text-moss">{p.unit}</span> : null}
+                  </p>
+                ) : (
+                  <span />
+                )}
+                {item.cta ? (
+                  <span className="relative z-10 inline-flex shrink-0 items-center gap-2 rounded-xl bg-ink px-4 py-2.5 font-display text-[0.92rem] font-semibold text-fog">
+                    {item.cta}
+                    <ArrowRightIcon />
+                  </span>
+                ) : null}
+              </div>
+            </div>
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
+/** Cab cards on the taxi pages ("Hatchback", price, extras, "Book Now" → enquiry). */
+function CarCards({ items }: { items: PageCard[] }) {
+  return (
+    <ul className={`${WIDE} grid gap-4 sm:grid-cols-2 lg:grid-cols-4`}>
+      {items.map((item, i) => (
+        <li key={`${item.title}-${i}`} className="flex flex-col gap-3 rounded-xl border border-ink/10 bg-cloud p-4">
+          <div className="relative aspect-[4/3] overflow-clip rounded-lg bg-fog">
+            {item.images[0] ? <Image src={item.images[0]} alt="" fill sizes="(min-width: 1024px) 260px, (min-width: 640px) 45vw, 90vw" className="object-contain" /> : null}
+          </div>
+          <h3 className="font-display text-[1.2rem] font-semibold">{item.title}</h3>
+          {item.price ? <p className="font-mono text-[1.2rem] font-semibold tabular-nums">{item.price}</p> : null}
+          <ul className="flex flex-col gap-1 text-[0.9rem] text-moss">
+            {item.lines.map((l, j) => (
+              <li key={j}>{l}</li>
+            ))}
+          </ul>
+          {item.cta ? (
+            <a href="#enquiry" className="mt-auto inline-flex items-center justify-center rounded-xl bg-mandarin px-4 py-2.5 font-display font-semibold text-ink">
+              {item.cta}
+            </a>
+          ) : null}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/* ----------------------------------------------------------------- Table */
+
+function Table({ caption, head, rows }: { caption?: string; head: PageTableCell[][]; rows: PageTableCell[][] }) {
+  const content = (c: PageTableCell) => (c.href ? <a href={resolveSitePath(c.href)} className="text-river underline decoration-mandarin underline-offset-4">{c.text}</a> : c.text);
+  return (
+    <div className={`${WIDE} scrollbar-none overflow-x-auto rounded-xl border border-ink/10`}>
+      <table className={`w-full border-collapse ${Math.max(...[...head, ...rows].map((r) => r.length)) > 2 ? "min-w-[30rem]" : ""}`}>
+        {caption ? <caption className="bg-ink px-4 py-3 text-left font-display font-semibold text-fog">{caption}</caption> : null}
+        {head.length ? (
+          <thead className="bg-cloud">
+            {head.map((row, r) => (
+              <tr key={r}>
+                {row.map((c, i) => (
+                  <th key={i} scope="col" colSpan={c.colSpan} rowSpan={c.rowSpan} className="px-4 py-3 text-left align-bottom text-[0.85rem] font-semibold text-moss">
+                    {content(c)}
+                  </th>
+                ))}
+              </tr>
+            ))}
+          </thead>
+        ) : null}
+        <tbody>
+          {rows.map((row, r) => (
+            <tr key={r} className="border-t border-ink/10">
+              {row.map((c, i) => (
+                <td key={i} colSpan={c.colSpan} rowSpan={c.rowSpan} className="px-4 py-3 align-top text-[0.95rem]">
+                  {c.image ? (
+                    <span className="flex items-center gap-3">
+                      <span className="relative size-12 shrink-0 overflow-clip rounded-lg bg-cloud">
+                        <Image src={c.image.src} alt={c.image.alt} fill sizes="48px" className="object-cover" />
+                      </span>
+                      {content(c)}
+                    </span>
+                  ) : (
+                    content(c)
+                  )}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+/* ----------------------------------------------------------------- SEO */
+
+function structuredData(page: LegacyPage, title: string | null) {
+  const url = `${siteConfig.url}${page.url}`;
+  const graph: object[] = [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { name: "Home", item: `${siteConfig.url}/` },
+        ...(title ? [{ name: title, item: url }] : []),
+      ].map((entry, i) => ({ "@type": "ListItem", position: i + 1, ...entry })),
+    },
+  ];
+  const faqs = page.blocks.flatMap((b) => (b.type === "faq" ? b.items : []));
+  if (faqs.length) {
+    graph.push({
+      "@type": "FAQPage",
+      url,
+      mainEntity: faqs.map((q) => ({
+        "@type": "Question",
+        name: q.question,
+        acceptedAnswer: { "@type": "Answer", text: q.answer.map((r) => r.text).join("") },
+      })),
+    });
+  }
+  return { "@context": "https://schema.org", "@graph": graph };
+}

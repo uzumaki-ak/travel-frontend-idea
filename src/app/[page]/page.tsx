@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getLegacyPage, legacyPageUrls } from "@/content/pages";
-import { legacyMetadata } from "@/features/pages/legacy-metadata";
-import { LegacyPageView } from "@/features/pages/legacy-page-view";
+import { legacyMetadata } from "@/features/pages/server/legacy-metadata";
+import { LegacyPageView } from "@/features/pages/components/legacy-page-view";
 
 /**
  * The old site's top-level pages (/shillong-tourism/, /about-us/, …), each at its

@@ -72,19 +72,6 @@ export type EnquiryInput = z.input<typeof enquirySchema>;
 export type Enquiry = z.output<typeof enquirySchema>;
 export type EnquiryField = Exclude<keyof Enquiry, "submissionId" | "website" | "tourSlug">;
 
-/** One response shape for every outcome, so the UI never parses provider errors. */
-export type EnquiryResponse =
-  | { ok: true; message: string }
-  | {
-      ok: false;
-      error: {
-        code: "VALIDATION_ERROR" | "RATE_LIMITED" | "NOT_CONFIGURED" | "UPSTREAM_REJECTED" | "UPSTREAM_UNAVAILABLE" | "OUTCOME_UNKNOWN";
-        message: string;
-        /** Field name → message. Each form maps these onto its own fields. */
-        fields?: Record<string, string>;
-      };
-    };
-
 /** Maps validation issues to one message per field (the first one wins). */
 export function fieldErrors(error: z.core.$ZodError): Partial<Record<EnquiryField, string>> {
   const out: Partial<Record<EnquiryField, string>> = {};

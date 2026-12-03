@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { cabSettings, getCatalog, locationName, packageBySlug, packageFrom, packageOptions, packageSlugs } from "@/content/cab-booking";
-import { durationBadge, PackageCard } from "@/features/cab-booking/package-card";
-import { PackageBooking } from "@/features/cab-booking/package-booking";
-import { PackageGallery } from "@/features/cab-booking/package-gallery";
+import { durationBadge, PackageCard } from "@/features/cab-booking/components/package-card";
+import { PackageBooking } from "@/features/cab-booking/components/package-booking";
+import { PackageGallery } from "@/features/cab-booking/components/package-gallery";
 import { PACKAGES_PATH, packagePath } from "@/features/cab-booking/search";
-import { SiteShell } from "@/features/site-chrome/site-shell";
+import { SiteShell } from "@/features/site-chrome/components/site-shell";
 import { CheckIcon, CrossIcon } from "@/ui/icons";
 import { Rail } from "@/ui/rail";
 

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { siteConfig } from "@/config/site";
 import { cabIndex } from "@/content/cabs";
-import { CabPageView } from "@/features/cabs/cab-page-view";
+import { CabPageView } from "@/features/cabs/components/cab-page-view";
 
 // Title, description and canonical are the live page's own, byte-exact.
 export const metadata: Metadata = {
