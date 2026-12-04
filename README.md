@@ -62,7 +62,8 @@ drops scripts/iframes/forms, and prints every link or image it could not keep.
 | Variable | Purpose |
 |---|---|
 | `NEXT_PUBLIC_LEGACY_SITE_ORIGIN` | Where inner pages (tours, cabs, guides) live. Defaults to `https://www.kajaawa.com`. |
-| `ENQUIRY_CF7_ORIGIN` | WordPress origin whose Contact Form 7 receives enquiries. Unset = form asks visitors to WhatsApp/call instead. |
-| `ENQUIRY_CF7_FORM_ID` | CF7 query form id (default `2457`). |
-| `ENQUIRY_CF7_TOUR_FORM_ID` | CF7 package query form id for tour pages (default `1295`). |
-| `ENQUIRY_CF7_CAB_FORM_ID` | CF7 cab booking form id for cab pages (default `291`). |
+| `MONGODB_URI` | MongoDB connection string (`mongodb://` or `mongodb+srv://`). Contains a password: never commit or log it. Enquiry and cab forms save here. |
+| `MONGODB_DB_NAME` | Database name, e.g. `kajaawa_dev`. |
+| `RESEND_API_KEY` | Resend API key (`re_…`) for new-enquiry emails. Secret. Unset = no emails; forms still save. |
+| `EMAIL_FROM` | Sender, e.g. `Kajaawa <enquiries@kajaawa.com>`. The domain must be verified in Resend (`onboarding@resend.dev` only delivers to the Resend account's own address). |
+| `ADMIN_EMAIL` | Who gets new-enquiry emails. Several: separate with commas. |

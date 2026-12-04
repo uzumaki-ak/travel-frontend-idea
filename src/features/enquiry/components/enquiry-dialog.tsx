@@ -72,10 +72,11 @@ export function EnquiryDialog({ title, children }: { title: string; children: Re
         >
           {/* Phones: a full-screen sheet. Tablet up: a centred card. */}
           <div className="flex min-h-full justify-center md:items-center md:p-8" onClick={(e) => e.target === e.currentTarget && setOpen(false)}>
-            <div className="relative min-h-dvh w-full bg-fog text-ink motion-safe:animate-[fade-in_0.3s_var(--ease-out-expo)] md:min-h-0 md:max-w-[72rem] md:rounded-[1.75rem]">
+            {/* Tablet up the card never grows past the screen: if it must, it scrolls inside, with Send pinned at its bottom. */}
+            <div className="relative min-h-dvh w-full bg-fog text-ink motion-safe:animate-[fade-in_0.3s_var(--ease-out-expo)] md:max-h-[calc(100dvh-4rem)] md:min-h-0 md:max-w-[72rem] md:overflow-y-auto md:overscroll-contain md:rounded-[1.75rem]">
               <Dialog.Title className="sr-only">{title}</Dialog.Title>
               {/* Phones: a pinned top bar with the heading and close. Tablet up: just the close, in the corner. */}
-              <div className="sticky top-0 z-10 flex items-center justify-between gap-4 border-b border-ink/10 bg-fog py-3 pr-3 pl-5 md:absolute md:top-4 md:right-4 md:border-0 md:bg-transparent md:p-0">
+              <div className="sticky top-0 z-20 flex items-center justify-between gap-4 border-b border-ink/10 bg-fog py-3 pr-3 pl-5 md:absolute md:top-4 md:right-4 md:border-0 md:bg-transparent md:p-0">
                 <span aria-hidden="true" className="font-display text-[1.35rem] font-bold tracking-[-0.03em] uppercase md:hidden">
                   {title}
                 </span>

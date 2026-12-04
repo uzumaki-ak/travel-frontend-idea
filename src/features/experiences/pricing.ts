@@ -2,7 +2,7 @@
  * Price maths for a package selection — pure functions, shared by the picker
  * and (later) the server that turns a selection into a booking.
  */
-import type { ExperiencePackage, PriceOption } from "@/content/experiences/schema";
+import type { Experience, ExperienceCard, ExperiencePackage, PriceOption } from "@/content/experiences/schema";
 
 export type Selection =
   | { mode: "group"; travellers: number }
@@ -62,5 +62,39 @@ export function quote(pkg: ExperiencePackage, selection: Selection): Quote {
     total: lines.length ? total : null,
     compareAt: compare > total ? compare : null,
     lines: lines.map((l) => ({ label: l.option.label, qty: l.qty, amount: l.qty * l.option.price })),
+  };
+}
+
+/* ------------------------------------------------------- Cards and "from" price */
+
+export type FromPrice = { price: number; compareAt?: number; unit: "per person" | "per group" };
+
+/** Cheapest price across every package and option, with its "was" price and what it covers. */
+export function fromPrice(experience: Pick<Experience, "packages">): FromPrice {
+  let best: FromPrice | null = null;
+  for (const pkg of experience.packages) {
+    for (const option of pkg.priceOptions) {
+      if (best && option.price >= best.price) continue;
+      const unit = pkg.pricingMode === "per-unit" || option.guests.max === 1 ? "per person" : "per group";
+      best = { price: option.price, compareAt: option.compareAt, unit };
+    }
+  }
+  return best ?? { price: 0, unit: "per group" };
+}
+
+/** What a listing card shows for one experience. */
+export function toCard(experience: Experience): ExperienceCard {
+  const { price, compareAt, unit } = fromPrice(experience);
+  return {
+    slug: experience.slug,
+    title: experience.title,
+    location: experience.location,
+    duration: experience.duration,
+    rating: experience.rating,
+    badge: experience.badge,
+    image: experience.gallery[0]!,
+    fromPrice: price,
+    fromUnit: unit,
+    compareAt,
   };
 }

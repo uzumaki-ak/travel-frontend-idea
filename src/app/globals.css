@@ -53,6 +53,19 @@
   html {
     -webkit-text-size-adjust: 100%;
     text-rendering: optimizeLegibility;
+    /* No page scrollbar on the whole site (public and admin). The page still
+       scrolls with the wheel, trackpad, touch and keyboard. */
+    scrollbar-width: none;
+  }
+
+  html::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Smaller scrolling areas (popups, long lists, text boxes) keep a thin, quiet bar. */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgb(0 0 0 / 0.18) transparent;
   }
 
   body {

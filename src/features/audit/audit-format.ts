@@ -1,0 +1,91 @@
+/**
+ * Turns audit entries into plain sentences for the Activity page and history
+ * panels. Pure functions, safe for the browser.
+ */
+import type { AuditChange, AuditEntry } from "./audit.types";
+
+const FIELD_LABELS: Record<string, string> = {
+  status: "status",
+  adminNote: "team note",
+  name: "name",
+  role: "role",
+  permissions: "access",
+  active: "active",
+};
+
+const VALUE_LABELS: Record<string, string> = {
+  new: "New",
+  contacted: "Contacted",
+  closed: "Closed",
+  published: "Published",
+  draft: "Draft",
+  admin: "Admin",
+  staff: "Staff",
+  true: "Active",
+  false: "Inactive",
+};
+
+const SECTION_LABELS: Record<string, string> = { enquiries: "Enquiries", cab_enquiries: "Cab enquiries", experiences: "Experiences" };
+
+const value = (v: string | null) => (v === null || v === "" ? "empty" : (VALUE_LABELS[v] ?? v));
+
+/** "cab_enquiries:edit, cab_enquiries:view" → "Cab enquiries (edit)". Edit already includes view. */
+function accessText(v: string | null): string {
+  if (!v) return "no access";
+  const perms = v.split(",").map((p) => p.trim());
+  const sections = [...new Set(perms.map((p) => p.split(":")[0]!))];
+  return sections
+    .map((s) => `${SECTION_LABELS[s] ?? s} (${perms.includes(`${s}:edit`) ? "edit" : "view"})`)
+    .join(", ");
+}
+
+/** "Ravi Kumar" → "Ravi". */
+const first = (name: string) => name.split(/\s+/)[0] || name;
+
+/** What happened, e.g. "changed the status of Priya Sharma's enquiry". No actor. */
+export function describeAction(entry: AuditEntry): string {
+  const t = entry.target.label;
+  switch (entry.action) {
+    case "enquiry.update":
+      return `updated ${t}'s enquiry`;
+    case "cab_enquiry.update":
+      return `updated the cab enquiry ${t}`;
+    case "experience.create":
+      return `added the experience ${t}`;
+    case "experience.update": {
+      const status = entry.changes.find((c) => c.field === "status");
+      if (status?.after === "published") return `published the experience ${t}`;
+      if (status?.after === "draft") return `unpublished the experience ${t}`;
+      return `edited the experience ${t}`;
+    }
+    case "staff.create":
+      return `added ${t} to the staff`;
+    case "staff.update": {
+      const active = entry.changes.find((c) => c.field === "active");
+      if (active?.after === "false") return `deactivated ${t}`;
+      if (active?.after === "true") return `reactivated ${t}`;
+      return `changed ${t}'s details`;
+    }
+    case "staff.password_reset":
+      return `reset ${first(t)}'s password`;
+    case "account.password_change":
+      return "changed their own password";
+  }
+}
+
+/** One line per changed field: "Status: New → Closed". Notes show only that they changed. */
+export function describeChange(change: AuditChange): string {
+  const label = FIELD_LABELS[change.field] ?? change.field;
+  const cap = label[0]!.toUpperCase() + label.slice(1);
+  if (change.field === "adminNote") {
+    if (!change.before) return `${cap} added: “${change.after}”`;
+    if (!change.after) return `${cap} removed`;
+    return `${cap} changed to “${change.after}”`;
+  }
+  // A new record has no "before": just say what it was set to.
+  if (change.before === null && change.after !== null) {
+    return `${cap}: ${change.field === "permissions" ? accessText(change.after) : value(change.after)}`;
+  }
+  if (change.field === "permissions") return `${cap}: ${accessText(change.before)} → ${accessText(change.after)}`;
+  return `${cap}: ${value(change.before)} → ${value(change.after)}`;
+}

@@ -6,7 +6,7 @@
  * its total and "Book now" (opens the enquiry popup, prefilled).
  * Notches are circles in the page (fog) colour.
  */
-import type { FromPrice } from "@/content/experiences";
+import type { FromPrice } from "@/features/experiences/pricing";
 import { ArrowRightIcon } from "@/ui/icons";
 import { formatInr, plural, savingPercent } from "../format";
 import { prefillBooking, usePackageSelection } from "./selection-store";

@@ -46,7 +46,7 @@ const priceOption = z.object({
   /** How many travellers one unit covers (for the summary). */
   guests: z
     .object({ min: z.number().int().min(1), max: z.number().int().min(1) })
-    .refine((g) => g.min <= g.max, { message: "guests.min must not exceed guests.max" }),
+    .refine((g) => g.min <= g.max, { message: "“At least” can’t be more than “at most”." }),
   /** Price for one unit of this option, in INR. */
   price: z.number().nonnegative(),
   /** Optional "was" price for a discount display. */

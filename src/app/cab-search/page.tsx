@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { connection } from "next/server";
 import { Suspense } from "react";
 import { airportQuotes, boxConfig, cabSettings, findRoute, getCatalog, hourlyQuotes, outstationQuotes, slabLabel, type CabQuote } from "@/content/cab-booking";
 import type { BoxInitial } from "@/features/cab-booking/components/booking-box";
@@ -35,7 +36,10 @@ async function Results({ searchParams }: { searchParams: PageProps<"/cab-search"
   const parsed = parseSearch(await searchParams);
   const s = cabSettings();
   const config = boxConfig();
-  // Read after the request data, so this runs per request (never at build time).
+  // Fares and date checks depend on "now". Partial Prefetching renders ahead of time with
+  // the search params available, and Next.js forbids reading the clock there, so wait for
+  // the real request first. Everything below runs per request, never ahead of time.
+  await connection();
   const now = clock();
   // Links from route cards carry no date: start from the default pickup (tomorrow, 9 AM).
   const q = parsed.pickup.date ? parsed : { ...parsed, pickup: defaultPickup(s, now) };

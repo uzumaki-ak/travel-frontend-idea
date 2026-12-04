@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { siteConfig } from "@/config/site";
-import { fromPrice, getExperience, getExperienceCards, listExperienceSlugs } from "@/content/experiences";
 import type { Experience } from "@/content/experiences/schema";
 import { destinationPathForRegion } from "@/content/destinations/slugs";
 import { experiencePath } from "@/content/experiences/slugs";
@@ -9,6 +8,8 @@ import { resolveSitePath } from "@/content/routes";
 import { EnquiryDialog } from "@/features/enquiry/components/enquiry-dialog";
 import { EnquirySection } from "@/features/enquiry/components/enquiry-section";
 import { ExperienceCard } from "@/features/experiences/components/experience-card";
+import { fromPrice } from "@/features/experiences/pricing";
+import { getExperience, getExperienceCards, listLiveExperienceSlugs } from "@/features/experiences/server/experiences.service";
 import { ExperienceGallery } from "@/features/experiences/components/experience-gallery";
 import { ExperienceHero } from "@/features/experiences/components/experience-hero";
 import { ExperienceReviews } from "@/features/experiences/components/experience-reviews";
@@ -24,8 +25,9 @@ import { SiteShell } from "@/features/site-chrome/components/site-shell";
 import { JsonLd } from "@/ui/json-ld";
 import { Rail } from "@/ui/rail";
 
+/** Published experiences are built ahead; ones published later render on their first visit. */
 export async function generateStaticParams() {
-  return listExperienceSlugs().map((slug) => ({ slug }));
+  return (await listLiveExperienceSlugs()).map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({ params }: PageProps<"/experiences/[slug]">): Promise<Metadata> {

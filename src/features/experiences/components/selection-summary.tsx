@@ -5,7 +5,7 @@
  * package with its total, or (nothing picked yet) the experience and its
  * lowest price.
  */
-import type { FromPrice } from "@/content/experiences";
+import type { FromPrice } from "@/features/experiences/pricing";
 import { formatInr } from "../format";
 import { usePackageSelection } from "./selection-store";
 

@@ -1,9 +1,7 @@
 import { z } from "zod";
 import cabIndex from "../cabs/index.json";
-import { experienceSlugs } from "../experiences/slugs";
 
 const image = z.object({ src: z.string().min(1), alt: z.string() });
-const knownExperiences = new Set<string>(experienceSlugs);
 const knownCabs = new Set<string>(cabIndex.slugs);
 
 /** A theme chip ("Waterfalls", "Honeymoon", …). Tours, experiences, attractions and cabs each have their own list. */
@@ -13,15 +11,16 @@ const category = z.object({
 });
 
 /**
- * One tour as listed on a hub. Every listing opens a real experience page
- * (`experience`), so a card never leads to a 404. Until each tour has its own
- * page, several listings may share one.
+ * One tour as listed on a hub. Every listing opens an experience page
+ * (`experience`). Listings whose experience isn't published are left out when the
+ * hub is read (destinations/index.ts), so a card never leads to a 404. Until each
+ * tour has its own page, several listings may share one.
  */
 const listing = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/),
   title: z.string().min(1),
   summary: z.string().min(1),
-  experience: z.string().refine((s) => knownExperiences.has(s), { message: "Unknown experience slug" }),
+  experience: z.string().regex(/^[a-z0-9-]+$/),
   /** First photo is the cover; the rest are the card's mini gallery. */
   images: z.array(image).min(1),
   days: z.number().int().min(1),

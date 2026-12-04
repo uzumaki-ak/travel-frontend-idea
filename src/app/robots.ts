@@ -1,10 +1,10 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/config/site";
 
-/** /robots.txt: everything open to crawlers except internal endpoints. */
+/** /robots.txt: everything open to crawlers except internal endpoints and the admin. */
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: [{ userAgent: "*", allow: "/", disallow: ["/api/", "/cab-search/"] }],
+    rules: [{ userAgent: "*", allow: "/", disallow: ["/api/", "/cab-search/", "/admin/"] }],
     sitemap: `${siteConfig.url}/sitemap.xml`,
   };
 }

@@ -39,13 +39,13 @@ export function RouteCabOptions({ from, to, quotes }: { from: string; to: string
   return (
     <ul className="scrollbar-none -mx-(--gutter-x) flex snap-x snap-mandatory gap-3 overflow-x-auto scroll-px-(--gutter-x) px-(--gutter-x) pb-1 md:mx-0 md:grid md:grid-cols-3 md:gap-4 md:overflow-visible md:px-0 lg:grid-cols-6">
       {quotes.map((q) => (
-        <li key={q.vehicle.id} className="w-[46vw] max-w-[13rem] shrink-0 snap-start md:w-auto md:max-w-none">
+        <li key={q.vehicle.id} className="w-[46vw] max-w-52 shrink-0 snap-start md:w-auto md:max-w-none">
           <button
             type="button"
             onClick={() => router.push(routeSearchHref(from, to, q.vehicle.id))}
             className="group flex h-full w-full cursor-pointer flex-col gap-3 rounded-xl border border-ink/10 bg-fog p-4 text-left transition-[border-color,translate] duration-300 ease-out-expo hover:-translate-y-0.5 hover:border-ink/30"
           >
-            <span className="grid aspect-[4/3] place-items-center rounded-lg bg-cloud px-3">
+            <span className="grid aspect-4/3 place-items-center rounded-lg bg-cloud px-3">
               <CarArt shape={q.vehicle.shape} className="w-full" />
             </span>
             <span className="flex flex-col gap-1">

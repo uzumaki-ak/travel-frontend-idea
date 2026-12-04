@@ -1,0 +1,414 @@
+"use client";
+
+/**
+ * Building blocks for large admin edit forms (experiences now; tours, destinations
+ * and pages later). The whole record lives in one state object; every field is
+ * addressed by its path in it, e.g. ["packages", 0, "priceOptions", 1, "price"].
+ *
+ * Errors come back from zod (in the browser before saving, and from the server)
+ * keyed by the same path joined with dots ("packages.0.priceOptions.1.price"), so
+ * each field finds its own message.
+ */
+import { createContext, use, useId, useState } from "react";
+import { inputClass, labelClass, secondaryButton } from "@/features/admin-shell/components/ui";
+import { useConfirm } from "./confirm-dialog";
+import { ChevronDownIcon, CrossIcon, PlusIcon } from "@/ui/icons";
+
+export type Path = readonly (string | number)[];
+
+type Ctx = {
+  data: unknown;
+  set: (path: Path, value: unknown) => void;
+  errors: Record<string, string>;
+  disabled: boolean;
+};
+
+const EditorContext = createContext<Ctx | null>(null);
+export const EditorProvider = EditorContext.Provider;
+
+function useEditor(): Ctx {
+  const ctx = use(EditorContext);
+  if (!ctx) throw new Error("Form fields must be inside <EditorProvider>.");
+  return ctx;
+}
+
+export const pathKey = (path: Path) => path.join(".");
+/** The DOM id of a field, so an error summary can jump to it. */
+export const fieldId = (path: Path) => `f-${path.join("-")}`;
+
+export function getAt(data: unknown, path: Path): unknown {
+  let cur: unknown = data;
+  for (const key of path) {
+    if (cur === null || typeof cur !== "object") return undefined;
+    cur = (cur as Record<string | number, unknown>)[key];
+  }
+  return cur;
+}
+
+/** A copy of `data` with `value` at `path`. `undefined` removes the key (optional fields). */
+export function setAt<T>(data: T, path: Path, value: unknown): T {
+  if (!path.length) return value as T;
+  const [key, ...rest] = path;
+  const base: unknown = data ?? (typeof key === "number" ? [] : {});
+  const copy = (Array.isArray(base) ? [...base] : { ...(base as object) }) as Record<string | number, unknown>;
+  const next = setAt(copy[key!], rest, value);
+  if (next === undefined && !Array.isArray(copy)) delete copy[key!];
+  else copy[key!] = next;
+  return copy as T;
+}
+
+function useField<T>(path: Path) {
+  const { data, set, errors, disabled } = useEditor();
+  return {
+    value: getAt(data, path) as T | undefined,
+    set: (v: unknown) => set(path, v),
+    error: errors[pathKey(path)],
+    id: fieldId(path),
+    disabled,
+  };
+}
+
+/** Label, the control, then its error or hint. */
+export function FieldShell({ id, label, hint, error, wide, children }: { id: string; label: string; hint?: string; error?: string; wide?: boolean; children: React.ReactNode }) {
+  return (
+    <div className={`flex min-w-0 flex-col gap-1.5 ${wide ? "sm:col-span-2" : ""}`}>
+      <label htmlFor={id} className={labelClass}>
+        {label}
+      </label>
+      {children}
+      {error ? (
+        <p id={`${id}-error`} className="text-[0.85rem] text-alert">
+          {error}
+        </p>
+      ) : hint ? (
+        <p id={`${id}-hint`} className="text-[0.82rem] text-moss">
+          {hint}
+        </p>
+      ) : null}
+    </div>
+  );
+}
+
+const describedBy = (id: string, error?: string, hint?: string) => (error ? `${id}-error` : hint ? `${id}-hint` : undefined);
+
+/** One line of text. `optional`: an empty box removes the value. */
+export function Text({ path, label, hint, optional, placeholder, wide, maxLength }: { path: Path; label: string; hint?: string; optional?: boolean; placeholder?: string; wide?: boolean; maxLength?: number }) {
+  const f = useField<string>(path);
+  const value = f.value ?? "";
+  const shownHint = maxLength ? `${hint ? `${hint} ` : ""}${value.length}/${maxLength} characters.` : hint;
+  return (
+    <FieldShell id={f.id} label={label} hint={shownHint} error={f.error} wide={wide}>
+      <input
+        id={f.id}
+        value={value}
+        placeholder={placeholder}
+        disabled={f.disabled}
+        onChange={(e) => f.set(optional && e.target.value === "" ? undefined : e.target.value)}
+        aria-invalid={Boolean(f.error)}
+        aria-describedby={describedBy(f.id, f.error, shownHint)}
+        className={inputClass(Boolean(f.error))}
+      />
+    </FieldShell>
+  );
+}
+
+const textareaClass = (invalid: boolean) => `${inputClass(invalid)} h-auto min-h-24 py-3 leading-relaxed`;
+
+/** Several lines of text, kept as one value. */
+export function LongText({ path, label, hint, optional, rows = 4, wide = true, maxLength }: { path: Path; label: string; hint?: string; optional?: boolean; rows?: number; wide?: boolean; maxLength?: number }) {
+  const f = useField<string>(path);
+  const value = f.value ?? "";
+  const shownHint = maxLength ? `${hint ? `${hint} ` : ""}${value.length}/${maxLength} characters.` : hint;
+  return (
+    <FieldShell id={f.id} label={label} hint={shownHint} error={f.error} wide={wide}>
+      <textarea
+        id={f.id}
+        rows={rows}
+        value={value}
+        disabled={f.disabled}
+        onChange={(e) => f.set(optional && e.target.value === "" ? undefined : e.target.value)}
+        aria-invalid={Boolean(f.error)}
+        aria-describedby={describedBy(f.id, f.error, shownHint)}
+        className={textareaClass(Boolean(f.error))}
+      />
+    </FieldShell>
+  );
+}
+
+/**
+ * A number. Empty = no value (left out if `optional`, else an error on save).
+ * What was typed is kept while it isn't a number yet (e.g. "4."), so typing isn't fought.
+ */
+export function NumberField({ path, label, hint, optional, step = 1, min, prefix }: { path: Path; label: string; hint?: string; optional?: boolean; step?: number; min?: number; prefix?: string }) {
+  const f = useField<number>(path);
+  const [draft, setDraft] = useState<string | null>(null);
+  const shown = draft !== null && Number(draft) === f.value ? draft : f.value === undefined || Number.isNaN(f.value) ? (draft ?? "") : String(f.value);
+  return (
+    <FieldShell id={f.id} label={label} hint={hint} error={f.error}>
+      <div className="relative">
+        {prefix ? <span className="pointer-events-none absolute top-1/2 left-4 -translate-y-1/2 text-moss">{prefix}</span> : null}
+        <input
+          id={f.id}
+          inputMode={step < 1 ? "decimal" : "numeric"}
+          value={shown}
+          disabled={f.disabled}
+          onChange={(e) => {
+            const raw = e.target.value.trim();
+            setDraft(raw);
+            if (raw === "") f.set(optional ? undefined : Number.NaN);
+            else f.set(Number(raw));
+          }}
+          aria-invalid={Boolean(f.error)}
+          aria-describedby={describedBy(f.id, f.error, hint)}
+          min={min}
+          className={`${inputClass(Boolean(f.error))} tabular-nums ${prefix ? "pl-9" : ""}`}
+        />
+      </div>
+    </FieldShell>
+  );
+}
+
+export function Select<V extends string>({ path, label, hint, options, optional, wide }: { path: Path; label: string; hint?: string; options: readonly { value: V; label: string }[]; optional?: boolean; wide?: boolean }) {
+  const f = useField<V>(path);
+  return (
+    <FieldShell id={f.id} label={label} hint={hint} error={f.error} wide={wide}>
+      <select
+        id={f.id}
+        value={f.value ?? ""}
+        disabled={f.disabled}
+        onChange={(e) => f.set(optional && e.target.value === "" ? undefined : e.target.value)}
+        aria-invalid={Boolean(f.error)}
+        className={`${inputClass(Boolean(f.error))} appearance-auto`}
+      >
+        {optional || f.value === undefined ? <option value="">{optional ? "None" : "Choose…"}</option> : null}
+        {options.map((o) => (
+          <option key={o.value} value={o.value}>
+            {o.label}
+          </option>
+        ))}
+      </select>
+    </FieldShell>
+  );
+}
+
+export function Toggle({ path, label, hint }: { path: Path; label: string; hint?: string }) {
+  const f = useField<boolean>(path);
+  return (
+    <label className="flex cursor-pointer items-start gap-3 rounded-xl border border-ink/10 bg-fog/40 p-4 has-[:disabled]:cursor-not-allowed sm:col-span-2">
+      <input id={f.id} type="checkbox" checked={Boolean(f.value)} disabled={f.disabled} onChange={(e) => f.set(e.target.checked)} className="mt-1 size-4 accent-river" />
+      <span>
+        <span className="block font-medium">{label}</span>
+        {hint ? <span className="block text-[0.85rem] text-moss">{hint}</span> : null}
+        {f.error ? <span className="block text-[0.85rem] text-alert">{f.error}</span> : null}
+      </span>
+    </label>
+  );
+}
+
+/**
+ * A list of short texts, typed one per line (or one per paragraph with `paragraphs`).
+ * Empty lines are dropped when saving; what was typed is kept while editing.
+ */
+export function Lines({ path, label, hint, paragraphs, rows = 4 }: { path: Path; label: string; hint?: string; paragraphs?: boolean; rows?: number }) {
+  const f = useField<string[]>(path);
+  const sep = paragraphs ? "\n\n" : "\n";
+  const toList = (text: string) => (paragraphs ? text.split(/\n\s*\n/) : text.split("\n")).map((s) => s.trim()).filter(Boolean);
+  const joined = (f.value ?? []).join(sep);
+  const [text, setText] = useState(joined);
+  // Show what was typed unless the saved list changed underneath (e.g. after a reload).
+  const shown = toList(text).join(sep) === joined ? text : joined;
+  // A list error ("needs at least one") or an error on one item ("lines.2").
+  const itemError = Object.entries(useEditor().errors).find(([k]) => k.startsWith(`${pathKey(path)}.`))?.[1];
+  const error = f.error ?? itemError;
+  const fullHint = `${paragraphs ? "Leave an empty line between paragraphs." : "One per line."}${hint ? ` ${hint}` : ""}`;
+  return (
+    <FieldShell id={f.id} label={label} hint={fullHint} error={error} wide>
+      <textarea
+        id={f.id}
+        rows={rows}
+        value={shown}
+        disabled={f.disabled}
+        onChange={(e) => {
+          setText(e.target.value);
+          f.set(toList(e.target.value));
+        }}
+        aria-invalid={Boolean(error)}
+        aria-describedby={describedBy(f.id, error, fullHint)}
+        className={textareaClass(Boolean(error))}
+      />
+    </FieldShell>
+  );
+}
+
+/** Two or more fields side by side on wide screens. */
+export function Row({ children }: { children: React.ReactNode }) {
+  return <div className="grid gap-5 sm:col-span-2 sm:grid-cols-2">{children}</div>;
+}
+
+/**
+ * A list of records (packages, days, reviews…): add, remove, move up/down.
+ * Each item is a collapsible card. `title` names an item in its header.
+ */
+export function List<T>({
+  path,
+  label,
+  hint,
+  make,
+  title,
+  min = 0,
+  addLabel = "Add",
+  openNew = true,
+  children,
+}: {
+  path: Path;
+  label: string;
+  hint?: string;
+  make: () => T;
+  title: (item: T, index: number) => string;
+  min?: number;
+  addLabel?: string;
+  /** Newly added items open; existing ones start closed. */
+  openNew?: boolean;
+  children: (itemPath: Path, item: T, index: number) => React.ReactNode;
+}) {
+  const { data, set, errors, disabled } = useEditor();
+  const items = (getAt(data, path) as T[] | undefined) ?? [];
+  const key = pathKey(path);
+  const listError = errors[key];
+  const [added, setAdded] = useState(0);
+  const headingId = useId();
+  const confirm = useConfirm();
+
+  const move = (from: number, to: number) => {
+    const next = [...items];
+    const [item] = next.splice(from, 1);
+    next.splice(to, 0, item!);
+    set(path, next);
+  };
+
+  return (
+    <div role="group" aria-labelledby={headingId} className="flex flex-col gap-3 sm:col-span-2">
+      <div>
+        <p id={headingId} className={labelClass}>
+          {label} <span className="font-normal text-moss">({items.length})</span>
+        </p>
+        {hint ? <p className="text-[0.82rem] text-moss">{hint}</p> : null}
+        {listError ? (
+          <p id={fieldId(path)} tabIndex={-1} className="mt-1 text-[0.85rem] text-alert">
+            {listError}
+          </p>
+        ) : null}
+      </div>
+
+      {items.map((item, i) => {
+        const itemPath = [...path, i];
+        const itemKey = pathKey(itemPath);
+        const errorCount = Object.keys(errors).filter((k) => k === itemKey || k.startsWith(`${itemKey}.`)).length;
+        const isNew = openNew && i >= items.length - added;
+        return (
+          <details key={i} open={isNew || errorCount > 0 || undefined} className="rounded-xl border border-ink/12 bg-white open:shadow-[0_1px_0_rgb(0_0_0/0.02)]">
+            <summary className="flex cursor-pointer list-none items-center gap-3 rounded-xl px-4 py-3 select-none hover:bg-fog/50 [&::-webkit-details-marker]:hidden">
+              <ChevronDownIcon className="shrink-0 text-moss transition-transform [details[open]>summary>&]:rotate-180" />
+              <span className="min-w-0 flex-1 truncate font-medium">
+                <span className="mr-2 font-mono text-[0.75rem] text-moss tabular-nums">{i + 1}</span>
+                {title(item, i)}
+              </span>
+              {errorCount ? <span className="rounded-full bg-alert/10 px-2 py-0.5 text-[0.75rem] font-medium text-alert">{errorCount} to fix</span> : null}
+              {!disabled ? (
+                <span className="flex shrink-0 items-center gap-0.5" onClick={(e) => e.preventDefault()}>
+                  <IconButton label={`Move “${title(item, i)}” up`} disabled={i === 0} onClick={() => move(i, i - 1)}>
+                    <ChevronDownIcon className="rotate-180" />
+                  </IconButton>
+                  <IconButton label={`Move “${title(item, i)}” down`} disabled={i === items.length - 1} onClick={() => move(i, i + 1)}>
+                    <ChevronDownIcon />
+                  </IconButton>
+                  <IconButton
+                    label={`Remove “${title(item, i)}”`}
+                    danger
+                    disabled={items.length <= min}
+                    onClick={async () => {
+                      const yes = await confirm({
+                        title: `Remove “${title(item, i)}”?`,
+                        text: "It goes when you save. Until then you can leave without saving to undo it.",
+                        confirmLabel: "Remove",
+                        danger: true,
+                      });
+                      if (yes) set(path, items.filter((_, j) => j !== i));
+                    }}
+                  >
+                    <CrossIcon />
+                  </IconButton>
+                </span>
+              ) : null}
+            </summary>
+            <div className="grid gap-5 border-t border-ink/10 p-4 sm:grid-cols-2 sm:p-5">{children(itemPath, item, i)}</div>
+          </details>
+        );
+      })}
+
+      {!disabled ? (
+        <button
+          type="button"
+          onClick={() => {
+            set(path, [...items, make()]);
+            setAdded((n) => n + 1);
+          }}
+          className={`${secondaryButton} h-10 w-fit px-4 text-[0.9rem]`}
+        >
+          <PlusIcon /> {addLabel}
+        </button>
+      ) : null}
+    </div>
+  );
+}
+
+function IconButton({ label, onClick, disabled, danger, children }: { label: string; onClick: () => void; disabled?: boolean; danger?: boolean; children: React.ReactNode }) {
+  return (
+    <button
+      type="button"
+      aria-label={label}
+      title={label}
+      disabled={disabled}
+      onClick={onClick}
+      className={`grid size-8 place-items-center rounded-lg text-[0.95rem] text-moss transition-colors hover:bg-ink/6 disabled:opacity-30 disabled:hover:bg-transparent ${danger ? "hover:text-alert" : "hover:text-ink"}`}
+    >
+      {children}
+    </button>
+  );
+}
+
+/** An optional part (a meeting point, a reply): a tick box adds or removes it. */
+export function Optional<T>({ path, label, make, children }: { path: Path; label: string; make: () => T; children: React.ReactNode }) {
+  const { data, set, disabled } = useEditor();
+  const present = getAt(data, path) !== undefined;
+  return (
+    <div className="flex flex-col gap-4 sm:col-span-2">
+      <label className="flex w-fit cursor-pointer items-center gap-3 has-[:disabled]:cursor-not-allowed">
+        <input type="checkbox" checked={present} disabled={disabled} onChange={(e) => set(path, e.target.checked ? make() : undefined)} className="size-4 accent-river" />
+        <span className={labelClass}>{label}</span>
+      </label>
+      {present ? <div className="grid gap-5 rounded-xl border border-ink/10 bg-fog/30 p-4 sm:grid-cols-2">{children}</div> : null}
+    </div>
+  );
+}
+
+/** A photo: its address and description, with a small preview. */
+export function ImageFields({ path, label = "Photo" }: { path: Path; label?: string }) {
+  const { data } = useEditor();
+  const src = getAt(data, [...path, "src"]) as string | undefined;
+  return (
+    <div className="grid gap-4 sm:col-span-2 sm:grid-cols-[6.5rem_minmax(0,1fr)]">
+      <div className="aspect-[4/3] w-26 overflow-clip rounded-lg border border-ink/10 bg-fog">
+        {src && /^(\/|https:\/\/)/.test(src) ? (
+          // A plain preview of whatever address is typed; next/image would refuse unknown hosts.
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={src} alt="" className="size-full object-cover" />
+        ) : null}
+      </div>
+      <div className="grid gap-4">
+        <Text path={[...path, "src"]} label={`${label} address`} hint="A path such as /media/experiences/…jpg. Uploading new photos comes later." />
+        <Text path={[...path, "alt"]} label="Description for screen readers" />
+      </div>
+    </div>
+  );
+}

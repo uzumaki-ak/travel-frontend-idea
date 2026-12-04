@@ -33,10 +33,10 @@ export function EnquirySection({ title, context, inDialog = false, summary }: En
     <section
       id="enquiry"
       aria-labelledby="enquiry-title"
-      className={inDialog ? "px-5 pt-5 pb-10 md:p-10 md:pt-12" : "scroll-mt-24 py-24 md:py-36"}
+      className={inDialog ? "px-5 pt-5 md:px-8 md:pt-9" : "scroll-mt-24 py-24 md:py-36"}
     >
-      <div className={inDialog ? "grid gap-10 lg:grid-cols-12" : "wrap grid gap-16 lg:grid-cols-12"}>
-        <div className={inDialog ? "flex flex-col gap-6 lg:col-span-5" : "flex flex-col gap-10 lg:col-span-5"}>
+      <div className={inDialog ? "grid gap-6 lg:grid-cols-12 lg:gap-10" : "wrap grid gap-16 lg:grid-cols-12"}>
+        <div className={inDialog ? "flex flex-col gap-5 lg:col-span-5" : "flex flex-col gap-10 lg:col-span-5"}>
           <h2
             id="enquiry-title"
             data-motion={inDialog ? undefined : "lines"}
@@ -64,7 +64,7 @@ export function EnquirySection({ title, context, inDialog = false, summary }: En
         </div>
 
         <div className="relative lg:col-span-7">
-          <EnquiryForm copy={copy} context={context} />
+          <EnquiryForm copy={copy} context={context} compact={inDialog} />
         </div>
       </div>
     </section>

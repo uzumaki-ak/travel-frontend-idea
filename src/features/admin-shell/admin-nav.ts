@@ -1,0 +1,24 @@
+/**
+ * The admin sidebar's items, as plain data (safe for client components).
+ * Which items a user sees is decided on the server by `navFor()` in
+ * server/nav.ts; the sidebar only draws them.
+ *
+ * `ready: false` = the section isn't built yet: shown with a "Soon" tag, not linked.
+ */
+import { ADMIN_PATHS } from "@/config/admin";
+
+export type NavId = "dashboard" | "enquiries" | "cab-enquiries" | "experiences" | "staff" | "activity";
+
+export type NavItem = { id: NavId; label: string; href: string; ready: boolean };
+
+export const NAV_ITEMS: readonly NavItem[] = [
+  { id: "dashboard", label: "Dashboard", href: ADMIN_PATHS.home, ready: true },
+  { id: "enquiries", label: "Enquiries", href: ADMIN_PATHS.enquiries, ready: true },
+  { id: "cab-enquiries", label: "Cab enquiries", href: ADMIN_PATHS.cabEnquiries, ready: true },
+  { id: "experiences", label: "Experiences", href: ADMIN_PATHS.experiences, ready: true },
+  { id: "staff", label: "Staff", href: ADMIN_PATHS.staff, ready: true },
+  { id: "activity", label: "Activity", href: ADMIN_PATHS.activity, ready: true },
+];
+
+/** What the header shows about the logged-in user. No ids, no session details. */
+export type ShellUser = { name: string; email: string; roleLabel: string; initials: string };

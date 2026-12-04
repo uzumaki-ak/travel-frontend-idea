@@ -1,12 +1,23 @@
 import "server-only";
+import { isValidObjectId } from "mongoose";
+import { after } from "next/server";
 import { home } from "@/content/home";
 import { tourTitle } from "@/content/tours";
-import { connectDb } from "@/server/db/mongodb";
+import type { SessionUser } from "@/features/auth/server/auth.service";
+import { hasPermission } from "@/server/auth/permissions";
+import { diffFields, recordAudit } from "@/features/audit/server/audit.service";
+import { pagedAdminList } from "@/server/db/admin-list";
+import { connectDb, ensureIndexes } from "@/server/db/mongodb";
+import { notifyAdmin } from "@/server/email/send-email";
+import { enquiryEmail } from "@/server/email/templates/enquiry";
 import { ApiError } from "@/server/utils/api-error";
+import type { ListQuery, Paged } from "@/server/utils/list-query";
+import { formSubmissionLimit } from "@/server/utils/rate-limit";
 import { isDatabaseDown, isDuplicateKeyError } from "@/server/utils/with-error-handler";
+import { ENQUIRY_STATUS_LIST, enquiryAdminErrors, updateEnquiryAdminSchema, type EnquiryStatus } from "../enquiry-admin.schema";
 import { enquirySchema, fieldErrors } from "../enquiry.schema";
+import type { AdminEnquiry } from "../enquiry.types";
 import { EnquiryModel } from "./enquiry.model";
-import { takeRateLimit } from "./request-guards";
 
 const SENT_MESSAGE = "Thank you for your message. It has been sent.";
 const PHONE_FALLBACK = `Please WhatsApp or call us on ${home.contact.call.value}.`;
@@ -24,7 +35,7 @@ export type CreateEnquiryResult = {
 /**
  * Business logic for the general and tour query forms.
  *
- * Steps: validate → stop bots → rate limit → look up the tour → save.
+ * Steps: validate → stop bots → rate limit → look up the tour → save → email the admin (after the reply).
  * Fails by throwing ApiError; the route's withErrorHandler turns that into the
  * standard error response.
  *
@@ -43,7 +54,7 @@ export async function createEnquiry(raw: unknown, clientKey: string): Promise<Cr
   if (input.website) return { id: null, message: SENT_MESSAGE };
 
   // 3. Rate limit. The reply also says how long to wait (Retry-After).
-  const limit = takeRateLimit(clientKey);
+  const limit = formSubmissionLimit.take(clientKey);
   if (!limit.allowed) {
     throw ApiError.rateLimited(limit.retryAfterSec, `Too many enquiries in a short time. ${PHONE_FALLBACK}`);
   }
@@ -58,6 +69,8 @@ export async function createEnquiry(raw: unknown, clientKey: string): Promise<Cr
   } catch (error) {
     throw cannotSave(error);
   }
+  // The unique submissionId index must exist, or a double click saves twice.
+  await ensureIndexes(EnquiryModel);
 
   // 6. Save. Only the fields listed here are saved.
   try {
@@ -73,7 +86,27 @@ export async function createEnquiry(raw: unknown, clientKey: string): Promise<Cr
       ...(title ? { tourSlug: input.tourSlug, tourTitle: title } : {}),
     });
 
-    // Later: tell the admin and send the customer a confirmation here.
+    // 7. Tell the admin, after the reply has gone to the visitor. notifyAdmin never throws,
+    //    and an email problem is only logged: the enquiry is already saved.
+    //    Repeats (below) and bots (above) send nothing.
+    after(() =>
+      notifyAdmin(
+        enquiryEmail({
+          id: enquiry.id,
+          name: enquiry.name,
+          email: enquiry.email,
+          phone: enquiry.phone,
+          travelDate: enquiry.travelDate,
+          adults: enquiry.adults,
+          children: enquiry.children,
+          message: enquiry.message,
+          tourSlug: enquiry.tourSlug ?? undefined,
+          tourTitle: enquiry.tourTitle ?? undefined,
+          receivedAt: enquiry.createdAt,
+        }),
+        { replyTo: enquiry.email, idempotencyKey: `enquiry/${input.submissionId}` },
+      ),
+    );
 
     return { id: enquiry.id, message: SENT_MESSAGE };
   } catch (error) {
@@ -95,4 +128,102 @@ function isDuplicateSubmission(error: unknown): boolean {
 function cannotSave(error: unknown): ApiError {
   console.error("[enquiry] MongoDB is not available:", error);
   return ApiError.serviceUnavailable(`We couldn't save your query just now. ${PHONE_FALLBACK}`);
+}
+
+/**
+ * Admin dashboard: how many enquiries are new, and how many in total.
+ * Checks the user itself, so a page that forgets its guard still can't read this.
+ */
+export async function enquiryCounts(user: SessionUser): Promise<{ new: number; total: number }> {
+  if (!hasPermission(user, "enquiries:view")) throw ApiError.forbidden();
+  await connectDb();
+  const [newCount, total] = await Promise.all([EnquiryModel.countDocuments({ status: "new" }), EnquiryModel.estimatedDocumentCount()]);
+  return { new: newCount, total };
+}
+
+// ─── Admin ───────────────────────────────────────────────────────────────────
+// Each function checks the user's permission itself: view to read, edit to change.
+
+/** One page of enquiries for the admin list, with a count per status. */
+export async function listEnquiries(user: SessionUser, query: ListQuery<EnquiryStatus>): Promise<Paged<AdminEnquiry>> {
+  if (!hasPermission(user, "enquiries:view")) throw ApiError.forbidden();
+  await connectDb();
+  await ensureIndexes(EnquiryModel);
+  return pagedAdminList(EnquiryModel, {
+    query,
+    statuses: ENQUIRY_STATUS_LIST,
+    searchFields: ["name", "email", "phone", "tourTitle"],
+    toItem: toAdminEnquiry,
+  });
+}
+
+/** One enquiry, or 404. */
+export async function getEnquiry(user: SessionUser, id: string): Promise<AdminEnquiry> {
+  if (!hasPermission(user, "enquiries:view")) throw ApiError.forbidden();
+  if (!isValidObjectId(id)) throw ApiError.notFound("No enquiry with this id.");
+  await connectDb();
+  const doc = await EnquiryModel.findById(id).lean();
+  if (!doc) throw ApiError.notFound("No enquiry with this id.");
+  return toAdminEnquiry(doc);
+}
+
+/** Changes the status and/or the private note. An empty note removes it. */
+export async function updateEnquiry(user: SessionUser, id: string, raw: unknown): Promise<AdminEnquiry> {
+  if (!hasPermission(user, "enquiries:edit")) throw ApiError.forbidden();
+  const parsed = updateEnquiryAdminSchema.safeParse(raw);
+  if (!parsed.success) throw ApiError.validation(enquiryAdminErrors(parsed.error));
+  if (!isValidObjectId(id)) throw ApiError.notFound("No enquiry with this id.");
+  const { status, adminNote } = parsed.data;
+
+  await connectDb();
+  const update: Record<string, Record<string, unknown>> = { $set: {} };
+  if (status !== undefined) update.$set.status = status;
+  if (adminNote !== undefined) {
+    if (adminNote) update.$set.adminNote = adminNote;
+    else update.$unset = { adminNote: "" };
+  }
+  const before = await EnquiryModel.findById(id).lean();
+  const doc = before ? await EnquiryModel.findByIdAndUpdate(id, update, { returnDocument: "after", runValidators: true }).lean() : null;
+  if (!doc) throw ApiError.notFound("No enquiry with this id.");
+
+  const changes = diffFields(before as Record<string, unknown>, doc as Record<string, unknown>, ["status", "adminNote"]);
+  if (changes.length) await recordAudit(user, { action: "enquiry.update", target: { type: "enquiry", id, label: doc.name }, changes });
+
+  return toAdminEnquiry(doc);
+}
+
+type StoredEnquiry = {
+  _id: unknown;
+  name: string;
+  email: string;
+  phone: string;
+  travelDate: string;
+  adults: number;
+  children?: number | null;
+  message: string;
+  tourSlug?: string | null;
+  tourTitle?: string | null;
+  status: string;
+  adminNote?: string | null;
+  createdAt?: Date | null;
+  updatedAt?: Date | null;
+};
+
+function toAdminEnquiry(d: StoredEnquiry): AdminEnquiry {
+  return {
+    id: String(d._id),
+    name: d.name,
+    email: d.email,
+    phone: d.phone,
+    travelDate: d.travelDate,
+    adults: d.adults,
+    children: d.children ?? 0,
+    message: d.message,
+    tourSlug: d.tourSlug ?? null,
+    tourTitle: d.tourTitle ?? null,
+    status: (ENQUIRY_STATUS_LIST as readonly string[]).includes(d.status) ? (d.status as EnquiryStatus) : "new",
+    adminNote: d.adminNote ?? "",
+    createdAt: (d.createdAt ?? new Date(0)).toISOString(),
+    updatedAt: (d.updatedAt ?? d.createdAt ?? new Date(0)).toISOString(),
+  };
 }

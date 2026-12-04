@@ -80,7 +80,12 @@ function readForm(form: HTMLFormElement, submissionId: string): EnquiryInput {
   };
 }
 
-export function EnquiryForm({ copy, context = {} }: { copy: EnquiryFormCopy; context?: EnquiryFormContext }) {
+/**
+ * `compact`: the popup version. Tighter spacing so the whole form fits on a laptop
+ * screen, and the Send row stays pinned at the bottom when the screen is shorter.
+ */
+export function EnquiryForm({ copy, context = {}, compact = false }: { copy: EnquiryFormCopy; context?: EnquiryFormContext; compact?: boolean }) {
+  const inputClass = compact ? compactInputClass : pageInputClass;
   const submissionId = useRef<string>("");
   const formRef = useRef<HTMLFormElement>(null);
   const [pickTick, setPickTick] = useState(0);
@@ -201,10 +206,10 @@ export function EnquiryForm({ copy, context = {} }: { copy: EnquiryFormCopy; con
       noValidate
       onSubmit={onSubmit}
       onChange={revalidate}
-      className="flex flex-col gap-9"
+      className={compact ? "flex flex-col gap-5" : "flex flex-col gap-9"}
       aria-describedby={`${uid}-status`}
     >
-      <div className="grid gap-9 sm:grid-cols-2">
+      <div className={compact ? "grid gap-x-8 gap-y-4 sm:grid-cols-2" : "grid gap-9 sm:grid-cols-2"}>
         <Field id={`${uid}-name`} label={copy.labels.name} error={errors.name} errorId={errorId("name")} wide>
           <input
             id={`${uid}-name`}
@@ -315,7 +320,14 @@ export function EnquiryForm({ copy, context = {} }: { copy: EnquiryFormCopy; con
         <input id={`${uid}-website`} type="text" name="website" tabIndex={-1} autoComplete="off" defaultValue="" />
       </div>
 
-      <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+      <div
+        className={
+          compact
+            ? // Pinned to the bottom of the popup while the fields above scroll (short screens and phones).
+              "sticky bottom-0 z-10 -mx-5 flex flex-col gap-3 border-t border-ink/10 bg-fog px-5 py-3 sm:flex-row sm:items-center sm:justify-between md:-mx-8 md:px-8"
+            : "flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between"
+        }
+      >
         <button
           type="submit"
           disabled={submitting}
@@ -337,7 +349,7 @@ export function EnquiryForm({ copy, context = {} }: { copy: EnquiryFormCopy; con
       </div>
 
       {/* Pre-mounted live region: announced reliably by screen readers. */}
-      <div id={`${uid}-status`} role="status" aria-live="polite" className="min-h-6">
+      <div id={`${uid}-status`} role="status" aria-live="polite" className={compact ? "empty:hidden" : "min-h-6"}>
         {status.kind === "sent" ? (
           <p className="rounded-tl-2xl rounded-br-2xl bg-river px-5 py-4 text-cloud">{status.message}</p>
         ) : null}
@@ -349,8 +361,11 @@ export function EnquiryForm({ copy, context = {} }: { copy: EnquiryFormCopy; con
   );
 }
 
-const inputClass =
+const pageInputClass =
   "w-full min-w-0 border-0 border-b border-ink/25 bg-transparent px-0 py-3 text-[1.0625rem] text-ink placeholder:text-moss/60 transition-colors focus:border-ink focus:outline-none focus-visible:outline-none focus-visible:border-b-2 focus-visible:border-mandarin aria-invalid:border-alert";
+/** Popup: slightly shorter fields. */
+const compactInputClass =
+  "w-full min-w-0 border-0 border-b border-ink/25 bg-transparent px-0 py-2.5 text-[1.0625rem] text-ink placeholder:text-moss/60 transition-colors focus:border-ink focus:outline-none focus-visible:outline-none focus-visible:border-b-2 focus-visible:border-mandarin aria-invalid:border-alert";
 
 function Field({
   id,

@@ -8,7 +8,7 @@ import cabIndex from "./cabs/index.json";
 import tourArchive from "./tour-archive.json";
 import meghalaya from "./destinations/data/meghalaya.json";
 import { attractionPath, destinationPath, destinationSectionPath, destinationSlugs, liveDestinationSections } from "./destinations/slugs";
-import { experiencePath, experienceSlugs } from "./experiences/slugs";
+import { isExperiencePath } from "./experiences/slugs";
 import pageIndex from "./pages/index.json";
 import tourIndex from "./tours/index.json";
 
@@ -24,7 +24,6 @@ export const servedPaths: ReadonlySet<string> = new Set<string>([
   "/taxi-packages/",
   ...cabBooking.packages.map((p) => `/taxi-packages/${p.slug}/`),
   ...cabIndex.slugs.map((s) => `/cars/${s}/`),
-  ...experienceSlugs.map(experiencePath),
   ...destinationSlugs.map(destinationPath),
   ...destinationSlugs.flatMap((slug) => liveDestinationSections.map((s) => destinationSectionPath(slug, s))),
   ...meghalaya.attractions.map((a) => attractionPath(meghalaya.slug, a.slug)),
@@ -32,4 +31,9 @@ export const servedPaths: ReadonlySet<string> = new Set<string>([
   ...pageIndex.pages.map((p) => p.url),
 ]);
 
-export const isServedPath = (path: string) => servedPaths.has(path);
+/**
+ * Experiences come from MongoDB and can be added at any time, so every
+ * /experiences/<slug>/ counts as served (the old site never had any).
+ * The sitemap leaves them out for now (sample content).
+ */
+export const isServedPath = (path: string) => servedPaths.has(path) || isExperiencePath(path);

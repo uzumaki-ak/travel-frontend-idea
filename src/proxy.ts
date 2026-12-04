@@ -1,12 +1,13 @@
 import { NextResponse, type NextRequest } from "next/server";
+import { ADMIN_PATHS, ADMIN_SESSION_COOKIE } from "@/config/admin";
 import { legacyUrl } from "@/config/site";
 import cabBooking from "@/content/cab-booking/data.json";
 import meghalaya from "@/content/destinations/data/meghalaya.json";
 import cabIndex from "@/content/cabs/index.json";
 import cabRedirects from "@/content/cabs/redirects.json";
 import { destinationSlugs, liveDestinationSections } from "@/content/destinations/slugs";
-import { experienceSlugs } from "@/content/experiences/slugs";
 import { isServedPath } from "@/content/served-paths";
+import { isLiveSlug } from "@/server/content/live-slugs";
 import tourArchive from "@/content/tour-archive.json";
 import mediaManifest from "@/content/media-manifest.json";
 import tourIndex from "@/content/tours/index.json";
@@ -20,7 +21,6 @@ import wpIds from "@/content/wp-ids.json";
  */
 const knownTours = new Set(tourIndex.tours.map((t) => t.slug));
 const knownCabs = new Set(cabIndex.slugs);
-const knownExperiences = new Set<string>(experienceSlugs);
 const knownDestinations = new Set<string>(destinationSlugs);
 const knownPackages = new Set<string>(cabBooking.packages.map((p) => p.slug));
 const liveSections = new Set<string>(liveDestinationSections);
@@ -60,7 +60,7 @@ function redirectTarget(pathname: string): string | null {
   return null;
 }
 
-function isKnown(pathname: string): boolean {
+async function isKnown(request: NextRequest, pathname: string): Promise<boolean> {
   const paged = pathname.match(/^\/tours\/page\/(\d+)\/?$/);
   if (paged) {
     const n = Number(paged[1]);
@@ -71,7 +71,8 @@ function isKnown(pathname: string): boolean {
   const cab = pathname.match(/^\/cars\/([^/]+)\/?$/);
   if (cab) return knownCabs.has(cab[1]);
   const experience = pathname.match(/^\/experiences\/([^/]+)\/?$/);
-  if (experience) return knownExperiences.has(experience[1]);
+  // Experiences live in MongoDB; the proxy asks the app which are published.
+  if (experience) return isLiveSlug("experiences", experience[1], internalOrigin(request));
   const pkg = pathname.match(/^\/taxi-packages\/([^/]+)\/?$/);
   if (pkg) return knownPackages.has(pkg[1]);
   const place = pathname.match(/^\/destinations\/([^/]+)\/attractions\/([^/]+)\/?$/);
@@ -94,8 +95,34 @@ function publicUrl(request: NextRequest, path: string): URL {
   return Object.assign(request.nextUrl.clone(), { pathname: path });
 }
 
-export function proxy(request: NextRequest) {
+/**
+ * /admin/*: a quick check only. No session cookie → the login page. With a cookie the
+ * request goes on, and the page's own guard (features/auth/server/guards.ts) checks the
+ * session in the database. Never a real security check: no database here, by design.
+ */
+function adminGate(request: NextRequest): NextResponse {
+  const { pathname } = request.nextUrl;
+  const isLogin = pathname === ADMIN_PATHS.login || pathname === ADMIN_PATHS.login.slice(0, -1);
+  let response: NextResponse;
+  if (!isLogin && !request.cookies.has(ADMIN_SESSION_COOKIE)) {
+    response = NextResponse.redirect(publicUrl(request, ADMIN_PATHS.login), 307);
+  } else {
+    response = NextResponse.next();
+  }
+  // Belt and braces with robots.txt and the admin layout's metadata.
+  response.headers.set("X-Robots-Tag", "noindex, nofollow");
+  return response;
+}
+
+/** This app's own address, over plain http (see the not-found rewrite below for why). */
+function internalOrigin(request: NextRequest): string {
+  return `http://${request.nextUrl.host}`;
+}
+
+export async function proxy(request: NextRequest) {
   const { pathname, searchParams } = request.nextUrl;
+
+  if (pathname === "/admin" || pathname.startsWith("/admin/")) return adminGate(request);
 
   // WordPress shortlinks (/?p=37, /?page_id=37) 301 to the page, as on the old site.
   if (pathname === "/") {
@@ -113,7 +140,7 @@ export function proxy(request: NextRequest) {
     return NextResponse.redirect(target, 301);
   }
 
-  if (!isKnown(pathname)) {
+  if (!(await isKnown(request, pathname))) {
     // No route exists at this path, so Next renders app/not-found.tsx with status 404.
     //
     // Why the target is forced to plain http: on the VPS the app runs with
@@ -135,5 +162,8 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/tours/:slug/", "/tours/page/:n/", "/cars/:slug/", "/experiences/:slug/", "/destinations/:slug/", "/destinations/:slug/tours/", "/taxi-packages/:slug/", "/destinations/:slug/experiences/", "/destinations/:slug/attractions/", "/destinations/:slug/cabs/", "/destinations/:slug/attractions/:place/", "/:page/", "/places/:slug/", "/blog/:slug/", "/", "/cars/page/:n/", "/wp-content/uploads/:path*", "/((?:[a-z]+-)?sitemap(?:_index)?\.xml)"],
+  // No trailing "/" in these patterns, even though every URL ends in one (trailingSlash: true).
+  // Next matches them against the path without its trailing slash. With "/tours/:slug/"
+  // style patterns, `next dev` (16.4) never ran the proxy for those URLs and sent back an empty page.
+  matcher: ["/admin", "/admin/:path*", "/tours/:slug", "/tours/page/:n", "/cars/:slug", "/experiences/:slug", "/destinations/:slug", "/destinations/:slug/tours", "/taxi-packages/:slug", "/destinations/:slug/experiences", "/destinations/:slug/attractions", "/destinations/:slug/cabs", "/destinations/:slug/attractions/:place", "/:page", "/places/:slug", "/blog/:slug", "/", "/cars/page/:n", "/wp-content/uploads/:path*", "/((?:[a-z]+-)?sitemap(?:_index)?\.xml)"],
 };

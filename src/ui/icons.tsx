@@ -329,3 +329,49 @@ export const socialIcons: Record<string, (props: IconProps) => React.JSX.Element
   twitter: TwitterIcon,
   instagram: InstagramIcon,
 };
+
+/** Door with an arrow out: log out. */
+export function LogoutIcon(props: IconProps) {
+  return (
+    <Svg {...props}>
+      <path d="M14 4H5v16h9M10 12h10M16 8l4 4-4 4" />
+    </Svg>
+  );
+}
+
+/** Three bars: open the menu (admin sidebar on phones). */
+export function MenuIcon(props: IconProps) {
+  return (
+    <Svg {...props}>
+      <path d="M4 6h16M4 12h16M4 18h10" />
+    </Svg>
+  );
+}
+
+/** Open eye: show password. */
+export function EyeIcon(props: IconProps) {
+  return (
+    <Svg {...props}>
+      <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z" />
+      <path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z" />
+    </Svg>
+  );
+}
+
+/** Crossed eye: hide password. */
+export function EyeOffIcon(props: IconProps) {
+  return (
+    <Svg {...props}>
+      <path d="M4 4l16 16M9.9 5.8A9.7 9.7 0 0 1 12 5.5c6 0 9.5 6.5 9.5 6.5a17 17 0 0 1-2.9 3.6M6.4 7.4C3.9 9.1 2.5 12 2.5 12S6 18.5 12 18.5c1.6 0 3-.4 4.2-1M9.9 9.9a3 3 0 0 0 4.2 4.2" />
+    </Svg>
+  );
+}
+
+/** Key: account and password. */
+export function KeyIcon(props: IconProps) {
+  return (
+    <Svg {...props}>
+      <path d="M8 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM12 12h9M18 12v3M21 12v2" />
+    </Svg>
+  );
+}

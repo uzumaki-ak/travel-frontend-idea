@@ -3,6 +3,7 @@
  * swapping the sample JSON for the admin backend later is a change in this file only.
  */
 import "server-only";
+import { listLiveExperienceSlugs } from "@/features/experiences/server/experiences.service";
 import { getCabPage } from "../cabs";
 import { destinationSchema, type Destination, type HubCabCard } from "./schema";
 import { destinationSlugs } from "./slugs";
@@ -13,12 +14,18 @@ export function listDestinationSlugs(): string[] {
   return [...destinationSlugs];
 }
 
-/** One hub, or null for unknown slugs. Listings come back sorted by `rank`. */
+/**
+ * One hub, or null for unknown slugs. Listings come back sorted by `rank`, and only
+ * those whose experience is published (experiences live in MongoDB, so one can be
+ * unpublished in the admin while this file still lists it).
+ */
 export async function getDestination(slug: string): Promise<Destination | null> {
   if (!known.has(slug)) return null;
   const data = (await import(`./data/${slug}.json`)).default;
   const destination = destinationSchema.parse(data);
-  return { ...destination, listings: [...destination.listings].sort((a, b) => a.rank - b.rank) };
+  const live = new Set(await listLiveExperienceSlugs());
+  const listings = destination.listings.filter((l) => live.has(l.experience)).sort((a, b) => a.rank - b.rank);
+  return { ...destination, listings };
 }
 
 /** The hub's cab routes as cards. Titles come from the cab pages themselves (their h1). */
