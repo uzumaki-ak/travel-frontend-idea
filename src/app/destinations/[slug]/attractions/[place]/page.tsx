@@ -106,7 +106,7 @@ export default async function AttractionPage({ params }: PageProps<"/destination
         </div>
       </div>
 
-      <ExperienceGallery photos={[a.image, ...a.images]} title={a.name} />
+      <ExperienceGallery photos={[a.image, ...a.images]} title={a.name} compact />
 
       <div className="wrap grid gap-12 pt-12 md:pt-16 lg:grid-cols-12 lg:gap-12">
         <div className="flex flex-col gap-12 lg:col-span-8">

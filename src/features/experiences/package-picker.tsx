@@ -29,7 +29,7 @@ export function PackagePicker({ experienceTitle, packages }: PackagePickerProps)
   const pkg = packages[active] ?? packages[0];
   const [selection, setSelection] = useState<Selection>(() => initialSelection(pkg));
   // False until the visitor picks a package or changes travellers; until then the
-  // ticket and the phone bar keep saying "Choose package".
+  // ticket and the phone bar keep saying "Book now" (it scrolls to the packages).
   const [picked, setPicked] = useState(false);
   const q = useMemo(() => quote(pkg, selection), [pkg, selection]);
 
@@ -170,21 +170,24 @@ function PackageOption({ pkg, name, checked, onChange, bookHref, onBook }: Packa
   return (
     <label className="group relative flex w-[84%] shrink-0 cursor-pointer snap-start flex-col gap-3 rounded-2xl border border-ink/12 bg-fog p-5 transition-[background-color,border-color,color] duration-300 hover:border-ink/40 has-checked:border-ink has-checked:bg-ink has-checked:text-fog has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-mandarin md:w-auto md:p-6">
       <input type="radio" name={name} checked={checked} onChange={onChange} className="sr-only" />
-      <span className="flex items-start justify-between gap-4">
-        <span className="flex min-w-0 flex-col gap-1.5">
-          {pkg.tag ? <span className="label text-mandarin">{pkg.tag}</span> : null}
-          <span className="font-display text-[1.1rem] leading-snug font-semibold">{pkg.name}</span>
-          <span className="flex flex-wrap items-baseline gap-x-1.5">
-            <span className="text-[0.8rem] text-moss group-has-checked:text-fog/60">From</span>
-            <span className="font-mono text-[1.15rem] font-semibold tabular-nums">{formatInr(cheapest.price)}</span>
-            <span className="text-[0.8rem] text-moss group-has-checked:text-fog/60">{from}</span>
+      {/* Tick + name on the left, the price on the right. */}
+      <span className="flex items-start justify-between gap-3">
+        <span className="flex min-w-0 items-start gap-3">
+          <span aria-hidden="true" className="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full border border-ink/25 text-[0.8rem] text-transparent transition-colors group-has-checked:border-jade group-has-checked:bg-jade group-has-checked:text-river-deep">
+            <CheckIcon />
           </span>
-          {pkg.summary ? <span className="text-[0.9rem] text-moss group-has-checked:text-fog/70">{pkg.summary}</span> : null}
+          <span className="flex min-w-0 flex-col gap-1">
+            {pkg.tag ? <span className="label text-mandarin">{pkg.tag}</span> : null}
+            <span className="font-display text-[1.05rem] leading-snug font-semibold md:text-[1.1rem]">{pkg.name}</span>
+          </span>
         </span>
-        <span aria-hidden="true" className="grid size-7 shrink-0 place-items-center rounded-full border border-ink/25 text-[0.9rem] text-transparent transition-colors group-has-checked:border-jade group-has-checked:bg-jade group-has-checked:text-river-deep">
-          <CheckIcon />
+        <span className="flex shrink-0 flex-col items-end text-right">
+          <span className="text-[0.72rem] text-moss group-has-checked:text-fog/60">From</span>
+          <span className="font-mono text-[1.15rem] leading-tight font-semibold tabular-nums md:text-[1.3rem]">{formatInr(cheapest.price)}</span>
+          <span className="text-[0.72rem] text-moss group-has-checked:text-fog/60">{from}</span>
         </span>
       </span>
+      {pkg.summary ? <span className="text-[0.9rem] text-moss group-has-checked:text-fog/70">{pkg.summary}</span> : null}
       <span className="mt-auto flex flex-wrap items-end justify-between gap-3">
         <span className="flex flex-wrap gap-1.5">
           {pkg.chips.slice(0, 3).map((c) => (
@@ -346,9 +349,9 @@ function PackageDetails({ pkg }: { pkg: ExperiencePackage }) {
     { id: "glance", label: "At a glance" },
   ];
   return (
-    <div className="flex flex-col gap-6 rounded-xl bg-fog p-6 motion-safe:animate-[fade-in_0.5s_var(--ease-out-expo)] md:p-8">
-      <h3 className="font-display text-[1.4rem] leading-tight font-semibold tracking-[-0.01em]">{pkg.name}</h3>
-      <Tabs.Root defaultValue="itinerary" className="flex flex-col gap-7">
+    <div className="flex flex-col gap-5 rounded-xl bg-fog p-5 motion-safe:animate-[fade-in_0.5s_var(--ease-out-expo)] md:p-6">
+      <h3 className="font-display text-[1.2rem] leading-tight font-semibold tracking-[-0.01em]">{pkg.name}</h3>
+      <Tabs.Root defaultValue="itinerary" className="flex flex-col gap-5">
         <Tabs.List aria-label="Package details" className="flex gap-6 border-b border-ink/12">
           {tabs.map((t) => (
             <Tabs.Trigger

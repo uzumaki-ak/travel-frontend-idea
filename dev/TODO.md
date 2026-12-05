@@ -42,10 +42,10 @@ Work through one page at a time; tick items as they ship.
 
 ## Page 4 — Tour + attraction pages
 
-- [ ] Tour page phone — opened gallery image needs 2 Back presses; should be 1
-- [ ] Book Now → select package → Book Now flow
-- [ ] Package pricing on the right side
-- [ ] Reviews — "View more" restarts from the first review
-- [ ] Rating (4.8) — move below the title
-- [ ] Travel itinerary section — make it smaller
-- [ ] Attraction pages — make images smaller
+- [x] Tour page phone — opened gallery image needs 2 Back presses; should be 1 (fixed on page 2)
+- [x] Book Now → select package → Book Now flow — bottom bar + price box always say "Book now": takes you to pick a package, the package's "Book now" opens the form
+- [x] Package pricing on the right side — package cards: tick + name left, price right
+- [x] Reviews — "Show more" now lands on the first new review, not the first review
+- [x] Rating (4.8) — already below the title (phone + desktop); ask for a screenshot if they see it elsewhere
+- [x] Travel itinerary section — smaller: tighter spacing, smaller text, stop photos are small thumbnails
+- [x] Attraction pages — images smaller: row of small tiles on desktop, smaller cards on phones

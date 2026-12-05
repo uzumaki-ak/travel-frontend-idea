@@ -2,7 +2,7 @@
 
 /**
  * The "trail ticket": a perforated stub. Before a package is picked it shows the
- * lowest price and "Choose package"; once one is picked it shows that package,
+ * lowest price and "Book now" (takes them to pick a package); once one is picked it shows that package,
  * its total and "Book now" (opens the enquiry popup, prefilled).
  * Notches are circles in the page (fog) colour.
  */
@@ -73,7 +73,7 @@ export function PriceTicket({ from, packageCount }: { from: FromPrice; packageCo
           </a>
         ) : (
           <SmoothAnchor href="#packages" className={BUTTON}>
-            Choose package
+            Book now
             <span className={ARROW}>
               <ArrowRightIcon />
             </span>
