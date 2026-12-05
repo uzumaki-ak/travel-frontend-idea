@@ -10,7 +10,7 @@ import { ArrowLeftIcon } from "@/ui/icons";
 
 export const metadata: Metadata = { title: "Add experience" };
 
-/** /admin/experiences/new/: add an experience. It starts as a draft. Needs experiences:edit. */
+/** <ADMIN_BASE>/experiences/new/: add an experience. It starts as a draft. Needs experiences:edit. */
 export default function NewExperiencePage() {
   return (
     <Suspense fallback={<PanelSkeleton />}>

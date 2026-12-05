@@ -22,7 +22,7 @@ const TABS = [
   { id: "staff", label: "Staff" },
 ];
 
-/** /admin/activity/: every change made in the admin, newest first. Admins only. */
+/** <ADMIN_BASE>/activity/: every change made in the admin, newest first. Admins only. */
 export default function ActivityPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   return (
     <Suspense fallback={<PanelSkeleton />}>

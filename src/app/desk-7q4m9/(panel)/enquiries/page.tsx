@@ -18,7 +18,7 @@ const BASE = ADMIN_PATHS.enquiries;
 const DEFAULT_STATUS = "new";
 const TABS = [...ENQUIRY_STATUS_LIST.map((s) => ({ id: s, label: ENQUIRY_STATUS_LABELS[s] })), { id: "all", label: "All" }];
 
-/** /admin/enquiries/: tour and general enquiries from the website. Needs enquiries:view. */
+/** <ADMIN_BASE>/enquiries/: tour and general enquiries from the website. Needs enquiries:view. */
 export default function EnquiriesPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   return (
     <Suspense fallback={<PanelSkeleton />}>

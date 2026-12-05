@@ -18,7 +18,7 @@ const BASE = ADMIN_PATHS.cabEnquiries;
 const DEFAULT_STATUS = "new";
 const TABS = [...ENQUIRY_STATUS_LIST.map((s) => ({ id: s, label: ENQUIRY_STATUS_LABELS[s] })), { id: "all", label: "All" }];
 
-/** /admin/cab-enquiries/: cab queries from the website. Needs cab_enquiries:view. */
+/** <ADMIN_BASE>/cab-enquiries/: cab queries from the website. Needs cab_enquiries:view. */
 export default function CabEnquiriesPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   return (
     <Suspense fallback={<PanelSkeleton />}>

@@ -12,7 +12,7 @@ import { PlusIcon } from "@/ui/icons";
 
 export const metadata: Metadata = { title: "Staff" };
 
-/** /admin/staff/: everyone who can log in to the admin. Admins only. */
+/** <ADMIN_BASE>/staff/: everyone who can log in to the admin. Admins only. */
 export default function StaffPage() {
   return (
     <Suspense fallback={<PanelSkeleton />}>

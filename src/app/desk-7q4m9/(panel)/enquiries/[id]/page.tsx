@@ -15,10 +15,11 @@ import { getEnquiry } from "@/features/enquiry/server/enquiry.service";
 import { hasPermission } from "@/server/auth/permissions";
 import { ApiError } from "@/server/utils/api-error";
 import { ArrowLeftIcon, ArrowUpRightIcon } from "@/ui/icons";
+import { ADMIN_API } from "@/config/admin";
 
 export const metadata: Metadata = { title: "Enquiry" };
 
-/** /admin/enquiries/:id/: one enquiry, its status and team note. Needs enquiries:view (edit to change). */
+/** <ADMIN_BASE>/enquiries/:id/: one enquiry, its status and team note. Needs enquiries:view (edit to change). */
 export default function EnquiryPage({ params }: { params: Promise<{ id: string }> }) {
   return (
     <Suspense fallback={<PanelSkeleton />}>
@@ -97,7 +98,7 @@ async function EnquiryView({ params }: { params: Promise<{ id: string }> }) {
 
         <div className="flex flex-col gap-6 lg:sticky lg:top-24">
           <aside aria-label="Status and team note" className={`${card} p-6`}>
-          <EnquiryStatusEditor endpoint={`/api/admin/enquiries/${e.id}/`} status={e.status} adminNote={e.adminNote} canEdit={hasPermission(user, "enquiries:edit")} />
+          <EnquiryStatusEditor endpoint={`${ADMIN_API}/enquiries/${e.id}/`} status={e.status} adminNote={e.adminNote} canEdit={hasPermission(user, "enquiries:edit")} />
           <p className="mt-5 border-t border-ink/10 pt-4 text-[0.8rem] text-moss">Last updated {formatDateTime(e.updatedAt)}</p>
           </aside>
           <HistoryPanel user={user} type="enquiry" id={e.id} />

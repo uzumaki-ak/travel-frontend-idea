@@ -11,7 +11,7 @@ import { ArrowLeftIcon } from "@/ui/icons";
 
 export const metadata: Metadata = { title: "Add staff" };
 
-/** /admin/staff/new/: add a person. Admins only. */
+/** <ADMIN_BASE>/staff/new/: add a person. Admins only. */
 export default function NewStaffPage() {
   return (
     <Suspense fallback={<PanelSkeleton />}>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 /**
- * Root of everything under /admin/: no public header or footer, and never indexed
+ * Root of everything under <ADMIN_BASE>/: no public header or footer, and never indexed
  * (also covered by robots.txt and the proxy's X-Robots-Tag header).
  */
 export const metadata: Metadata = {

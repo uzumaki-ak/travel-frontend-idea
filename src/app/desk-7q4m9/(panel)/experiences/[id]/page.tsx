@@ -15,7 +15,7 @@ import { ArrowLeftIcon } from "@/ui/icons";
 
 export const metadata: Metadata = { title: "Edit experience" };
 
-/** /admin/experiences/:id/: edit every part of an experience; publish or unpublish. Needs experiences:view (edit to change). */
+/** <ADMIN_BASE>/experiences/:id/: edit every part of an experience; publish or unpublish. Needs experiences:view (edit to change). */
 export default function ExperiencePage({ params }: { params: Promise<{ id: string }> }) {
   return (
     <Suspense fallback={<PanelSkeleton />}>

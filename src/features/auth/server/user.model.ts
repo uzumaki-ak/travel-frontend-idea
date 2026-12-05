@@ -3,7 +3,7 @@ import mongoose, { Schema, type InferSchemaType, type Model } from "mongoose";
 import { isPermission, ROLES } from "@/server/auth/permissions";
 
 /**
- * Admin users (collection: `admin_users`): the owner and staff who log in to /admin/.
+ * Admin users (collection: `admin_users`): the owner and staff who log in to <ADMIN_BASE>/.
  * Not customers: those will get their own collection.
  *
  * Forms are checked first by zod (features/auth and features/staff schemas). The

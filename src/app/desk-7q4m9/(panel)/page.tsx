@@ -10,7 +10,7 @@ import { hasPermission } from "@/server/auth/permissions";
 
 export const metadata: Metadata = { title: "Dashboard" };
 
-/** /admin/: greeting and the numbers each user may see. */
+/** <ADMIN_BASE>/: greeting and the numbers each user may see. */
 export default function AdminDashboardPage() {
   return (
     <Suspense fallback={<PanelSkeleton />}>

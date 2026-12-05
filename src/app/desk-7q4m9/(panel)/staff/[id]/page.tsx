@@ -17,7 +17,7 @@ import { ArrowLeftIcon } from "@/ui/icons";
 
 export const metadata: Metadata = { title: "Edit staff" };
 
-/** /admin/staff/:id/: edit a person's details and access; reset or deactivate. Admins only. */
+/** <ADMIN_BASE>/staff/:id/: edit a person's details and access; reset or deactivate. Admins only. */
 export default function StaffMemberPage({ params }: { params: Promise<{ id: string }> }) {
   return (
     <Suspense fallback={<PanelSkeleton />}>

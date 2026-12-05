@@ -10,7 +10,7 @@ import { KeyIcon } from "@/ui/icons";
 export const metadata: Metadata = { title: "Account" };
 
 /**
- * /admin/account/: your details and changing your password. Also the page every
+ * <ADMIN_BASE>/account/: your details and changing your password. Also the page every
  * user is sent to while they must change a temporary password (first login, or a
  * reset by an admin); the guard lets them in here and nowhere else.
  */

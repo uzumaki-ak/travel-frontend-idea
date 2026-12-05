@@ -15,10 +15,11 @@ import { StatusPill } from "@/features/enquiry/components/status-pill";
 import { hasPermission } from "@/server/auth/permissions";
 import { ApiError } from "@/server/utils/api-error";
 import { ArrowLeftIcon, ArrowUpRightIcon } from "@/ui/icons";
+import { ADMIN_API } from "@/config/admin";
 
 export const metadata: Metadata = { title: "Cab enquiry" };
 
-/** /admin/cab-enquiries/:id/: one cab enquiry, its status and team note. Needs cab_enquiries:view (edit to change). */
+/** <ADMIN_BASE>/cab-enquiries/:id/: one cab enquiry, its status and team note. Needs cab_enquiries:view (edit to change). */
 export default function CabEnquiryPage({ params }: { params: Promise<{ id: string }> }) {
   return (
     <Suspense fallback={<PanelSkeleton />}>
@@ -98,7 +99,7 @@ async function CabEnquiryView({ params }: { params: Promise<{ id: string }> }) {
 
         <div className="flex flex-col gap-6 lg:sticky lg:top-24">
           <aside aria-label="Status and team note" className={`${card} p-6`}>
-          <EnquiryStatusEditor endpoint={`/api/admin/cab-enquiries/${c.id}/`} status={c.status} adminNote={c.adminNote} canEdit={hasPermission(user, "cab_enquiries:edit")} />
+          <EnquiryStatusEditor endpoint={`${ADMIN_API}/cab-enquiries/${c.id}/`} status={c.status} adminNote={c.adminNote} canEdit={hasPermission(user, "cab_enquiries:edit")} />
           <p className="mt-5 border-t border-ink/10 pt-4 text-[0.8rem] text-moss">Last updated {formatDateTime(c.updatedAt)}</p>
           </aside>
           <HistoryPanel user={user} type="cab_enquiry" id={c.id} />

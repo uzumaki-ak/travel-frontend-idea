@@ -9,7 +9,7 @@ import { getSessionUser } from "@/features/auth/server/auth.service";
 
 export const metadata: Metadata = { title: "Log in" };
 
-/** /admin/login/: brand panel + login form. Already logged in → dashboard. */
+/** <ADMIN_BASE>/login/: brand panel + login form. Already logged in → dashboard. */
 export default function AdminLoginPage() {
   return (
     <main className="grid min-h-dvh lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">

@@ -22,7 +22,7 @@ const BASE = ADMIN_PATHS.experiences;
 const DEFAULT_STATUS = "all";
 const TABS = [{ id: "all", label: "All" }, ...EXPERIENCE_STATUS_LIST.map((s) => ({ id: s, label: EXPERIENCE_STATUS_LABELS[s] }))];
 
-/** /admin/experiences/: every experience page, published or draft. Needs experiences:view. */
+/** <ADMIN_BASE>/experiences/: every experience page, published or draft. Needs experiences:view. */
 export default function ExperiencesPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   return (
     <Suspense fallback={<PanelSkeleton />}>
